@@ -1,0 +1,352 @@
+{
+  "translations": [
+    {
+      "en": "Interact with the table.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189), Craftmetal (x1)\n\n**Effect:** Grenade. Explodes on impact or a few seconds after throwing.",
+      "zh": "与桌子互动。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)、工艺金属（×1）\n\n**效果：**手雷。命中目标或掷出数秒后爆炸。"
+    },
+    {
+      "en": "It may be stolen by Grindle.",
+      "zh": "它可能会被格林德尔偷走。"
+    },
+    {
+      "en": "Jump and attack from the eastern side.",
+      "zh": "从东侧跳跃攻击。"
+    },
+    {
+      "en": "Jump and hit the diagonal support next to the [bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478429).",
+      "zh": "跳起击打[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478429)旁的斜向支架。"
+    },
+    {
+      "en": "Jump at the wall to get inside.",
+      "zh": "朝墙壁跳跃即可进入。"
+    },
+    {
+      "en": "Jump over the first cage, then hit the easternmost side of the one holding the flea to set it free.",
+      "zh": "跳过第一个笼子，再击打关着跳蚤的那个笼子最东侧，将它放出来。"
+    },
+    {
+      "en": "Jump to hit it.",
+      "zh": "跳起来击打它。"
+    },
+    {
+      "en": "Jump up and to the right of your starting point to enter it.",
+      "zh": "从出发点向右上方跳入。"
+    },
+    {
+      "en": "Jump up into the niche and continue left.",
+      "zh": "跳进壁龛，继续向左。"
+    },
+    {
+      "en": "Jump up the left wall to get inside. Home to two Silk Flowers.",
+      "zh": "沿左侧墙壁向上跳进入。此处有两朵丝之花。"
+    },
+    {
+      "en": "Jump up the left wall to reach a secret room.",
+      "zh": "沿左侧墙壁向上跳，可抵达一间密室。"
+    },
+    {
+      "en": "Jump up through the ceiling where the spotlight shines brightest.",
+      "zh": "从聚光灯最亮处向上穿过天花板。"
+    },
+    {
+      "en": "Leads down to The Cradle bench below.",
+      "zh": "通向下方摇篮的长椅。"
+    },
+    {
+      "en": "Leads to [Craftmetal](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478541).",
+      "zh": "通往[工艺金属](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478541)。"
+    },
+    {
+      "en": "Leads to [Flower Essence 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479413)",
+      "zh": "通往[花之精华 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479413)"
+    },
+    {
+      "en": "Leads to [Lower Cogwork Core](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478620)",
+      "zh": "通往[下层齿轮核心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478620)"
+    },
+    {
+      "en": "Leads to [The Stage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478698). Reached after defeating [Phantom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478370).",
+      "zh": "通往[舞台](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478698)。击败[幻影](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478370)后即可抵达。"
+    },
+    {
+      "en": "Leads to [Upper Cogwork Core](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478623).\n\nEasier to reach after acquiring [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714).",
+      "zh": "通往[上层齿轮核心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478623)。\n\n获得[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)后更易抵达。"
+    },
+    {
+      "en": "Leads to a [Bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478388). Attack from the western side.",
+      "zh": "通向一张[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478388)。从西侧攻击。"
+    },
+    {
+      "en": "Leads to a [Pollip Heart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478198). Attack from the eastern side.",
+      "zh": "通向一颗[波利普之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478198)。从东侧攻击。"
+    },
+    {
+      "en": "Leads to a [Silkeater](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479935).",
+      "zh": "通往[噬丝者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479935)。"
+    },
+    {
+      "en": "Leads to a secret room.",
+      "zh": "通向一间密室。"
+    },
+    {
+      "en": "Leads to a secret room. Watch out for spikes and spiky enemies inside.",
+      "zh": "通向一间密室。小心里面的尖刺和带刺的敌人。"
+    },
+    {
+      "en": "Leads to the [Bench ](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478383) room. Attack from the western side.",
+      "zh": "通向[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478383)房间。从西侧攻击。"
+    },
+    {
+      "en": "Leads to the [Underworks](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478699). Reached after defeating [Trobbio](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478690).",
+      "zh": "通往[下层工坊](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478699)。击败[特罗比奥](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478690)后即可抵达。"
+    },
+    {
+      "en": "Leads to the surface. To access, break the wall from above by entering the shortcut from the surface.",
+      "zh": "通往地表。若要从地表进入，先走地表处的捷径，再从上方打破墙壁。"
+    },
+    {
+      "en": "Learn the Citadel's Threefold song\n\n- [Conductor's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\r\n- [Architect's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\r\n- [Vaultkeeper's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)",
+      "zh": "学会城堡的三重旋律\n\n- [指挥家的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\r\n- [建筑师的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\r\n- [穹库看守的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)"
+    },
+    {
+      "en": "Learn the [Beastling Call](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479265).",
+      "zh": "学会[幼兽呼唤](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479265)。"
+    },
+    {
+      "en": "Lever opening an air stream allowing access to the airstream above.",
+      "zh": "拉杆会开启一股气流，可借此抵达上方的气流通道。"
+    },
+    {
+      "en": "Lore revealed by playing [Needolin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199)\n\n_Sister, spider, husk bound to branch,_\n\n_Watch over these bugs, passing safe,_\n\n_Warded by fear,_\n\n_No longer your meal._",
+      "zh": "演奏[尼多林](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199)可揭示的传说\n\n_姊妹，蜘蛛，缚于枝上的空壳，_\n\n_守护这些虫儿安然通过，_\n\n_以恐惧为屏障，_\n\n_不再是你口中的食物。_"
+    },
+    {
+      "en": "May be looted by Grindle.",
+      "zh": "可能被格林德尔搜刮走。"
+    },
+    {
+      "en": "May be skipped if you travel here with the flea caravan.\n\n**Reward:**\n- None\n\nIf missed here, it may appear in this [second location](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479149)",
+      "zh": "若随跳蚤商队前来，此处可能会被跳过。\n\n**奖励：**\n- 无\n\n若在此错过，它可能会出现在[第二处位置](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479149)"
+    },
+    {
+      "en": "May not appear here in Steel Soul mode.",
+      "zh": "钢铁之魂模式下可能不会出现在此处。"
+    },
+    {
+      "en": "May only appear in this area if you didn't fight it [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478453).\n\n**Reward:**\n- Beast Shard",
+      "zh": "只有未在[此处](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478453)与它战斗过，它才可能出现在这片区域。\n\n**奖励：**\n- 野兽碎片"
+    },
+    {
+      "en": "Moves next to a nearby [Bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478394) after a brief chat through the door.",
+      "zh": "隔着门简短交谈后，它会移到附近的一张[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478394)旁。"
+    },
+    {
+      "en": "Near the bottom of a pit patrolled by two Winged Furm. Attack from the eastern side.",
+      "zh": "在两只有翼弗姆巡逻的深坑底部附近。从东侧攻击。"
+    },
+    {
+      "en": "Near the bottom of the elevator shaft. Opens a trapdoor nearby.",
+      "zh": "在电梯井底部附近。可打开附近的活板门。"
+    },
+    {
+      "en": "Near the end of the crystal maze.",
+      "zh": "在水晶迷宫尽头附近。"
+    },
+    {
+      "en": "Next to a small ledge near the spikes. Leads to a secret room and a  [Frayed Rosary String](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477914).",
+      "zh": "在尖刺旁的一处小平台边。通向一间密室和一条[磨损的念珠串](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477914)。"
+    },
+    {
+      "en": "Next to the Fleabrew cauldron.",
+      "zh": "在跳蚤酿大锅旁。"
+    },
+    {
+      "en": "Next to the Snitchflies.",
+      "zh": "在告密蝇旁。"
+    },
+    {
+      "en": "Next to the [Lost Flea](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477907). Standing on it is enough to break it.",
+      "zh": "在[迷路的跳蚤](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477907)旁。站上去即可将其踩碎。"
+    },
+    {
+      "en": "Next to the [Lost Flea](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478287). Whack the lever on top of it to enter the area below.",
+      "zh": "在[迷路的跳蚤](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478287)旁。击打它顶部的拉杆即可进入下方区域。"
+    },
+    {
+      "en": "Next to the bench",
+      "zh": "在长椅旁"
+    },
+    {
+      "en": "Next to the spool fragment.",
+      "zh": "在线轴碎片旁。"
+    },
+    {
+      "en": "On a branch in the upper corner of the room.\n\n_Initially gathered as part of the [Berry Picking](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477876) Wish. After completing it, bring additional Mossberries to the druid for Rosaries - and an upgrade to the [Druid's Eye](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478255)._",
+      "zh": "位于房间上角的枝干上。\n\n_最初是[采摘浆果](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477876)心愿的一部分。完成后，把更多苔莓带给德鲁伊，可换取念珠——以及[德鲁伊之眼](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478255)的升级。_"
+    },
+    {
+      "en": "On a cart at the edge of the room.",
+      "zh": "在房间边缘的推车上。"
+    },
+    {
+      "en": "On a corpse at the edge of the area. Sold by [Jubilana](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) if you don't pick it up before completing [The Wandering Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634) Wish.\n\nUnlocks the [Locked Elevator](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478590) in Whiteward",
+      "zh": "在区域边缘的一具尸体上。若在完成[流浪商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634)心愿前没有捡起它，[朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)会出售它。\n\n可解锁白卫的[上锁的电梯](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478590)"
+    },
+    {
+      "en": "On a grave at the edge of the area.",
+      "zh": "在区域边缘的一座坟墓上。"
+    },
+    {
+      "en": "On a high-up ledge in a room filled with lava.",
+      "zh": "在满是熔岩的房间的高处平台上。"
+    },
+    {
+      "en": "On a high-up ledge in the flooded room. Bounce off the flying enemy to reach it.",
+      "zh": "在淹水房间的高处平台上。踩飞行敌人弹跳即可抵达。"
+    },
+    {
+      "en": "On a high-up ledge near the cages. Rearranges their positions.",
+      "zh": "在笼子旁的高处平台上。可重新排列它们的位置。"
+    },
+    {
+      "en": "On a high-up ledge, reached with the help of [Swift Step](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915). Lowers a platform used to reach the [Lost Flea](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477916) up above.",
+      "zh": "在高处平台上，需借助[疾步](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915)抵达。可降下一块平台，用于够到上方的[迷路的跳蚤](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477916)。"
+    },
+    {
+      "en": "On a high-up ledge, you can find some silk.",
+      "zh": "在高处平台上可以找到一些丝线。"
+    },
+    {
+      "en": "On a high-up ledge.",
+      "zh": "在高处平台上。"
+    },
+    {
+      "en": "On a high-up ledge. Whack it to create balloons in the area below.",
+      "zh": "在高处平台上。击打它可在下方区域制造气球。"
+    },
+    {
+      "en": "On a high-up platform in the north-east corner.\n\n_Part of the [Rite of the Pollip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173) Wish._",
+      "zh": "在东北角的高处平台上。\n\n_[波利普仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173)心愿的一部分。_"
+    },
+    {
+      "en": "On a high-up platform.",
+      "zh": "在高处平台上。"
+    },
+    {
+      "en": "On a high-up platform.\n\nDefeat 15 to complete the hunter's notes.",
+      "zh": "在高处平台上。\n\n击败 15 只以完成猎人笔记。"
+    },
+    {
+      "en": "On a ledge",
+      "zh": "在一处平台上"
+    },
+    {
+      "en": "On a ledge above lava and some corpses.",
+      "zh": "在熔岩和几具尸体上方的平台上。"
+    },
+    {
+      "en": "On a ledge above the Wisp spawners.",
+      "zh": "在幽火生成点上方的平台上。"
+    },
+    {
+      "en": "On a ledge above the [Mitemother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478975).",
+      "zh": "在[螨母](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478975)上方的平台上。"
+    },
+    {
+      "en": "On a ledge above the benches. Use the [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189) on the left wall to reach it.",
+      "zh": "在长椅上方的高处平台上。借助[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)攀上左侧墙壁即可抵达。"
+    },
+    {
+      "en": "On a ledge above the bridge.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+      "zh": "在桥上方的平台上。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+    },
+    {
+      "en": "On a ledge above the trapdoor.",
+      "zh": "在活板门上方的平台上。"
+    },
+    {
+      "en": "On a ledge at the bottom of the lava pit.",
+      "zh": "在熔岩坑底部的平台上。"
+    },
+    {
+      "en": "On a ledge at the edge of the maggot-infested water.",
+      "zh": "在蛆虫滋生的水域边缘的平台上。"
+    },
+    {
+      "en": "On a ledge at the top of the room.\n\n**Required:** [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)",
+      "zh": "在房间顶部的高处平台上。\n\n**需求：**[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)"
+    },
+    {
+      "en": "On a ledge at the upper edge of the room. Raises the platform next to it.",
+      "zh": "在房间上缘的高处平台上。可升起旁边的平台。"
+    },
+    {
+      "en": "On a ledge beneath a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478972). Drop down from above to reach it.",
+      "zh": "在[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478972)下方的平台上。从上方落下即可抵达。"
+    },
+    {
+      "en": "On a ledge beneath the room's eastern exit.",
+      "zh": "在房间东侧出口下方的平台上。"
+    },
+    {
+      "en": "On a ledge beside the elevator shaft, reached by passing through the [Locked Door - Apostate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478478)",
+      "zh": "在电梯井旁的平台上，穿过[上锁的门 - 背弃者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478478)后即可抵达"
+    },
+    {
+      "en": "On a ledge in front of a Gahlia enemy.",
+      "zh": "在一只加利亚敌人面前的平台上。"
+    },
+    {
+      "en": "On a ledge in the [Secret Room](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479697).\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+      "zh": "在[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479697)内的平台上。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+    },
+    {
+      "en": "On a ledge inside the building.",
+      "zh": "在建筑内的平台上。"
+    },
+    {
+      "en": "On a ledge just beneath the room's exit.",
+      "zh": "就在房间出口下方的平台上。"
+    },
+    {
+      "en": "On a ledge next to the first spiky wheel.",
+      "zh": "在第一个尖刺轮旁的平台上。"
+    },
+    {
+      "en": "On a ledge only reachable via [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714). Leads to the [Twelfth Architect](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478723)'s room.",
+      "zh": "在一处只有借助[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)才能抵达的平台上。通向[第十二位建筑师](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478723)的房间。"
+    },
+    {
+      "en": "On a ledge reached by riding an air current.",
+      "zh": "在乘气流抵达的平台上。"
+    },
+    {
+      "en": "On a ledge reached by whacking the [Lever](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478275) at the edge of the magma-filled room. Keep jumping to avoid damage.",
+      "zh": "在击打充满熔岩的房间边缘的[拉杆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478275)后抵达的平台上。持续跳跃以免受伤。"
+    },
+    {
+      "en": "On a ledge reached via Clawline.",
+      "zh": "在借助爪线抵达的平台上。"
+    },
+    {
+      "en": "On a ledge, guarded by a [Choir Hornhead](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479887) and Choir Pouncer.",
+      "zh": "在一处平台上，有[唱诗角头](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479887)和唱诗扑击者看守。"
+    },
+    {
+      "en": "On a ledge.",
+      "zh": "在一处平台上。"
+    },
+    {
+      "en": "On a ledge. Lowers a platform.",
+      "zh": "在一处平台上。可降下一块平台。"
+    },
+    {
+      "en": "On a ledge. Watch out for the bursts of steam.",
+      "zh": "在一处平台上。小心喷涌的蒸汽。"
+    },
+    {
+      "en": "On a narrow platform above the sand.",
+      "zh": "在沙地上方的狭窄平台上。"
+    }
+  ]
+}

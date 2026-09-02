@@ -1,0 +1,352 @@
+{
+  "translations": [
+    {
+      "en": "At the edge of the room, near a spike pit.",
+      "zh": "房间边缘，尖刺坑附近。"
+    },
+    {
+      "en": "At the edge of the water below a breakable floor.",
+      "zh": "可破坏地板下方水域的边缘。"
+    },
+    {
+      "en": "At the end of a [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478540) filled with worms and falling rocks.",
+      "zh": "一条满是蠕虫和落石的[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478540)尽头。"
+    },
+    {
+      "en": "At the end of a [secret room.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477952)",
+      "zh": "一间[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477952)的尽头。"
+    },
+    {
+      "en": "At the end of a boobytrapped tunnel in the [Secret Room](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477990).",
+      "zh": "[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477990)里一条布满陷阱的隧道尽头。"
+    },
+    {
+      "en": "At the end of a bridge. Removes the bridge's collision.",
+      "zh": "一座桥的尽头。移除该桥的碰撞。"
+    },
+    {
+      "en": "At the end of a corridor behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480044).\n\n_#2 - Last surgery of Conductor Mizello_",
+      "zh": "[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480044)后的走廊尽头。\n\n_#2 - 指挥家·米泽洛的最后一场手术_"
+    },
+    {
+      "en": "At the end of a corridor entered from the eastern side.",
+      "zh": "从东侧进入的走廊尽头。"
+    },
+    {
+      "en": "At the end of a hidden passage behind a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479063).",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479063)后的隐秘通道尽头。"
+    },
+    {
+      "en": "At the end of a hidden path, found in the top-left part of the area filled with fire wisp spawners.",
+      "zh": "一条隐秘小径的尽头，位于满是幽火刷怪点的区域左上角。"
+    },
+    {
+      "en": "At the end of a high-up ledge.",
+      "zh": "一处高处岩架的尽头。"
+    },
+    {
+      "en": "At the end of a lava-filled tunnel.\n\nTaking it will trigger an Undercrank ambush.",
+      "zh": "一条灌满熔岩的隧道尽头。\n\n拾取它会触发下层曲柄的伏击。"
+    },
+    {
+      "en": "At the end of a long platforming sequence filled with spikes.",
+      "zh": "一段布满尖刺的长平台跳跃路线的尽头。"
+    },
+    {
+      "en": "At the end of a platforming challenge where you bounce on several white flowers in a row.",
+      "zh": "一处需在一排白色花朵上连续弹跳的平台跳跃挑战的尽头。"
+    },
+    {
+      "en": "At the end of a platforming challenge.",
+      "zh": "一处平台跳跃挑战的尽头。"
+    },
+    {
+      "en": "At the end of a platforming sequence, starting [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480938).\n\n**Required:** [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)",
+      "zh": "一段平台跳跃路线的尽头，从[此处](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480938)开始。\n\n**需求：**[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)"
+    },
+    {
+      "en": "At the end of a precarious series of corridors, filled with [Slubberlug](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478965) and parasite-infested waters.\n\n**Required:** [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)",
+      "zh": "一连串险象环生的走廊尽头，满是[斯卢伯勒格](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478965)与寄生虫侵染的水域。\n\n**需求：**[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)"
+    },
+    {
+      "en": "At the end of a room above the [Hidden Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480039), easiest to reach via [Silk Soar](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479288).",
+      "zh": "[隐藏通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480039)上方房间的尽头，用[丝线滑翔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479288)最容易到达。"
+    },
+    {
+      "en": "At the end of a room unlocked via [Lever](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479854).",
+      "zh": "用[拉杆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479854)解锁的房间尽头。"
+    },
+    {
+      "en": "At the end of a secret area behind a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478994). Required to open up [Bench - Sinner's Road](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276)",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478994)后的秘密区域尽头。开启[长椅 - 罪者之路](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276)所需。"
+    },
+    {
+      "en": "At the end of a secret corridor filled with traps and spikes, found by jumping at the leftmost wall near the [Shell Shards](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478007).\n\n**Store:**\n- [Curveclaw](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478604) - 140 Rosaries\n- [Fractured Mask](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478607) - 260 Rosaries\n- Shard Bundle - 50 Rosaries\n\n_Note: Dies of unknown causes later in the game. The Fractured Mask can still be found here afterwards, but the [Curveclaw moves up a floor.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479726)_",
+      "zh": "一间布满陷阱和尖刺的秘密走廊尽头，在[壳片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478007)附近最左侧墙壁处起跳即可找到。\n\n**商店：**\n- [弯爪](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478604) - 140 念珠\n- [破碎面具](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478607) - 260 念珠\n- 碎片捆 - 50 念珠\n\n_备注：他会在游戏后期因不明原因死去。之后破碎面具仍可在此找到，但[弯爪会移到上一层。](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479726)_"
+    },
+    {
+      "en": "At the end of a secret passage behind a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479716).\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479716)后的秘密通道尽头。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+    },
+    {
+      "en": "At the end of a secret passage next to the bench.",
+      "zh": "长椅旁一条秘密通道的尽头。"
+    },
+    {
+      "en": "At the end of a secret passage to the left of the [bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478403). Drop down to break it.",
+      "zh": "一条位于[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478403)左侧的秘密通道尽头。落下将其打破。"
+    },
+    {
+      "en": "At the end of a short tunnel behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478556).",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478556)后的短隧道尽头。"
+    },
+    {
+      "en": "At the end of a short tunnel beneath the spot where you enter The Abyss for the first time.",
+      "zh": "在你首次进入深渊的地点下方，一条短隧道的尽头。"
+    },
+    {
+      "en": "At the end of a short tunnel by the spikes. Guarded by a Skull Brute.",
+      "zh": "尖刺旁的短隧道尽头。有颅骨蛮兵把守。"
+    },
+    {
+      "en": "At the end of a trap-filled [secret room.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478852)",
+      "zh": "一间布满陷阱的[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478852)的尽头。"
+    },
+    {
+      "en": "At the end of a tunnel at the bottom of a steam vent.",
+      "zh": "蒸汽喷口底部隧道的尽头。"
+    },
+    {
+      "en": "At the end of a tunnel behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478552).",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478552)后的隧道尽头。"
+    },
+    {
+      "en": "At the end of a tunnel beneath the [Breakable Floor](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479934). Look for a lever, then follow the tunnel down towards the steam and continue to the left.",
+      "zh": "[可破坏地板](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479934)下方的隧道尽头。先找到拉杆，再沿着隧道向下朝蒸汽方向前进，然后继续向左走。"
+    },
+    {
+      "en": "At the end of a tunnel in the [Secret Room](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477995). Jump and diagonal-slash the red fruit to get over the spikes.",
+      "zh": "[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477995)中一条隧道的尽头。跳起斜斩红色果实，即可越过尖刺。"
+    },
+    {
+      "en": "At the end of a tunnel that runs alongside the elevator. Opens the wall next to it.",
+      "zh": "一条与电梯并行的隧道尽头。打开旁边的墙壁。"
+    },
+    {
+      "en": "At the end of the [Secret Room](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477938).",
+      "zh": "[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477938)的尽头。"
+    },
+    {
+      "en": "At the end of the area unlocked with a [Simple Key](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478911)",
+      "zh": "用[简易钥匙](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478911)解锁的区域的尽头。"
+    },
+    {
+      "en": "At the end of the path beneath the [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479055).\n\n_A rune depicting paths away from Pharloom._",
+      "zh": "[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479055)下方小径的尽头。\n\n_一枚描绘着离开法洛姆之路的符文。_"
+    },
+    {
+      "en": "At the end of the path beneath the [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479055). Equip [Silkspeed Anklets](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478216) and drink [Flea Brew](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478025), then run through the room above to reach it.",
+      "zh": "[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479055)下方小径的尽头。装备[丝速脚环](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478216)并喝下[跳蚤酿](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478025)，然后跑过上方房间即可到达。"
+    },
+    {
+      "en": "At the end of the platforming challenge in the room behind a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478969).\n\n_Note: Taking it spawns a few Phacia enemies throughout the room._",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478969)后房间里的平台跳跃挑战的尽头。\n\n_备注：拾取后会在房间各处刷出几只法西亚。_"
+    },
+    {
+      "en": "At the end of the tunnel just above the entrance to the Stage.",
+      "zh": "正对舞台入口上方那条隧道的尽头。"
+    },
+    {
+      "en": "At the end of the vents. Temporarily opens a trapdoor to the corridor below.",
+      "zh": "通风口的尽头。会暂时打开通往下方走廊的活板门。"
+    },
+    {
+      "en": "At the far right side of the Coral Tower's ground floor.",
+      "zh": "珊瑚塔一楼的最右侧。"
+    },
+    {
+      "en": "At the far right side of the dark corridor.",
+      "zh": "黑暗走廊的最右侧。"
+    },
+    {
+      "en": "At the far-left edge of the [secret room.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478785) Bounce over the infested waters and wall-jump up the vertical space to reach it.",
+      "zh": "[密室](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478785)最左侧边缘。跳过受侵染的水域，再沿垂直空间蹬墙跳上去即可到达。"
+    },
+    {
+      "en": "At the highest point of the area, reached via [Clawline](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714).\n\nMay be empty after defeating the [Cogwork Dancers](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606), if [Grindle](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478895) was rescued beforehand.",
+      "zh": "区域最高点，需借助[爪线](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478714)到达。\n\n若在击败[齿轮舞者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606)之前就救出了[格林德尔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478895)，此处可能已经空了。"
+    },
+    {
+      "en": "At the highest point of the flooded room.",
+      "zh": "被水淹没的房间的最高处。"
+    },
+    {
+      "en": "At the north-western edge of the maze. To reach it, go directly left of a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479844) and jump over a few traps to reach a regular wall, then use the [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189) to go up into a secret room.\n\nBe ready for a Drapefly to spawn behind you.",
+      "zh": "迷宫西北边缘。要到达那里，先走到一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479844)的正左侧，跳过几处陷阱来到一面普通墙壁前，再用[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)爬进上方的一间密室。\n\n小心身后会刷出一只垂帘蝇。"
+    },
+    {
+      "en": "At the top of a frosty area.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+      "zh": "一片霜冻地带的上方。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+    },
+    {
+      "en": "At the top of a long series of red fruit. Watch out for flying enemies.",
+      "zh": "一长串红色果实的顶端。当心飞行敌人。"
+    },
+    {
+      "en": "At the top of a passage behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479714). Watch out for falling rocks.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479714)后通道的顶端。当心落石。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+    },
+    {
+      "en": "At the top of a platforming challenge behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479844) below.",
+      "zh": "下方[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479844)后一处平台跳跃挑战的顶端。"
+    },
+    {
+      "en": "At the top of a room behind a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480204).\n\nBring this to [Greyroot](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172)",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480204)后房间的顶端。\n\n把它带给[灰根](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172)"
+    },
+    {
+      "en": "At the top of a room behind the [Locked Door - Apostate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478463) that holds a platforming challenge.",
+      "zh": "[上锁的门 - 背弃者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478463)后房间的顶端，里面藏着一处平台跳跃挑战。"
+    },
+    {
+      "en": "At the top of a secret passage behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478656).\n\n_Note: You'll be attacked by a Vaultkeeper after collecting it._",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478656)后秘密通道的顶端。\n\n_备注：拾取后会被穹库看守袭击。_"
+    },
+    {
+      "en": "At the top of a secret room behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478281). Be ready to fight some more flying enemies.",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478281)后密室的顶端。准备好再战几只飞行敌人。"
+    },
+    {
+      "en": "At the top of a spiky side-room.",
+      "zh": "布满尖刺的侧室的顶端。"
+    },
+    {
+      "en": "At the top of a thin vertical space, reached after clearing the [Rooted Cogs](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478278)",
+      "zh": "一处狭窄竖直空间的顶端，清除[扎根的齿轮](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478278)后即可到达。"
+    },
+    {
+      "en": "At the top of a tunnel reached after an [Arena Battle](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479964).",
+      "zh": "在[竞技场战斗](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479964)之后才能到达的隧道顶端。"
+    },
+    {
+      "en": "At the top of a vertical climb in the room behind the  [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479002)",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479002)后房间里一段垂直攀爬的顶端。"
+    },
+    {
+      "en": "At the top of an air current. Use the [Drifter's Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971) to reach it.",
+      "zh": "一股气流的上方。使用[漂流者斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971)即可到达。"
+    },
+    {
+      "en": "At the top of the area behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479051)\n\nHas a chance to spawn here after beginning the [Silver Bells](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478206) Wish.",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479051)后区域的顶端。\n\n开始[银钟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478206)心愿后，此处有几率刷出。"
+    },
+    {
+      "en": "At the top of the area.",
+      "zh": "区域的顶端。"
+    },
+    {
+      "en": "At the top of the room, reached by letting yourself be grabbed by a Barnark enemy's tongue.",
+      "zh": "房间顶端，让巴纳克用舌头抓住你即可到达。"
+    },
+    {
+      "en": "At the top of the room, reached through a platforming challenge in the room to the left.",
+      "zh": "房间顶端，通过左侧房间里的平台跳跃挑战到达。"
+    },
+    {
+      "en": "At the top of the room.",
+      "zh": "房间顶端。"
+    },
+    {
+      "en": "At the top of the secret room, entered through a hole at the bottom of the rib cage [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=476897).",
+      "zh": "密室顶端，从[此处](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=476897)肋骨笼底部的洞口进入。"
+    },
+    {
+      "en": "At the top of the tunnel.",
+      "zh": "隧道顶端。"
+    },
+    {
+      "en": "At the upper edge of the flooded room. Attack from the western side.",
+      "zh": "被水淹没的房间的上缘。从西侧攻击。"
+    },
+    {
+      "en": "At the upper edge of the room behind the [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478534), found by proceeding through the [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478538).",
+      "zh": "一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478534)后房间的上缘，穿过[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478538)即可找到。"
+    },
+    {
+      "en": "At the very end of the area, reached by hopping the balcony in a [Hidden Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479123) to the west.",
+      "zh": "区域最深处，跳上西侧[隐藏通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479123)里的阳台即可到达。"
+    },
+    {
+      "en": "At the very top of a platforming challenge. You'll need a fair bit of silk!",
+      "zh": "一处平台跳跃挑战的最顶端。你需要不少丝线！"
+    },
+    {
+      "en": "At the very top of the maze. To reach it, go through the right wall and Cling Grip your way up past a spinning blade.\n\nOpens access to the next area.",
+      "zh": "迷宫最顶端。要到达那里，穿过右侧墙壁，再用攀附握柄一路爬升越过一柄旋转刀刃。\n\n打开通往下一区域的道路。"
+    },
+    {
+      "en": "At the very top of the platforming puzzle in the room below.\n\n_Tip: You can hit the bottom of the platforms to change their positions!_",
+      "zh": "下方房间里平台跳跃谜题的最顶端。\n\n_提示：击打平台底部可以改变它们的位置！_"
+    },
+    {
+      "en": "At the very top of the room.",
+      "zh": "房间最顶端。"
+    },
+    {
+      "en": "At the very top of the tower. Hit this [Lever](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480435) a few times and use the [Drifter's Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971) to reach it.",
+      "zh": "塔楼最顶端。击打这根[拉杆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480435)数次，再使用[漂流者斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971)即可到达。"
+    },
+    {
+      "en": "At the water's edge. Attack from the eastern side.",
+      "zh": "水边。从东侧攻击。"
+    },
+    {
+      "en": "At the water's edge. Attack from the western side to reveal a [Mask Shard](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478091).",
+      "zh": "水边。从西侧攻击即可显露一枚[面具碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478091)。"
+    },
+    {
+      "en": "Attack from above or below.",
+      "zh": "从上方或下方攻击。"
+    },
+    {
+      "en": "Attack from above, on the western side.",
+      "zh": "从上方、西侧攻击。"
+    },
+    {
+      "en": "Attack from below.",
+      "zh": "从下方攻击。"
+    },
+    {
+      "en": "Attack from below.\n\n**Required:** [Faydown Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)",
+      "zh": "从下方攻击。\n\n**需求：**[菲绒斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)"
+    },
+    {
+      "en": "Attack from either side to open a path.",
+      "zh": "从任意一侧攻击即可打开通路。"
+    },
+    {
+      "en": "Attack from either side.",
+      "zh": "从任意一侧攻击。"
+    },
+    {
+      "en": "Attack from the east.",
+      "zh": "从东侧攻击。"
+    },
+    {
+      "en": "Attack from the eastern side after dealing with the [Undercrank](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479836).",
+      "zh": "解决掉[下层曲柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479836)后，从东侧攻击。"
+    },
+    {
+      "en": "Attack from the eastern side after exiting the [Chapel of the Witch](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478793).",
+      "zh": "离开[女巫礼拜堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478793)后，从东侧攻击。"
+    },
+    {
+      "en": "Attack from the eastern side after unlocking [Thread Storm](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478061).",
+      "zh": "解锁[丝线风暴](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478061)后，从东侧攻击。"
+    },
+    {
+      "en": "Attack from the eastern side to return to the main room.",
+      "zh": "从东侧攻击即可返回主房间。"
+    }
+  ]
+}

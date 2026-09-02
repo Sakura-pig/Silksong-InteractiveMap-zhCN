@@ -1,0 +1,352 @@
+{
+  "translations": [
+    {
+      "en": "**Delivery**\n\n**Required:**\n- [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) Wish\n- [My Missing Brother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) Wish\n\n**Reward:**\n- 260 Rosaries",
+      "zh": "**配送**\n\n**需求：**\n- [我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) 心愿\n- [我失踪的兄弟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) 心愿\n\n**奖励：**\n- 260 念珠"
+    },
+    {
+      "en": "**Delivery**\n\n**Required:** Complete [Queen's Egg](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479177) Wish\n\n**Reward:**\n- 650 Rosaries",
+      "zh": "**配送**\n\n**需求：**完成 [女王之卵](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479177) 心愿\n\n**奖励：**\n- 650 念珠"
+    },
+    {
+      "en": "**Donate**\n\n300 Rosaries\n\n**Reward:**\n- None",
+      "zh": "**捐献**\n\n300 念珠\n\n**奖励：**\n- 无"
+    },
+    {
+      "en": "**Donate**\n\n500 Rosaries\n\n**Reward:**\n- None",
+      "zh": "**捐献**\n\n500 念珠\n\n**奖励：**\n- 无"
+    },
+    {
+      "en": "**Effect:** Attack by throwing the needle forward. Silk will be expended.\n\n_Tip: You can use this ability to release the [Bell Beast](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477879)._",
+      "zh": "**效果：**向前掷出针刺发动攻击，会消耗丝线。\n\n_提示：你可以用这项能力释放 [钟兽](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477879)。_"
+    },
+    {
+      "en": "**Effect:** Attack by whipping a storm of Silk around",
+      "zh": "**效果：**挥舞丝线风暴席卷四周"
+    },
+    {
+      "en": "**Effect:** Charged attack",
+      "zh": "**效果：**蓄力攻击"
+    },
+    {
+      "en": "**Effect:** Collect more shell shards from defeated creatures",
+      "zh": "**效果：**从击败的生物身上收集更多壳片"
+    },
+    {
+      "en": "**Effect:** Downward drill attack. Deals heavy damage.",
+      "zh": "**效果：**向下钻刺攻击，造成大量伤害。"
+    },
+    {
+      "en": "**Effect:** Fling needle as a harpoon with silk",
+      "zh": "**效果：**以丝线将针刺如鱼叉般掷出"
+    },
+    {
+      "en": "**Effect:** Increases damage taken, but also increases damage dealt by the needle",
+      "zh": "**效果：**受到的伤害增加，但针刺造成的伤害也随之提高"
+    },
+    {
+      "en": "**Effect:** Increases the speed of binding",
+      "zh": "**效果：**提升束缚的速度"
+    },
+    {
+      "en": "**Effect:** Pierce through enemies + brief invincibility",
+      "zh": "**效果：**穿透敌人 + 短暂无敌"
+    },
+    {
+      "en": "**Effect:** Repel Muckmaggots and maggot-based attacks for ~6.5 seconds before breaking. Can be repaired at a bench.",
+      "zh": "**效果：**在损坏前约 6.5 秒内击退泥蛆及蛆类攻击。可在长椅处修复。"
+    },
+    {
+      "en": "**Effect:** Sharpening slate made from cut and polished Flintgem. Temporarily super-heats the needle's blade, imbuing each slash with flame and increasing leathality.",
+      "zh": "**效果：**以切割并打磨过的燧石宝石制成的磨刀石。能让针刺的刃口暂时超高温，使每次挥斩附上火焰并提升杀伤力。"
+    },
+    {
+      "en": "**Effect:** Shield while healing",
+      "zh": "**效果：**治疗时获得护盾"
+    },
+    {
+      "en": "**Effect:** Sprint at blinding speed, beyond one's natural limits.\n\n_Tip: You can press the sprint button while in the air to gain distance quickly._",
+      "zh": "**效果：**以超越自身极限的惊人速度冲刺。\n\n_提示：在空中按下冲刺键可以迅速拉开距离。_"
+    },
+    {
+      "en": "**Effect:** Wall-jump",
+      "zh": "**效果：**蹬墙跳"
+    },
+    {
+      "en": "**Effect:** When thrown, forms an electrical orb",
+      "zh": "**效果：**掷出时会形成电光球体"
+    },
+    {
+      "en": "**Enemies**:\n- 1 Choristor, 1 Reed\n- 1 Choir Flyer, 1 Choir Pouncer, 1 Clawmaiden\n- 1 Choristor, 1 Choir Bellbearer\n- 2 Reed, 1 Clawmaiden (after 1 Reed defeated)",
+      "zh": "**敌人：**\n- 1 唱诗童，1 芦苇\n- 1 唱诗飞虫，1 唱诗扑击者，1 爪女\n- 1 唱诗童，1 唱诗持铃者\n- 2 芦苇，1 爪女（在击败 1 只芦苇后）"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Choristor, 1x Reed, 1x Envoy\n- 2x Choristor\n- 1x Choir Bellbearer, 1x Reed\n- 2x Minister\n- 2x Maestro\n- 1x Choir Clapper\n- 1x Choir Bellbearer, 2x Reed\n- 2x Choir Bellbearer, 1x Choristor\n- 1x Choir Bellbearer, 2x Minister\n- 1x Maestro, 1x Reed\n- 2x Choir Clapper",
+      "zh": "**敌人：**\n- 1x 唱诗童，1x 芦苇，1x 使者\n- 2x 唱诗童\n- 1x 唱诗持铃者，1x 芦苇\n- 2x 大臣\n- 2x 乐师\n- 1x 唱诗敲钟者\n- 1x 唱诗持铃者，2x 芦苇\n- 2x 唱诗持铃者，1x 唱诗童\n- 1x 唱诗持铃者，2x 大臣\n- 1x 乐师，1x 芦苇\n- 2x 唱诗敲钟者"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Filntstone Flyer, 1x Smelt Shoveller, 1x Smokerock Sifter\n- 1x Flintflame Flyer\n- 1x Deep Diver, 1x Smokerock Sifter, 1x Flintstone Flyer\n- 2x Flintflame Flyer",
+      "zh": "**敌人：**\n- 1x 燧石飞虫，1x 熔炼铲土者，1x 烟岩筛土者\n- 1x 燧火飞虫\n- 1x 深潜者，1x 烟岩筛土者，1x 燧石飞虫\n- 2x 燧火飞虫"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Skarr Stalker\n- 2x Skarrwing\n- 1x Skarr Scout, 1x Spear Skarr\n- 2x Skarr Scout\n- 1x Spear Skarr, 1x Skarr Stalker\n\n**In Act 3:**\n- 1x Skarr Scout + 1x Skarr Stalker\n- 2x Spear Skarr\n- 1x Spear Skarr + 1x Skarr Stalker",
+      "zh": "**敌人：**\n- 1x 斯卡潜行者\n- 2x 斯卡之翼\n- 1x 斯卡斥候，1x 持枪斯卡\n- 2x 斯卡斥候\n- 1x 持枪斯卡，1x 斯卡潜行者\n\n**第三幕中：**\n- 1x 斯卡斥候 + 1x 斯卡潜行者\n- 2x 持枪斯卡\n- 1x 持枪斯卡 + 1x 斯卡潜行者"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Smelt Shoveller + 1x Flintstone Flyer\n- 1x Smokerock Sifter\n- 2x Flintstone Flyer\n- 1x Flintstone Flyer + 1x Smokerock Sifter\n- 1x Smelt Shoveller + 1x Smokerock Sifter",
+      "zh": "**敌人：**\n- 1x 熔炼铲土者 + 1x 燧石飞虫\n- 1x 烟岩筛土者\n- 2x 燧石飞虫\n- 1x 燧石飞虫 + 1x 烟岩筛土者\n- 1x 熔炼铲土者 + 1x 烟岩筛土者"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Undercrank + 1x Underloft\n- 1x Undercrank + 1x Underpoke\n\n_Tip: Kill the first Undercrank with tools before you get locked in for an easier fight!_",
+      "zh": "**敌人：**\n- 1x 下层曲柄 + 1x 下层阁虫\n- 1x 下层曲柄 + 1x 下层刺虫\n\n_提示：在房间上锁之前先用工具干掉第一只下层曲柄，战斗会轻松得多！_"
+    },
+    {
+      "en": "**Enemies:**\n- 1x Underworker, 1x Underloft\n- 1x Underworker, 1x Underloft, 1x Undersweep\n- 1x Underloft, 1x Undercrank\n- 1x Undercrank (breaks floor and dies)\n- 1x Underloft, 1x Underpoke",
+      "zh": "**敌人：**\n- 1x 下层工人，1x 下层阁虫\n- 1x 下层工人，1x 下层阁虫，1x 下层扫掠者\n- 1x 下层阁虫，1x 下层曲柄\n- 1x 下层曲柄（撞破地板后死亡）\n- 1x 下层阁虫，1x 下层刺虫"
+    },
+    {
+      "en": "**Enemies:**\n- 2x Cogwork Clapper",
+      "zh": "**敌人：**\n- 2x 齿轮敲钟者"
+    },
+    {
+      "en": "**Enemies:**\n- 2x Dreg Catcher\n- 1x Thread Raker\n\nDuring Act 3:\n- 2x Dreg Catcher\n- 1x Dreg Catcher + 1x Roachcatcher\n- 2x Threadraker",
+      "zh": "**敌人：**\n- 2x 渣捕者\n- 1x 扯丝者\n\n第三幕期间：\n- 2x 渣捕者\n- 1x 渣捕者 + 1x 捕蟑人\n- 2x 扯丝者"
+    },
+    {
+      "en": "**Enemies:**\n- 2x Phacia\n- 1x Splinterhorn + 1x Splinter\n- 1x Splinterhorn + 1x Splinter + 1x Phacia",
+      "zh": "**敌人：**\n- 2x 法西亚\n- 1x 碎刺角 + 1x 碎刺\n- 1x 碎刺角 + 1x 碎刺 + 1x 法西亚"
+    },
+    {
+      "en": "**Enemies:**\n- 2x Stilkin\n- 2x Stilkin Trapper \n- 3x Swamp Squit\n- 1x Stilkin Trapper + 1x Stilkin \n- 2x Swamp Squit + 1x Stilkin Trapper\n- [Groal The Great](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478861)",
+      "zh": "**敌人：**\n- 2x 斯蒂尔金\n- 2x 斯蒂尔金捕猎者\n- 3x 沼泽斯奎特\n- 1x 斯蒂尔金捕猎者 + 1x 斯蒂尔金\n- 2x 沼泽斯奎特 + 1x 斯蒂尔金捕猎者\n- [伟大的格罗尔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478861)"
+    },
+    {
+      "en": "**Enemies:**\n- ??",
+      "zh": "**敌人：**\n- ？？"
+    },
+    {
+      "en": "**Enemies:**\n- Choir Hornhead x1 + Choir Flyer x1 + Choristor x1\n- Choir Hornhead x1 + Choir Elder x1 + Choir Pouncer x1\n- Choir Flyer x1 + Reed x1 + Choir Bellbearer x1\n- Choristor x1 + Choir Pouncer x1 + Choir Flyer x1 + Choir Bellbearer x1\n- Vaultkeeper x1",
+      "zh": "**敌人：**\n- 唱诗角头 x1 + 唱诗飞虫 x1 + 唱诗童 x1\n- 唱诗角头 x1 + 唱诗长者 x1 + 唱诗扑击者 x1\n- 唱诗飞虫 x1 + 芦苇 x1 + 唱诗持铃者 x1\n- 唱诗童 x1 + 唱诗扑击者 x1 + 唱诗飞虫 x1 + 唱诗持铃者 x1\n- 穹库看守 x1"
+    },
+    {
+      "en": "**Enemies:**\n- Cogwork Choirbug x2\n- Cogwork Spine x3 + Cogwork Cleanser x1\n- Cogworker x2\n- Cogwork Choirbug x1 + Cogwork Defender x1\n- Cogworker x2\n- Cogwork Defender x1",
+      "zh": "**敌人：**\n- 齿轮唱诗虫 x2\n- 齿轮脊刺 x3 + 齿轮清洁者 x1\n- 齿轮工人 x2\n- 齿轮唱诗虫 x1 + 齿轮卫士 x1\n- 齿轮工人 x2\n- 齿轮卫士 x1"
+    },
+    {
+      "en": "**Enemies:**\n- Scabfly\n- Guardfly",
+      "zh": "**敌人：**\n- 痂蝇\n- 守卫蝇"
+    },
+    {
+      "en": "**Enemies:**\n- Skarr Scout x1\n- Skarrlid x2\n- Skarrwing x2\n- Skarr Scout x1 + Skarrwing x1",
+      "zh": "**敌人：**\n- 斯卡斥候 x1\n- 斯卡盾 x2\n- 斯卡之翼 x2\n- 斯卡斥候 x1 + 斯卡之翼 x1"
+    },
+    {
+      "en": "**Grand Hunt**\n\n[Broodmother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255)\n\n**Reward:**\n- Heavy Rosary String",
+      "zh": "**大型狩猎**\n\n[育母](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255)\n\n**奖励：**\n- 沉重的念珠串"
+    },
+    {
+      "en": "**Grand Hunt**\n\n[Savage Beastfly](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478844)\n\n**Reward:**\n- [Mask Shard](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478800)",
+      "zh": "**大型狩猎**\n\n[凶暴野兽蝇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478844)\n\n**奖励：**\n- [面具碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478800)"
+    },
+    {
+      "en": "**Hunt**\n\n**Reward:**\n- Heavy Rosary Necklace (220 Rosaries)",
+      "zh": "**狩猎**\n\n**奖励：**\n- 沉重的念珠项链（220 念珠）"
+    },
+    {
+      "en": "**Hunt**\n\n- Seared Organs - Harvested with:\n    - [Flintslate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477986)\n    - [Pimpillo](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478964)\n    - [Voltvessels](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479121)\n    - [Wispfire Lantern](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479156)\n- Shredded Organs - Harvested with:\n    - [Conchcutter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479230) \n    - [Sawtooth Circlet](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478726)\n    - [Cogwork Wheel](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478725)\n    - [Delver's Drill](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478577)\n    - [Architect Crest](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478745) [Charge Attacks](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478510) \n    - [Beast Crest](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478020) Plunging Attacks\n- Skewered Organs - Harvested with:\n    - [Longpin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478158)\n    - [Sting Shard](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477917)\n\n**Reward:**\n- [Longclaw](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479240)\n\n_Note: If the Wish isn't completed by Act 3, [Runt](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=481481) will appear in the same location to give you an identical Wish with the same reward._",
+      "zh": "**狩猎**\n\n- 灼烧器官 - 用以下方式采集：\n    - [燧石板](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477986)\n    - [皮皮罗](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478964)\n    - [伏特容器](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479121)\n    - [幽火灯笼](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479156)\n- 碎裂器官 - 用以下方式采集：\n    - [海螺切割者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479230)\n    - [锯齿环饰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478726)\n    - [齿轮轮](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478725)\n    - [掘者之钻](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478577)\n    - [建筑师徽记](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478745) [蓄力攻击](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478510)\n    - [野兽徽记](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478020) 下砸攻击\n- 穿刺器官 - 用以下方式采集：\n    - [长针](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478158)\n    - [螫刺碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477917)\n\n**奖励：**\n- [长爪](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479240)\n\n_备注：如果到第三幕仍未完成该心愿，[小不点](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=481481) 会出现在同一地点，交付同样的心愿与奖励。_"
+    },
+    {
+      "en": "**Note: Will disappear after breaking all of the bindings outside the cell.**\n\n_Penitent, First of the First._\n\n_Guilty of the sin of apostasy._\n\n_Penance by constriction._\n\n_Absolution denied._",
+      "zh": "**备注：打破牢房外全部束缚后，此物将消失。**\n\n_忏悔者，第一中的第一。_\n\n_犯有背弃之罪。_\n\n_以绞缚作为苦修。_\n\n_赦免被拒。_"
+    },
+    {
+      "en": "**Note:** A [creepy Easter Egg](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479692) can only be activated _before_ killing Widow.\n\n**Reward:** [Needolin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199) Silk Skill",
+      "zh": "**备注：**一个[诡异的彩蛋](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479692)只能在杀死寡妇_之前_触发。\n\n**奖励：**[尼多林](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199) 丝线技艺"
+    },
+    {
+      "en": "**Objective:** [The Lost Fleas](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477857)\n\n\n[Flea Caravan second location](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478022)",
+      "zh": "**目标：**[失踪的跳蚤](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477857)\n\n\n[跳蚤商队第二处位置](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478022)"
+    },
+    {
+      "en": "**Objective:** [The Old Hearts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**Next Objective:** ??\n\n_Enlivened heart of Crust King Khann. It beats deep and slow._",
+      "zh": "**目标：**[古老之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**下一目标：**？？\n\n_甲壳王·卡恩的苏醒之心。它搏动得深沉而缓慢。_"
+    },
+    {
+      "en": "**Objective:** [The Old Hearts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**Next Objective:** ??\n\n_Enlivened heart of Nyleth. It beats faint and fast._",
+      "zh": "**目标：**[古老之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**下一目标：**？？\n\n_尼莱斯的苏醒之心。它搏动得微弱而急促。_"
+    },
+    {
+      "en": "**Objective:** [The Old Hearts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**Next Objective:** ??\n\n_Enlivened heart of Skarrsinger Karmelita. Its beat is steady and strong._",
+      "zh": "**目标：**[古老之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387)  \n**下一目标：**？？\n\n_斯卡歌者·卡梅利塔的苏醒之心。它的搏动沉稳而有力。_"
+    },
+    {
+      "en": "**Previous Location:** [Grand Gate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480277)\n\nMay only appear here after completing [The Old Hearts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387) / [Ecstasy of the End](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479444)",
+      "zh": "**上一地点：**[巨门](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480277)\n\n只有在完成[古老之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479387) / [终焉狂喜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479444)后才会出现在此处"
+    },
+    {
+      "en": "**Previous Location:** [Seth in Greymoor](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)\n\n**Next Location:** [Grand Gate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480277)\n or [Fleatopia](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479641)",
+      "zh": "**上一地点：**[灰沼的塞斯](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)\n\n**下一地点：**[巨门](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480277)\n 或 [跳蚤乐园](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479641)"
+    },
+    {
+      "en": "**Previous Location:** [Shellwood](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479640)\n\n\n**Next Location:** [Fleatopia](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479641)",
+      "zh": "**上一地点：**[壳木](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479640)\n\n\n**下一地点：**[跳蚤乐园](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479641)"
+    },
+    {
+      "en": "**Previous Location:** [Shrine Guardian Seth](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479401) \n \n**Next Location:** [Shellwood](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479640)",
+      "zh": "**上一地点：**[圣祠守卫·塞斯](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479401) \n \n**下一地点：**[壳木](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479640)"
+    },
+    {
+      "en": "**Previous Objective:** [Grand Gate](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478544)  \n**Next Objectives:** \n- [Conductor's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\n- [Architect's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\n- [Vaultkeeper's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)",
+      "zh": "**上一目标：**[巨门](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478544)  \n**下一目标：**\n- [指挥家的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\n- [建筑师的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\n- [穹库看守的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)"
+    },
+    {
+      "en": "**Previous Objective:** [Silent Halls](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478547)  \n**Next Objective:** [Pharloom's Crown](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479087)",
+      "zh": "**上一目标：**[寂静大厅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478547)  \n**下一目标：**[法洛姆之冠](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479087)"
+    },
+    {
+      "en": "**Previous Objectives:**\n- [Conductor's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\n- [Architect's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\n- [Vaultkeeper's Melody](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)  \n\n**Next Objective:** [Pale Monarch](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479100)",
+      "zh": "**上一目标：**\n- [指挥家的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478609)\n- [建筑师的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478610)\n- [穹库看守的旋律](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478611)  \n\n**下一目标：**[苍白君主](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479100)"
+    },
+    {
+      "en": "**Required:**\n- Take [Twisted Bud](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478783) to [Greyroot](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172)\n- Complete [Rite of Rebirth](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792) Wish\n- Complete [Infestation Operation](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814) Wish\n\n**Slots:**\n- 2 Red\n- 3 Blue",
+      "zh": "**需求：**\n- 将[扭曲之芽](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478783)带给[灰根](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172)\n- 完成[重生仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792)心愿\n- 完成[除虫行动](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814)心愿\n\n**插槽：**\n- 2 红\n- 3 蓝"
+    },
+    {
+      "en": "**Required:**\n- [Faydown Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)\n- [Cogheart Piece 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478685) \n- [Cogheart Piece 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478896)\n- [Cogheart Piece 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479106)",
+      "zh": "**需求：**\n- [菲绒斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)\n- [齿轮之心部件 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478685)\n- [齿轮之心部件 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478896)\n- [齿轮之心部件 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479106)"
+    },
+    {
+      "en": "**Required:**\n- [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) Wish\n- [My Missing Brother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) Wish\n\n\n**Delivery Wishes:**\n- Bone Bottom Supplies (Repeatable)\n- Pilgrim's Rest Supplies (Repeatable)\n- Songclave Supplies (Repeatable)\n- Fleatopia Supplies (Repeatable)\n- [Queen's Egg](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479177)\n- [Liquid Lacquer](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479199)",
+      "zh": "**需求：**\n- [我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) 心愿\n- [我失踪的兄弟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) 心愿\n\n\n**配送心愿：**\n- 骨底补给（可重复）\n- 朝圣者之憩补给（可重复）\n- 颂歌堂补给（可重复）\n- 跳蚤乐园补给（可重复）\n- [女王之卵](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479177)\n- [液体漆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479199)"
+    },
+    {
+      "en": "**Required:** \n- [Statue Essence 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479412)\n- [Statue Essence 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479411)\n- [Statue Essence 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479414)\n- [Flower Essence 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479410)\n- [Flower Essence 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479413)\n- [Palestag](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408)\n- [Sacred Shrine](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479422)",
+      "zh": "**需求：**\n- [雕像精华 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479412)\n- [雕像精华 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479411)\n- [雕像精华 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479414)\n- [花之精华 1](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479410)\n- [花之精华 2](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479413)\n- [苍白鹿](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408)\n- [神圣圣祠](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479422)"
+    },
+    {
+      "en": "**Required:**  Defeat [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)\n\n**Effect:** Play songs that can open special Needolin Doors, reveal secret lore, and make enemies / NPCs sing.",
+      "zh": "**需求：**击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)\n\n**效果：**演奏乐曲可打开特殊的尼多林之门、揭示秘密传说，并让敌人 / NPC 一同歌唱。"
+    },
+    {
+      "en": "**Required:** 1 Craftmetal\n\n**Effect:** Winged cogwork companion that will seek nearby enemies and attack",
+      "zh": "**需求：**1 工艺金属\n\n**效果：**有翼的齿轮伙伴，会搜寻附近的敌人并发动攻击"
+    },
+    {
+      "en": "**Required:** 70 Rosaries",
+      "zh": "**需求：**70 念珠"
+    },
+    {
+      "en": "**Required:** Acquire 25 tools\n\nCan be purchased from [Twelfth Architect](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478723) for 110 Rosaries\n\nUsed to unlock the [Chapel of the Architect](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478743)",
+      "zh": "**需求：**收集 25 件工具\n\n可从[第十二位建筑师](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478723)处以 110 念珠购买\n\n用于解锁[建筑师礼拜堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478743)"
+    },
+    {
+      "en": "**Required:** After ??\n\n Can be purchased from [Frey](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478203) for 880 Rosaries\n\n**Effect:** Extends the act of binding, but increases its healing effect",
+      "zh": "**需求：**？？之后\n\n可从[弗雷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478203)处以 880 念珠购买\n\n**效果：**延长束缚的持续时间，但会提升其治疗效果"
+    },
+    {
+      "en": "**Required:** At the top of the [Skull Cavern](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477968). You'll need to reach the bottom before it becomes accessible.",
+      "zh": "**需求：**位于[颅骨洞窟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477968)顶部。你需要先抵达底部，它才会开放。"
+    },
+    {
+      "en": "**Required:** Bring [Twisted Bud](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478783) to [Greyroot](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172) after completing the [Rite of the Pollip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173) Wish.\n\n**Wayfarer**\n\n**Warning: Accepting this Wish will send you [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478793), force you to equip a new moveset, and strip you of your ability to equip tools and silk skills. You can't change Crests, either.**\n\nTo get rid of the parasite - talk to [Yarnaby](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478268) and complete the [Infestation Operation](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814) Wish.",
+      "zh": "**需求：**完成[波利普仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173)心愿后，将[扭曲之芽](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478783)带给[灰根](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478172)。\n\n**旅者**\n\n**警告：接受此心愿会将你送往[此处](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478793)，强制你装备一套全新的招式组合，并剥夺你装备工具与丝线技艺的能力。你也不能更换徽记。**\n\n要摆脱寄生虫——去找[亚纳比](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478268)并完成[除虫行动](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814)心愿。"
+    },
+    {
+      "en": "**Required:** Complete [Advanced Alchemy](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479278) Wish\n\n**Effect:** Plasmium Phials can be crafted infinitely for free",
+      "zh": "**需求：**完成[进阶炼金术](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479278)心愿\n\n**效果：**浆质药瓶可无限免费制作"
+    },
+    {
+      "en": "**Required:** Complete [Balm for The Wounded](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933) Wish",
+      "zh": "**需求：**完成[伤者之慰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933)心愿"
+    },
+    {
+      "en": "**Required:** Complete [Berry Picking](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477876) Wish\n\n**Effect:** Upon taking damage, silk is formed",
+      "zh": "**需求：**完成[采摘浆果](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477876)心愿\n\n**效果：**受到伤害时会凝聚丝线"
+    },
+    {
+      "en": "**Required:** Complete [Broodfeast](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865) Wish\n\n**Effect:** Increases the range of needle",
+      "zh": "**需求：**完成[育母盛宴](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865)心愿\n\n**效果：**提升针刺的攻击范围"
+    },
+    {
+      "en": "**Required:** Complete [Chapel of the Architect](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478743)\n\n**Slots:**\n- 3 Red\n- 2 Blue\n- 2 Yellow",
+      "zh": "**需求：**完成[建筑师礼拜堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478743)\n\n**插槽：**\n- 3 红\n- 2 蓝\n- 2 黄"
+    },
+    {
+      "en": "**Required:** Complete [Chapel of the Beast](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478018)\n\n**Slots:**\n- 2 Red\n- 2 Yellow",
+      "zh": "**需求：**完成[野兽礼拜堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478018)\n\n**插槽：**\n- 2 红\n- 2 黄"
+    },
+    {
+      "en": "**Required:** Complete [Chapel of the Wanderer](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478239)\n\n**Slots:**\n- 1 Red\n- 2 Blue\n- 3 Yellow",
+      "zh": "**需求：**完成[漫游者礼拜堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478239)\n\n**插槽：**\n- 1 红\n- 2 蓝\n- 3 黄"
+    },
+    {
+      "en": "**Required:** Complete [Dark Hearts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479448) Wish",
+      "zh": "**需求：**完成[黑暗之心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479448)心愿"
+    },
+    {
+      "en": "**Required:** Complete [Fastest in Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479193) Wish",
+      "zh": "**需求：**完成[法洛姆最快](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479193)心愿"
+    },
+    {
+      "en": "**Required:** Complete [Great Taste of Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889) Wish.\n\nBring it to [Pinmaster Plinney](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478210).",
+      "zh": "**需求：**完成[法洛姆美味](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889)心愿。\n\n将它带给[别针大师·普林尼](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478210)。"
+    },
+    {
+      "en": "**Required:** Complete [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207)\n\nCan be purchased from [Frey](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478203) for 270 Rosaries",
+      "zh": "**需求：**完成[我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207)\n\n可从[弗雷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478203)处以 270 念珠购买"
+    },
+    {
+      "en": "**Required:** Complete [Rite of the Pollip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173) Wish\n\n**Effect:** Applies venom to equipped Tools",
+      "zh": "**需求：**完成[波利普仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478173)心愿\n\n**效果：**为已装备的工具涂上毒液"
+    },
+    {
+      "en": "**Required:** Complete [Roach Guts](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478356) Wish\n\n**Effect:** Leaves spikes on the ground, damaging enemies that step on them.\n\n_Note: In Act 3, it will appear on the floor inside the hut._",
+      "zh": "**需求：**完成[蟑螂内脏](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478356)心愿\n\n**效果：**在地面留下尖刺，伤害踩上去的敌人。\n\n_备注：第三幕中，它会出现在小屋内的地板上。_"
+    },
+    {
+      "en": "**Required:** Complete [Savage Beastfly](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799) Wish",
+      "zh": "**需求：**完成[凶暴野兽蝇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799)心愿"
+    },
+    {
+      "en": "**Required:** Complete [The Hidden Hunter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446)",
+      "zh": "**需求：**完成[隐藏的猎人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446)"
+    },
+    {
+      "en": "**Required:** Complete [The Lost Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244) Wish\n\nCan be purchased from [Jubilana](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) for 180 Rosaries",
+      "zh": "**需求：**完成[失踪的商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244)心愿\n\n可从[朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)处以 180 念珠购买"
+    },
+    {
+      "en": "**Required:** Complete [The Lost Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244) Wish\n\nCan be purchased from [Jubilana](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) for 210 Rosaries",
+      "zh": "**需求：**完成[失踪的商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244)心愿\n\n可从[朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)处以 210 念珠购买"
+    },
+    {
+      "en": "**Required:** Complete [The Lost Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244) Wish\n\nCan be purchased from [Jubilana](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) for 320 Rosaries\n\n**Effect:** Expands the range of the [Needolin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199), and makes Needolin dialogue / lore appear and cycle faster.",
+      "zh": "**需求：**完成[失踪的商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244)心愿\n\n可从[朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)处以 320 念珠购买\n\n**效果：**扩大[尼多林](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478199)的侦测范围，并让尼多林的对话 / 传说出现和循环得更快。"
+    },
+    {
+      "en": "**Required:** Complete [The Lost Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244) Wish\n\nCan be purchased from [Jubilana](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) for 500 Rosaries",
+      "zh": "**需求：**完成[失踪的商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479244)心愿\n\n可从[朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)处以 500 念珠购买"
+    },
+    {
+      "en": "**Required:** Complete [The Threadspun Town](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478028) Objective",
+      "zh": "**需求：**完成[丝线织成的小镇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478028)目标"
+    },
+    {
+      "en": "**Required:** Complete [The Threadspun Town](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478028) Objective\n\n**Store:**\n- [Memory Locket ](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478204)- 330 Rosaries\n- Rosary Necklace - 140 Rosaries\n\n_After completing [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207):_\n- [Multibinder](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478345) - 880 Rosaries\n- [Spool Fragment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478347) - 270 Rosaries\n- Shard Bundle - 50 Rosaries\n\n_After acquiring your own [Bellhome](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171):_\n- Desk - 380 Rosaries\n- Gleamlights - 320 Rosaries\n- Bell Lacquer - 520 Rosaries\n- Personal Spa - 1100 Rosaries\n- Gramophone - 490 Rosaries (after giving all Psalm Cylinders to [Vaultkeeper Cardinius](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478640))",
+      "zh": "**需求：**完成[丝线织成的小镇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478028)目标\n\n**商店：**\n- [记忆挂坠](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478204)- 330 念珠\n- 念珠项链 - 140 念珠\n\n_完成[我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207)后：_\n- [多重束缚器](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478345) - 880 念珠\n- [线轴碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478347) - 270 念珠\n- 碎片捆 - 50 念珠\n\n_获得自己的[钟之家](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171)后：_\n- 书桌 - 380 念珠\n- 辉光灯 - 320 念珠\n- 钟漆 - 520 念珠\n- 私人温泉 - 1100 念珠\n- 留声机 - 490 念珠（将全部圣咏圆筒交给[穹库看守·卡迪纽斯](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478640)后）"
+    },
+    {
+      "en": "**Required:** Complete [Trail's End](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479237) Wish\n\n**Effect:** Rebounds between enemies and hard surfaces",
+      "zh": "**需求：**完成[路途尽头](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479237)心愿\n\n**效果：**在敌人与坚硬表面之间弹射"
+    },
+    {
+      "en": "**Required:** Complete a race with [Sprintmaster Swift](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479192) after you deliver three hearts to the Snail Shamans in [ACT 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)",
+      "zh": "**需求：**在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中将三颗心脏交给蜗牛萨满后，与[冲刺大师·斯威夫特](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479192)完成一场赛跑"
+    },
+    {
+      "en": "**Required:** Complete all donation wishes in Bellhart\n- [Restoration of Bellhart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)\n- [Bellhart's Glory](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797)\n\nAfterwards, talk to [Pavo](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478202) to get the key.",
+      "zh": "**需求：**完成钟心的全部捐献心愿\n- [钟心的修复](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)\n- [钟心之荣光](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797)\n\n之后，与[帕沃](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478202)对话即可获得钥匙。"
+    }
+  ]
+}

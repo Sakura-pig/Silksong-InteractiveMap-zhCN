@@ -1,0 +1,132 @@
+# 《空洞骑士：丝之歌》互动地图 Mod 简体中文汉化
+
+[![Mod 来源](https://img.shields.io/badge/NexusMods%20Mod%20420-Interactive%20Map-blue)](https://www.nexusmods.com/hollowknightsilksong/mods/420)
+
+对 NexusMods 上的 **Interactive Map for Silksong**（mod id 420，`SilkSongMapInteractive.dll`）的完整简体中文汉化。
+该 mod 为《空洞骑士：丝之歌》添加一张**全交互式游戏内地图**：支持缩放、平移、地点标记、路径导航、进度追踪与小地图。
+
+本项目将 mod 在游戏内显示的全部英文/法文文本翻译为简体中文，并提供两种术语标准的汉化版本。
+
+---
+
+## ✨ 汉化范围
+
+| 内容 | 数量 | 说明 |
+|---|---|---|
+| 游戏内 UI 硬编码字符串 | **101 条** | 按钮、通知（路径显示/居中/模式切换/新任务）、操作说明面板、加载提示等（原版英/法混合，全部译中） |
+| 地图标题/区域/地点名称 | **2004 处** | 1898 个地点 + 区域 + NPC + 敌人 + 物品 + 任务名 |
+| 地点描述（MapGenie 维基体） | **1392 条** | 任务要求/奖励/敌人列表/物品效果/背景设定，保留 Markdown 与链接 |
+| 分组/分类 | 8 组 + 47 分类 | 兴趣点/地点/收集品/物品/装备/敌人/任务/其他 |
+
+> ⚠️ **刻意保留英文的内容**：代码中用作进度追踪**查找键**的任务名/敌人名/NPC 名（如 `Citadel Seeker`、`Bone Hunter`）在 mod 逻辑中按英文名匹配游戏数据，翻译会破坏追踪/击杀统计；它们在地图数据中**显示的名称已翻译**，且任务通知名称取自游戏自身本地化，因此游戏内不会出现英文。
+
+---
+
+## 📦 目录结构
+
+```
+Silksong-InteractiveMap-zhCN/
+├── original/                        # 英文原件（对照参考）
+│   ├── SilkSongMapInteractive.dll   # 原版 mod（NexusMods 420，请从 Nexus 下载支持作者）
+│   ├── mapdata.en.json              # 英文原始地图数据（1.6MB，内嵌资源提取）
+│   └── UI_strings.en.txt            # DLL 内嵌代码字符串全文（含 UI 文本与内部键，0x偏移制表）
+├── translations/                    # 翻译对照（英→中）
+│   ├── 术语表.json                  # 1270 条核心术语对照（含修车组标准修正）
+│   ├── UI界面字符串.json            # mod 界面硬编码字符串对照
+│   ├── 描述结构短语.json            # 描述中结构化短语对照（**Required:** → **需求：**）
+│   ├── 修车组标准术语对照表.md      # 修车组 55 组术语（原译 → 标准）
+│   ├── 地点描述翻译_00~15.json      # 1392 条地点描述翻译（分 16 批）
+│   ├── mapdata.zh-CN.修车组标准.json # 修车组标准版完整地图数据
+│   └── mapdata.zh-CN.基础版.json     # 基础版完整地图数据
+└── output/                          # 最后一版汉化 DLL 输出
+    ├── SilkSongMapInteractive.zh-CN.修车组标准.dll   # ★ 推荐
+    └── SilkSongMapInteractive.zh-CN.基础版.dll
+```
+
+---
+
+## 🚀 使用方法
+
+### 前置需求
+- 《空洞骑士：丝之歌》(Hollow Knight: Silksong)
+- [BepInEx 5](https://docs.bepinex.dev/)（mod 依赖 `BepInEx`、`0Harmony`、`UnityEngine` 等，随原版 mod 的环境即可）
+
+### 安装步骤
+1. 下载原版 mod：[NexusMods - Interactive Map for Silksong](https://www.nexusmods.com/hollowknightsilksong/mods/420)，确认 `BepInEx\plugins\SilkSongMapInteractive.dll` 存在；
+2. **备份原文件** `BepInEx\plugins\SilkSongMapInteractive.dll`；
+3. 从 `output/` 选择**一个**版本，复制到 `BepInEx\plugins\` 并重命名为 `SilkSongMapInteractive.dll`（先删除/移走原文件）；
+4. 启动游戏。
+
+> ⚠️ **两个版本不要同时放入 `plugins` 目录**——BepInEx 会同时加载同名程序集导致冲突，只保留一个。
+
+### 版本选择
+
+| 版本 | 适用场景 |
+|---|---|
+| **修车组标准版**（推荐） | 同时使用【修车组】汉化包（SilksongFontsInject）的玩家；术语与游戏内文本完全一致 |
+| 基础版 | 仅需 mod 界面汉化，术语按通用风格 |
+
+---
+
+## 🧭 翻译术语（节选）
+
+| 英文 | 基础版 | 修车组标准 |
+|---|---|---|
+| Pharloom | 法洛姆 | 法洛姆 |
+| Rosary | 念珠 | 念珠 |
+| Shellwood | 壳木 | **甲木林** |
+| Blasted Steps | 焦灼阶梯 | **蚀阶** |
+| Memorium | 纪念馆 | **忆廊** |
+| Moss Grotto | 苔藓石窟 | **苔穴** |
+| Court of Craws | 鸦庭 | **腐囊虫庭** |
+| Craw | 鸦 | **腐囊虫** |
+| Skarr | 斯卡 | **斯卡尔** |
+| Widow | 寡妇 | **黑寡妇** |
+| Phantom | 幻影 | **幽影** |
+| Moss Mother | 苔藓之母 | **苔翼母虫** |
+| Last Judge | 最后的审判者 | **末代裁决者** |
+| First Sinner | 第一罪人 | **原罪者** |
+| The Unravelled | 解缚者 | **散茧魂渊** |
+| Choir Flyer | 唱诗飞虫 | **圣咏飞卒** |
+| Bellhome | 钟之家 | **钟居** |
+| The Threadspun Town | 丝线织成的小镇 | **纺络** |
+
+**修车组标准**依据【修车组】《空洞骑士：丝之歌》汉化包 v1.3.2 的术语替换表（`replacements.csv` / `翻译改动对照表.xlsx`）逐条校对，共修正 55+ 处核心术语与 330+ 处文本，与修车组字体注入插件在游戏内显示的文本保持一致。完整对照见 `translations/修车组标准术语对照表.md`。
+
+---
+
+## 🔧 汉化是如何实现的（技术说明）
+
+原 mod 为 BepInEx 插件，文本存储于两处：
+
+1. **代码内嵌字符串**（`#US` 元数据堆，UTF-16）：UI 按钮、通知、操作面板等硬编码文本（原版为英文/法文混杂）。
+2. **内嵌资源 `mapdata.json`**（MapGenie 维基数据导出，1.6MB）：全部地点/区域/NPC/敌人/物品/任务名称与描述。
+
+汉化采用**直接修补 DLL** 的方式：
+- 原地重建 `#US` 堆并重映射全部 `ldstr` 令牌（2222 处），无需改动任何方法逻辑；
+- 以压缩格式（去除缩进）替换内嵌 `mapdata.json`（中文版更紧凑，体积反而更小）；
+- 文件大小与结构保持不变（16,693,248 字节），仅替换文本资源。
+
+翻译流程：核心术语表人工校对 + 1392 条描述由并行翻译引擎依据术语表/短语表产出，逐条校验（无遗漏、URL 原样保留）。
+
+---
+
+## ❓ FAQ
+
+**Q：装了汉化后，地图里的名字和游戏里的名字不一样？**
+A：地图标记名称来自本 mod 的数据。若使用修车组汉化包，请用"修车组标准版"以保证一致；基础版与游戏官方中文可能略有出入。
+
+**Q：为什么有些文本还是英文？**
+A：任务名/敌人名/NPC 名作为代码内的进度追踪查找键保留英文（见上文"刻意保留英文"）；场景名、存档字段等内部标识不显示给玩家。
+
+**Q：mod 更新了怎么办？**
+A：汉化随原版版本更新，新版本发布后请重新下载对应汉化。
+
+---
+
+## 📜 致谢与免责声明
+
+- 原版 mod：[Interactive Map for Silksong](https://www.nexusmods.com/hollowknightsilksong/mods/420)（NexusMods），版权归原作者所有；本仓库的 `original/` 仅供对照研究，请从 Nexus 下载原版并支持原作者。
+- 术语标准参考：【修车组】《空洞骑士：丝之歌》汉化包 v1.3.2（SilksongFontsInject）。
+- 《空洞骑士：丝之歌》版权归 Team Cherry 所有。
+- 本汉化为爱好者制作的非官方项目，与 Team Cherry、NexusMods 及 mod 原作者无关联；如原作者要求，将移除相关文件。
