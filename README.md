@@ -45,6 +45,20 @@ Silksong-InteractiveMap-zhCN/
 
 ---
 
+## 📥 下载 Release
+
+最新版本请从 [Releases](https://github.com/pigzzwpig/Silksong-InteractiveMap-zhCN/releases) 下载（v1.0.0）：
+
+| 附件 | 说明 |
+|---|---|
+| `SilkSongMapInteractive.zh-CN.xiuche-standard.dll` | ★ 修车组标准版汉化 DLL（推荐，对应 output/ 中文名"修车组标准.dll"） |
+| `SilkSongMapInteractive.zh-CN.base.dll` | 基础版汉化 DLL（对应 output/ 中文名"基础版.dll"） |
+| `translations_zhCN_full.zip` | 翻译对照全量包（术语表/UI 对照/1392 条描述对照/完整汉化数据） |
+
+> 仓库 `output/` 目录中的 DLL 为中文文件名（便于本地识别），与 Release 附件为同一产物。
+
+---
+
 ## 🚀 使用方法
 
 ### 前置需求
