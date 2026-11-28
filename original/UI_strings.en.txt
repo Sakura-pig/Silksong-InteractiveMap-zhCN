@@ -1,1304 +1,1364 @@
-# SilkSongMapInteractive.dll - 内嵌代码字符串（#US 堆，英文/法文原文，含 UI 文本与内部键）
+# SilkSongMapInteractive.dll (1.1.9) - 内嵌代码字符串（#US 堆，英文/法文原文，含 UI 文本与内部键）
 # 行格式: 0x<偏移>	<字符串>
 
 0x1	MapBackground
-0x1d	MapPanel
-0x2f	MapContent
-0x45	SidePanel
-0x59	Toggle_Progression
-0x7f	Checkmark
-0x93	Label
-0x9f	Hide Progression
-0xc1	Arial.ttf
-0xd5	Toggle_ShowAll
-0xf3	Show / Hide All
-0x113	CategoriesScrollView
-0x13d	Viewport
-0x14f	Content
-0x15f	CloseButton
-0x177	ButtonText
-0x18d	×
-0x191	GroupTitle_{0}
-0x1af	Text
-0x1b9	CategoryToggle_{0}
-0x1df	Icon
-0x1e9	Location clicked: 
-0x20f	LocationDetailsPanel
-0x239	Affichage des détails pour 
-0x271	[DetailPanel] Marker local for ID  {0}
-0x2bf	$1
-0x2c5	locationIds?=(\d+)
-0x2eb	<color=#4A9EFF>
-0x30b	</color>
-0x31d	\[([^\]]+)\]\(([^)]+)\)
-0x34d	Lien cliqué: {0} -> Location ID: {1}
-0x397	Location avec ID {0} non trouvée
-0x3d9	Tooltip
-0x3e9	Target Image is null!
-0x415	SilkSongMapInteractive.map.png
-0x453	Impossible de trouver la ressource 
-0x49b	locationIds=([\d,]+)
-0x4c5	,
-0x4c9	.
-0x4cd	0
-0x4d1	SidePanel/CategoriesScrollView/Viewport/Content/Toggle_ShowAll
-0x54f	SidePanel/CategoriesScrollView/Viewport/Content/Toggle_Progression
-0x5d6	Vertical
-0x5e8	Player path visible
-0x610	Player path hidden
-0x636	Details: 
-0x64a	No marker nearby
-0x66c	Centered on player
-0x692	Category mode activated
-0x6c2	Free mode activated
-0x6ea	disabled
-0x6fc	enabled
-0x70c	Category 
-0x720	ControlsHelpPanel
-0x744	ControlsText
-0x75e	
-0x760	CONTROLS - Free Mode
+0x1d	Vignette
+0x2f	MapPanel
+0x41	MapContent
+0x57	SidePanel
+0x6b	Toggle_Progression
+0x91	Checkmark
+0xa5	Label
+0xb1	Hide Progression
+0xd3	Toggle_ShowAll
+0xf1	Show / Hide All
+0x111	CategoriesScrollView
+0x13b	Viewport
+0x14d	Content
+0x15d	CloseButton
+0x175	ButtonText
+0x18b	×
+0x18f	GroupTitle_{0}
+0x1ad	Text
+0x1b7	CategoryToggle_{0}
+0x1dd	Icon
+0x1e7	Location clicked: 
+0x20d	LocationDetailsPanel
+0x237	Affichage des détails pour 
+0x26f	[DetailPanel] Marker local for ID  {0}
+0x2bd	$1
+0x2c3	locationIds?=(\d+)
+0x2e9	<color=#4A9EFF>
+0x309	</color>
+0x31b	\[([^\]]+)\]\(([^)]+)\)
+0x34b	Lien cliqué: {0} -> Location ID: {1}
+0x395	Location avec ID {0} non trouvée
+0x3d7	Tooltip
+0x3e7	Arial.ttf
+0x3fb	Target Image is null!
+0x427	SilkSongMapInteractive.map.png
+0x465	Impossible de trouver la ressource 
+0x4ad	locationIds=([\d,]+)
+0x4d7	,
+0x4db	.
+0x4df	0
+0x4e3	SidePanel/CategoriesScrollView/Viewport/Content/Toggle_ShowAll
+0x561	SidePanel/CategoriesScrollView/Viewport/Content/Toggle_Progression
+0x5e8	Vertical
+0x5fa	Player path visible
+0x622	Player path hidden
+0x648	Path cleared
+0x662	Path set
+0x674	Details: 
+0x688	No marker nearby
+0x6aa	Centered on player
+0x6d0	Category mode activated
+0x700	Free mode activated
+0x728	disabled
+0x73a	enabled
+0x74a	Category 
+0x75e	ControlsHelpPanel
+0x782	ControlsText
+0x79c	
+0x79e	CONTROLS - Free Mode
 Left Stick: Move cursor
 Right Stick: Pan map
 
-0x7e7	Jump
-0x7f1	: Select marker
+0x825	Jump
+0x82f	: Select marker
 
-0x813	Attack
-0x821	: Toggle show/hide all
+0x851	Attack
+0x85f	: Toggle show/hide all
 
-0x851	QuickMap
-0x863	/
-0x867	PaneRight
-0x87b	: Switch mode
+0x88f	QuickMap
+0x8a1	/
+0x8a5	PaneRight
+0x8b9	: Switch mode
 
-0x899	DreamNail
-0x8ad	: Toggle player path
+0x8d7	DreamNail
+0x8eb	: Toggle player path
 
-0x8d9	Taunt
-0x8e5	: Center on player
+0x917	Taunt
+0x923	: Center on player
 
-0x90d	Dash
-0x917	SuperDash
-0x92b	: Zoom in/out
+0x94b	Dash
+0x955	SuperDash
+0x969	: Zoom in/out
 
-0x949	MenuCancel
-0x95f	: Close map
-0x977	CONTROLS - Category Mode
+0x987	MenuCancel
+0x99d	: Close map
+0x9b5	CONTROLS - Category Mode
 ↑/↓: Navigate categories
 
-0x9dd	: Toggle category
+0xa1b	: Toggle category
 
-0xa03	: Exit to free mode
-0xa2b	CONTROLS - Details View
+0xa41	: Exit to free mode
+0xa69	CONTROLS - Details View
 
-0xa5d	: Close details
+0xa9b	: Close details
 
-0xa7f	: Set path to this marker
+0xabd	: Set / clear path to marker
 
-0xab5	: Close details
-0xad5	Action '
-0xae7	' not found or has no bindings.
-0xb27	Could not get button name for 
-0xb65	: 
-0xb6b	FreeCursor
-0xb81	Free cursor created at position: {0}
-0xbcb	Cursor parent: 
-0xbeb	Cursor active: {0}
-0xc11	Free mode - Cursor active
-0xc45	NotificationCanvas
-0xc6b	NotificationPanel
-0xc8f	BorderTop
-0xca3	BorderBottom
-0xcbd	BorderLeft
-0xcd3	NotificationText
-0xcf5	MapNotificationSystem: Text non initialisé!
-0xd4d	GetMapPosition
-0xd6b	currentScene
-0xd85	currentSceneObj
-0xda5	currentScenePos
-0xdc5	currentSceneSize
-0xde7	mapZoneInfo
-0xdff	Erreur de réflexion : Impossible de trouver un ou plusieurs membres privés de GameMap.
-0xeae	Impossible de construire le cache des scènes
-0xf08	Parents
-0xf18	Parent
-0xf26	Cache construit: {0} positions et {1} bounds de scènes
-0xf94	TryGetSpriteBounds
-0xfba	Méthode TryGetSpriteBounds non trouvée
-0x1008	Erreur lors de l'appel à TryGetSpriteBounds pour 
-0x106c	Erreur lors de l'accès à BoundsSprite: 
-0x10bc	excludeBounds
-0x10d8	Erreur lors de la vérification de excludeBounds: 
-0x113c	Erreur lors de la vérification de IsMapped: 
-0x1196	Le cache des positions de scènes est vide
-0x11ea	VisibleLocalBounds
-0x1210	Position {0} trouvée dans la zone {1}
-0x125c	Scène la plus proche dans {0}: {1} à distance {2}
-0x12c0	=== DÉBUT DE L'ASSOCIATION DES SCÈNES ===
-0x1314	Total de locations à traiter: {0}
-0x1358	Méthode: 
-0x136c	Standard
-0x137e	Smart
-0x138a	Préférer scènes mappées: {0}
-0x13c4	=== RÉSULTATS DE L'ASSOCIATION ===
-0x140a	Total associé: {0}/{1} ({2:F1}%)
-0x144c	- Par bounds exacts: {0}
-0x147e	- Par proximité bounds: {0}
-0x14b6	- Par distance pure: {0}
-0x14e8	SilkSongMapInteractive.icons.
-0x1524	.png
-0x152e	Icône introuvable pour 
-0x155e	Erreur chargement icône 
-0x1590	Point de calibration ajouté: Map({0:F2}, {1:F2}) -> Local({2:F1}, {3:F1})
-0x1625	Au moins 3 points de calibration sont nécessaires!
-0x168b	Calibration terminée avec {0} points
-0x16d5	Coefficients X: aX={0:F6}, bX={1:F6}, cX={2:F6}
-0x1735	Coefficients Y: aY={0:F6}, bY={1:F6}, cY={2:F6}
-0x1795	Matrice singulière lors de la calibration!
-0x17eb	Transformation non calibrée! Utilisation de valeurs par défaut.
-0x186b	=== Test de précision de la calibration ===
-0x18c3	Erreur moyenne: X={0:F2}, Y={1:F2}
-0x1909	Erreur maximale: X={0:F2}, Y={1:F2}
-0x1951	Erreur importante détectée! Vérifiez les points de calibration.
-0x19d1	=== Points de calibration ({0}) ===
-0x1a19	{0}: Map({1:F2}, {2:F2}) -> Local({3:F1}, {4:F1})
-0x1a7d	Impossible d'inverser la transformation : déterminant nul !
-0x1af5	MainContainer
-0x1b11	Title
-0x1b1d	ImageContainer
-0x1b3b	LocationImage
-0x1b57	Description
-0x1b6f	LoadingIndicator
-0x1b91	Chargement...
-0x1bad	General
-0x1bbd	EnableMinimap
-0x1bd9	Active ou désactive l'affichage de la minimap
-0x1c35	com.tonmod.savepatch
-0x1c5f	InteractiveMap Overlay plugin chargé !
-0x1cad	MapNotificationSystem
-0x1cd9	ProgressDebugger
-0x1cfb	NavigationManager
-0x1d1f	NavigationManager initialisé
-0x1d59	Impossible d'initialiser la minimap : données manquantes
-0x1dcb	MinimapUI
-0x1ddf	Minimap initialisée
-0x1e07	SilkSongMapInteractive.mapdata.json
-0x1e4f	Impossible de trouver la ressource: 
-0x1e99	Données de carte chargées: {0} lieux trouvés
-0x1ef3	Erreur lors du chargement des données de carte: 
-0x1f55	Aucune donnée de carte disponible
-0x1f99	InteractiveMapUI
-0x1fbb	Pathfinding initialisé avec succès
-0x2001	Texture de carte non disponible pour le pathfinding
-0x2069	Erreur lors de l'initialisation du pathfinding: 
-0x20cb	Lieu cliqué: 
-0x20e7	PlayerPathManager
-0x210b	NavigationVisualizer désenregistré pour 
-0x215d	NavigationManager non disponible
-0x219f	MapBackgroundImage
-0x21c5	PlayerMarker
-0x21df	me
-0x21e5	Marker_{0}
-0x21fb	CompletionCheckmark
-0x2223	ObjectiveGlow
-0x223f	ObjectiveRing
-0x225b	MinimapContainer
-0x227d	MinimapContent
-0x229b	NavigationPathContainer
-0x22cb	UI/Default
-0x22e1	NavPathVisualizer
-0x2305	Texture de carte nulle!
-0x2335	Début de l'initialisation SYNC du pathfinding pour {0}x{1}...
-0x23b1	Pathfinding initialisé en {0:F2}s
-0x23f5	
+0xaf9	: Close details
+0xb19	Action '
+0xb2b	' not found or has no bindings.
+0xb6b	Could not get button name for 
+0xba9	: 
+0xbaf	FreeCursor
+0xbc5	Free cursor created at position: {0}
+0xc0f	Cursor parent: 
+0xc2f	Cursor active: {0}
+0xc55	Free mode - Cursor active
+0xc89	NotificationCanvas
+0xcaf	NotificationPanel
+0xcd3	BorderTop
+0xce7	BorderBottom
+0xd01	BorderLeft
+0xd17	NotificationText
+0xd39	MapNotificationSystem: Text non initialisé!
+0xd91	GetMapPosition
+0xdaf	currentScene
+0xdc9	currentSceneObj
+0xde9	currentScenePos
+0xe09	currentSceneSize
+0xe2b	mapZoneInfo
+0xe43	Erreur de réflexion : Impossible de trouver un ou plusieurs membres privés de GameMap.
+0xef2	Impossible de construire le cache des scènes
+0xf4c	Parents
+0xf5c	Parent
+0xf6a	Cache construit: {0} positions et {1} bounds de scènes
+0xfd8	TryGetSpriteBounds
+0xffe	Méthode TryGetSpriteBounds non trouvée
+0x104c	Erreur lors de l'appel à TryGetSpriteBounds pour 
+0x10b0	Erreur lors de l'accès à BoundsSprite: 
+0x1100	excludeBounds
+0x111c	Erreur lors de la vérification de excludeBounds: 
+0x1180	Erreur lors de la vérification de IsMapped: 
+0x11da	Le cache des positions de scènes est vide
+0x122e	VisibleLocalBounds
+0x1254	Position {0} trouvée dans la zone {1}
+0x12a0	Scène la plus proche dans {0}: {1} à distance {2}
+0x1304	=== DÉBUT DE L'ASSOCIATION DES SCÈNES ===
+0x1358	Total de locations à traiter: {0}
+0x139c	Méthode: 
+0x13b0	Standard
+0x13c2	Smart
+0x13ce	Préférer scènes mappées: {0}
+0x1408	=== RÉSULTATS DE L'ASSOCIATION ===
+0x144e	Total associé: {0}/{1} ({2:F1}%)
+0x1490	- Par bounds exacts: {0}
+0x14c2	- Par proximité bounds: {0}
+0x14fa	- Par distance pure: {0}
+0x152c	SilkSongMapInteractive.icons.
+0x1568	.png
+0x1572	Icône introuvable pour 
+0x15a2	Erreur chargement icône 
+0x15d4	Point de calibration ajouté: Map({0:F2}, {1:F2}) -> Local({2:F1}, {3:F1})
+0x1669	Au moins 3 points de calibration sont nécessaires!
+0x16cf	Calibration terminée avec {0} points
+0x1719	Coefficients X: aX={0:F6}, bX={1:F6}, cX={2:F6}
+0x1779	Coefficients Y: aY={0:F6}, bY={1:F6}, cY={2:F6}
+0x17d9	Matrice singulière lors de la calibration!
+0x182f	Transformation non calibrée! Utilisation de valeurs par défaut.
+0x18af	=== Test de précision de la calibration ===
+0x1907	Erreur moyenne: X={0:F2}, Y={1:F2}
+0x194d	Erreur maximale: X={0:F2}, Y={1:F2}
+0x1995	Erreur importante détectée! Vérifiez les points de calibration.
+0x1a15	=== Points de calibration ({0}) ===
+0x1a5d	{0}: Map({1:F2}, {2:F2}) -> Local({3:F1}, {4:F1})
+0x1ac1	Impossible d'inverser la transformation : déterminant nul !
+0x1b39	MainContainer
+0x1b55	PathButton
+0x1b6b	PATH
+0x1b75	Title
+0x1b81	ImageContainer
+0x1b9f	LocationImage
+0x1bbb	Description
+0x1bd3	LoadingIndicator
+0x1bf5	Chargement...
+0x1c11	General
+0x1c21	EnableMinimap
+0x1c3d	Active ou désactive l'affichage de la minimap
+0x1c99	Controls
+0x1cab	OpenMapKey
+0x1cc1	Keyboard key to open/close the interactive map (default: M - avoids the Steam screenshot conflict)
+0x1d88	ToggleMinimapKey
+0x1daa	Keyboard key to show/hide the minimap in game
+0x1e06	GamepadOpenButton
+0x1e2a	Gamepad button to combine with QuickMap to open the map (Jump = A/X by default)
+0x1ecb	Minimap
+0x1edb	Position
+0x1eed	Screen corner for the minimap
+0x1f29	Scale
+0x1f35	Minimap size multiplier
+0x1f65	Zoom
+0x1f6f	Minimap zoom level
+0x1f95	Opacity
+0x1fa5	Minimap background opacity
+0x1fdb	Trail
+0x1fe7	WorldTrailEnabled
+0x200b	Show an in-world smoke trail guiding you to the assigned map marker (ScentTrail style)
+0x20ba	Debug
+0x20c6	DebugLogging
+0x20e0	Log detailed diagnostics (map/world conversion, trail state)
+0x215a	com.tonmod.savepatch
+0x2184	InteractiveMap Overlay plugin chargé !
+0x21d2	MapNotificationSystem
+0x21fe	ProgressDebugger
+0x2220	NavigationManager
+0x2244	NavigationManager initialisé
+0x227e	WorldTrailManager
+0x22a2	WorldTrailManager initialisé
+0x22dc	Minimap: OFF
+0x22f6	Minimap: ON
+0x230e	Impossible d'initialiser la minimap : données manquantes
+0x2380	MinimapUI
+0x2394	Minimap initialisée
+0x23bc	SilkSongMapInteractive.mapdata.json
+0x2404	Impossible de trouver la ressource: 
+0x244e	Données de carte chargées: {0} lieux trouvés
+0x24a8	Erreur lors du chargement des données de carte: 
+0x250a	Aucune donnée de carte disponible
+0x254e	InteractiveMapUI
+0x2570	Pathfinding initialisé avec succès
+0x25b6	Texture de carte non disponible pour le pathfinding
+0x261e	Erreur lors de l'initialisation du pathfinding: 
+0x2680	Lieu cliqué: 
+0x269c	PlayerPathManager
+0x26c0	NavigationVisualizer désenregistré pour 
+0x2712	NavigationManager non disponible
+0x2754	MapBackgroundImage
+0x277a	PlayerMarker
+0x2794	me
+0x279a	Marker_{0}
+0x27b0	CompletionCheckmark
+0x27d8	ObjectiveGlow
+0x27f4	ObjectiveRing
+0x2810	PlayerPulseRing
+0x2830	MinimapContainer
+0x2852	MinimapContent
+0x2870	Scene changed (
+0x2890	): path recomputed.
+0x28b8	[Nav] destination: direct {0:F0} map u, remaining {1:F0} map u, world {2:F1} u
+0x2957	[Nav] Arrival detected (direct {0:F0}, remaining {1:F0}, world {2:F1})
+0x29e6	Path recalculated: player left the route ({0:F1} map u > {1:F1}).
+0x2a6b	NavigationPathContainer
+0x2a9b	UI/Default
+0x2ab1	NavPathVisualizer
+0x2ad5	Texture de carte nulle!
+0x2b05	Début de l'initialisation SYNC du pathfinding pour {0}x{1}...
+0x2b81	Pathfinding initialisé en {0:F2}s
+0x2bc5	
 
-0x23f9	PlayerPathContainer
-0x2421	DeathMarkersContainer
-0x244d	Erreur lors de l'arrêt de la coroutine: 
-0x249f	Erreur dans ClearMeshSafe: 
-0x24d7	player_path_
-0x24f1	.dat
-0x24fb	Chemin sauvegardé : {0} points, {1} marqueurs de mort
-0x2567	Erreur sauvegarde : 
-0x2591	Chemin chargé : {0} points, {1} marqueurs de mort
-0x25f5	Erreur chargement : 
-0x261f	Chemin sauvegardé supprimé.
-0x2657	Aucun chemin sauvegardé à supprimer.
-0x26a1	Erreur suppression : 
-0x26cd	[ProgressDebugger] Initialisé : {0} PersistentBoolItems et {1} PersistentIntItems trouvés
-0x2782	===================================================================
-0x280b	[ProgressDebugger] {0} CHANGE(S) DETECTED at ({1:F1}, {2:F1}) in {3}
-0x2896	NO NEARBY MARKERS - Cannot generate code
-0x28e8	===================================================================
+0x2bc9	PlayerPathContainer
+0x2bf1	DeathMarkersContainer
+0x2c1d	Erreur lors de l'arrêt de la coroutine: 
+0x2c6f	Erreur dans ClearMeshSafe: 
+0x2ca7	player_path_
+0x2cc1	.dat
+0x2ccb	Chemin sauvegardé : {0} points, {1} marqueurs de mort
+0x2d37	Erreur sauvegarde : 
+0x2d61	Chemin chargé : {0} points, {1} marqueurs de mort
+0x2dc5	Erreur chargement : 
+0x2def	Chemin sauvegardé supprimé.
+0x2e27	Aucun chemin sauvegardé à supprimer.
+0x2e71	Erreur suppression : 
+0x2e9d	[ProgressDebugger] Initialized: {0} PersistentBoolItems and {1} PersistentIntItems found
+0x2f50	===================================================================
+0x2fd9	[ProgressDebugger] {0} CHANGE(S) DETECTED at ({1:F1}, {2:F1}) in {3}
+0x3064	NO NEARBY MARKERS - Cannot generate code
+0x30b6	===================================================================
 
-0x2973	local pos: 
-0x298b	 - loc pos: 
-0x29a5	_progressChecksById[{0}] = pd => {1}; // {2} (dist: {3:F1})
-0x2a1d	pd.
-0x2a25	pd.{0} == {1}
-0x2a41	CheckBoolSceneData("
-0x2a6b	", "
-0x2a75	")
-0x2a7b	CheckIntSceneData("{0}", "{1}", {2})
-0x2ac5	UNKNOWN
-0x2ad5	LastSetFieldName
-0x2af7	version
-0x2b07	RevisionBreak
-0x2b23	date
-0x2b2d	profileID
-0x2b41	playTime
-0x2b53	openingCreditsPlayed
-0x2b7d	permadeathMode
-0x2b9b	CollectedDockDemoKey
-0x2bc5	PreMemoryState
-0x2be3	HasStoredMemoryState
-0x2c0d	health
-0x2c1b	healthBlue
-0x2c31	prevHealth
-0x2c47	damagedBlue
-0x2c5f	damagedPurple
-0x2c7b	SeenBindPrompt
-0x2c99	geo
-0x2ca1	silk
-0x2cab	silkMax
-0x2cbb	silkRegenMax
-0x2cd5	IsSilkSpoolBroken
-0x2cf9	atBench
-0x2d09	respawnScene
-0x2d23	mapZone
-0x2d33	extraRestZone
-0x2d4f	respawnMarkerName
-0x2d73	respawnType
-0x2d8b	tempRespawnScene
-0x2dad	tempRespawnMarker
-0x2dd1	tempRespawnType
-0x2df1	nonLethalRespawnScene
-0x2e1d	nonLethalRespawnMarker
-0x2e4b	nonLethalRespawnType
-0x2e75	hazardRespawnLocation
-0x2ea1	hazardRespawnFacing
-0x2ec9	HeroCorpseScene
-0x2ee9	HeroDeathScenePos
-0x2f0d	HeroDeathSceneSize
-0x2f33	HeroCorpseMarkerGuid
-0x2f5d	HeroCorpseType
-0x2f7b	HeroCorpseMoneyPool
-0x2fa3	InvNailHasNew
-0x2fbf	attunement
-0x2fd5	attunementLevel
-0x2ff5	QuillState
-0x300b	currentInvPane
-0x3029	showGeoUI
-0x303d	showHealthUI
-0x3057	promptFocus
-0x306f	seenFocusTabet
-0x308d	seenDreamNailPrompt
-0x30b5	isFirstGame
-0x30cd	enteredTutorialFirstTime
-0x30ff	isInvincible
-0x3119	infiniteAirJump
-0x3139	currentArea
-0x3151	HasSeenMapUpdated
-0x3175	HasSeenMapMarkerUpdated
-0x31a5	mapKeyPref
-0x31bb	hasPinBench
-0x31d3	hasPinCocoon
-0x31ed	hasPinShop
-0x3203	hasPinSpa
-0x3217	hasPinStag
-0x322d	hasPinTube
-0x3243	hasPinFleaMarrowlands
-0x326f	hasPinFleaMidlands
-0x3295	hasPinFleaBlastedlands
-0x32c3	hasPinFleaCitadel
-0x32e7	hasPinFleaPeaklands
-0x330f	hasPinFleaMucklands
-0x3337	placedMarkers
-0x3353	environmentType
-0x3373	previousDarkness
-0x3395	HeardMelodyConductorNoQuest
-0x33cd	ConductorWeaverDlgQueued
-0x33ff	ConductorWeaverDlgHeard
-0x342f	muchTimePassed
-0x344d	FisherWalkerTimer
-0x3471	FisherWalkerDirection
-0x349d	FisherWalkerIdleTimeLeft
-0x34cf	MazeEntranceScene
-0x34f3	MazeEntranceDoor
-0x3515	MazeEntranceInitialScene
-0x3547	MazeEntranceInitialDoor
-0x3577	PreviousMazeTargetDoor
-0x35a5	PreviousMazeScene
-0x35c9	PreviousMazeDoor
-0x35eb	CorrectMazeDoorsEntered
-0x361b	IncorrectMazeDoorsEntered
-0x364f	EnteredMazeRestScene
-0x3679	WasInSceneRace
-0x3697	SprintMasterCurrentRace
-0x36c7	SprintMasterExtraRaceAvailable
-0x3705	SprintMasterExtraRaceDlg
-0x3737	SprintMasterExtraRaceWon
-0x3769	act2Started
-0x3781	completionPercentage
-0x37ab	betaEnd
-0x37bb	newDatTraitorLord
-0x37df	bossReturnEntryGate
-0x3807	bossStatueTargetLevel
-0x3833	currentBossStatueCompletionKey
-0x3871	currentBossSequence
-0x3899	bossRushMode
-0x38b3	unlockedNewBossStatue
-0x38df	hasGodfinder
-0x38f9	queuedGodfinderIcon
-0x3921	InvPaneHasNew
-0x393d	ToolPaneHasNew
-0x395b	QuestPaneHasNew
-0x397b	JournalPaneHasNew
-0x399f	CurrentCrestID
-0x39bd	PreviousCrestID
-0x39dd	IsCurrentCrestTemp
-0x3a03	SeenToolGetPrompt
-0x3a27	SeenToolWeaponGetPrompt
-0x3a57	SeenToolEquipPrompt
-0x3a7f	SeenToolUsePrompt
-0x3aa3	TempGeoStore
-0x3abd	TempShellShardStore
-0x3ae5	ShellShards
-0x3afd	HasSeenGeo
-0x3b13	HasSeenGeoMid
-0x3b2f	HasSeenGeoBig
-0x3b4b	HasSeenShellShards
-0x3b71	seenJournalMsg
-0x3b8f	seenMateriumMsg
-0x3baf	seenJournalQuestUpdateMsg
-0x3be3	dreamReturnScene
-0x3c05	mapUpdateQueued
-0x3c25	mapAllRooms
-0x3c3d	disableInventory
-0x3c5f	disablePause
-0x3c79	|
-0x3c7d	itemData
-0x3c8f	Citadel Seeker
-0x3cad	The Threadspun Town
-0x3cd5	Grand Gate Bellshrines
-0x3d03	Citadel Investigate
-0x3d2b	Citadel Ascent Melodies
-0x3d5b	Citadel Ascent
-0x3d79	Citadel Ascent Silk Defeat
-0x3daf	Silk Defeat Snare
-0x3dd3	Black Thread Pt0
-0x3df5	Black Thread Pt1 Shamans
-0x3e27	Bellbeast Rescue
-0x3e49	Black Thread Pt2 Abyss
-0x3e77	Black Thread Pt3 Escape
-0x3ea7	Black Thread Pt4 Return
-0x3ed7	Black Thread Pt5 Heart
-0x3f05	Black Thread Pt6 Flower
-0x3f35	Save the Fleas
-0x3f53	Mossberry Collection 1
-0x3f81	Building Materials
-0x3fa7	Pilgrim Rags
-0x3fc1	Brolly Get
-0x3fd7	Journal
-0x3fe7	Shell Flowers
-0x4003	Shiny Bell Goomba
-0x4027	Save Courier Short
-0x404d	Crow Feathers
-0x4069	A Pinsmiths Tools
-0x408d	Building Materials (Bridge)
-0x40c5	Rock Rollers
-0x40df	Skull King
-0x40f5	Belltown House Start
-0x411f	Roach Killing
-0x413b	Extractor Blue
-0x4159	Songclave Donation 1
-0x4183	Fine Pins
-0x4197	Save City Merchant
-0x41bd	Wood Witch Curse
-0x41df	Belltown House Mid
-0x4205	Save Courier Tall
-0x4229	Beastfly Hunt
-0x4245	Doctor Curse Cure
-0x4269	Building Materials (Statue)
-0x42a1	Huntress Quest
-0x42bf	Great Gourmand
-0x42dd	Save Sherma
-0x42f5	Song Pilgrim Cloaks
-0x431d	Mr Mushroom
-0x4335	Courier Delivery Mask Maker
-0x436d	Sprintmaster Pre
-0x438f	Courier Delivery Dustpens Slave
-0x43cf	Shakra Final Quest
-0x43f5	Songclave Donation 2
-0x441f	Soul Snare Pre
-0x443d	Save City Merchant Bridge
-0x4471	Song Knight
-0x4489	Broodmother Hunt
-0x44ab	Extractor Blue Worms
-0x44d5	Tormented Trobbio
-0x44f9	Pinstress Battle Pre
-0x4523	Flea Games Pre
-0x4541	Garmond Black Threaded
-0x456f	Ant Trapper
-0x4587	Destroy Thread Cores
-0x45b1	Steel Sentinel
-0x45cf	Bonetown Quest Board
-0x45f9	Belltown Quest Board
-0x4623	Enclave Quest Board
-0x464b	New quest available: 
-0x4677	Rosary
-0x4685	Geo Rock 3
-0x469b	Geo Rock 1 (1)
-0x46b9	Geo Rock 1
-0x46cf	Geo Rock 2
-0x46e5	Geo Rock 2 (1)
-0x4703	Geo Rock Deepnest
-0x4727	Geo Rock Deepnest (1)
-0x4753	_
-0x4757	Dock_06_Church
-0x4775	Song_lever_side
-0x4795	Ant_20
-0x47a3	Collectable Item Pickup
-0x47d3	Greymoor_16
-0x47eb	Halfway_01
-0x4801	Secret Mask New
-0x4821	Bellway_04
-0x4837	plank_wall_cluster
-0x485d	Shellwood_01
-0x4877	Shell Shard Fossil Shellwood (1)
-0x48b9	Bellway_City
-0x48d3	Coral_02
-0x48e5	Collectable Item Pickup (1)
-0x491d	Abyss_05
-0x492f	Shell Shard Fossil Tiny Egg (1)
-0x496f	Weave_03
-0x4981	Boss Scene
-0x4997	Mosstown_03
-0x49af	Shell Shard Fossil Tiny Bumpy
-0x49eb	Shadow_02
-0x49ff	Library_09
-0x4a15	Shadow_20
-0x4a29	Dock_13
-0x4a39	Arborium_05
-0x4a51	Coral_23
-0x4a63	Bone Record Greymoor_flooded_corridor
-0x4aaf	Bone Record Bone_East_14
-0x4ae1	Under_16
-0x4af3	Psalm Cylinder Grindle
-0x4b21	Psalm Cylinder Librarian
-0x4b53	Psalm Cylinder Library Roof
-0x4b8b	Library_12
-0x4ba1	breakable blocker struts
-0x4bd3	Bonetown
-0x4be5	Hang_09
-0x4bf5	Song Shard Under Chest
-0x4c23	Moss Vine Cluster (2)
-0x4c4f	Song_17
-0x4c5f	Chest
-0x4c6b	Under_05
-0x4c7d	Under_23
-0x4c8f	Bone_01
-0x4c9f	Shell Shard Fossil Tiny Egg
-0x4cd7	Shellwood_25
-0x4cf1	Shellwood Twig Wall (2)
-0x4d21	Tut_01
-0x4d2f	cog_05_shortcut
-0x4d4f	Aqueduct_08
-0x4d67	Remasker New
-0x4d81	Aqueduct_05
-0x4d99	Shell Shard Fossil Dustpen Tall
-0x4dd9	Weave_08
-0x4deb	Shellwood_13
-0x4e05	Bell Wall Tall
-0x4e23	Dock_08
-0x4e33	Heart Piece
-0x4e4b	Bone_East_20
-0x4e65	Crawl_02
-0x4e77	Shellwood_14
-0x4e91	Weave_05b
-0x4ea5	Coral_19b
-0x4eb9	Library_05
-0x4ecf	library_glass_heart_piece
-0x4f03	Shadow_13
-0x4f17	Slab_17
-0x4f27	Peak_04c
-0x4f39	Wisp_07
-0x4f49	Peak_06
-0x4f59	Cog_10
-0x4f67	cog_junk_pile_break
-0x4f8f	Bone_East_14b
-0x4fab	Bone_East_13
-0x4fc5	Silk Spool
-0x4fdb	Bone_11b
-0x4fed	Weave_11
-0x4fff	Greymoor_02
-0x5017	Peak_01
-0x5027	Song_19_entrance
-0x5049	Cog_07
-0x5057	Library_11b
-0x506f	Dock_03c
-0x5081	Hang_03_top
-0x5099	Under_10
-0x50ab	Arborium_09
-0x50c3	Ward_01
-0x50d3	Bone_East_11
-0x50ed	Bone East 11 Cross Over Group
-0x5129	Bonegrave
-0x513d	rosary_string_small
-0x5165	Coral_41
-0x5177	Shell Shard Fossil Coral Conch
-0x51b5	Coral_Tower_01
-0x51d3	Tension Tone Single
-0x51fb	Slab_12
-0x520b	Shell Shard Fossil Tiny Front
-0x5247	Bone_07
-0x5257	tool_metal_deposit
-0x527d	Dock_03
-0x528d	City Shard Chest
-0x52af	Coral_32
-0x52c1	Under_19b
-0x52d5	Coral_35b
-0x52e9	Coral Crust Wall Tall (1)
-0x531d	Coral_36
-0x532f	Shell Shard Collectable Item Pickup Instant
-0x5387	Moss Vine Cluster (1)
-0x53b3	Under_03b
-0x53c7	Pilgrim 03 Understore (1)
-0x53fb	Under_03
-0x540d	Breakable Wall
-0x542b	Under_08
-0x543d	Under_07
-0x544f	rosary_string_small_half
-0x5481	Ant_21
-0x548f	ant_item_string
-0x54af	Warrior
-0x54bf	Reaper
-0x54cd	Wanderer
-0x54df	Toolmaster
-0x54f5	Witch
-0x5501	Spell
-0x550d	Hunter_v2
-0x5521	Hunter_v3
-0x5535	Battle Scene
-0x554f	Room_Forge
-0x5565	Cog_08_Destroyed
-0x5587	Song_25
-0x5597	Ant_05b
-0x55a7	Room_CrowCourt
-0x55c5	Under_07c
-0x55d9	Bot Blocker
-0x55f1	Song Shard Under Chest (1)
-0x5627	Library_04
-0x563d	Library_14
-0x5653	Silk Grub Large Cocoon
-0x5681	Hang_10
-0x5691	Cog_05
-0x569f	Song_09
-0x56af	Song_09b
-0x56c1	Song_lever_side (1)
-0x56e9	Bone_East_07
-0x5703	explode_wall (3)
-0x5725	Bone Hunter Throw
-0x5749	Pilgrim Bell Thrower
-0x5773	Roof Crab
-0x5787	Farmer Scissors
-0x57a7	Pond Skater
-0x57bf	Shellwood Wasp
-0x57dd	Pilgrim Fisher
-0x57fb	Flower Drifter
-0x5819	Stick Insect Charger
-0x5843	Bloom Shooter
-0x585f	Bloom Puncher
-0x587b	Stick Insect Flyer
-0x58a1	Bell Goomba
-0x58b9	Bell Fly
-0x58cb	Weaver Servitor
-0x58eb	Bone Thumper
-0x5905	Blade Spider Hang
-0x5929	Rock Roller
-0x5941	Roachfeeder Short
-0x5965	Dustroach
-0x5979	Rosary Pilgrim
-0x5997	Pilgrim Bellthrower Fly
-0x59c7	Coral Conch Shooter
-0x59ef	Roachfeeder Tall
-0x5a11	Wraith
-0x5a1f	Roachkeeper
-0x5a37	Swamp Mosquito
-0x5a55	Bloat Roach
-0x5a6d	Swamp Drifter
-0x5a89	Swamp Barnacle
-0x5aa7	Dustroach Pollywog
-0x5acd	Swamp Goomba
-0x5ae7	Mitefly
-0x5af7	Gnat Giant
-0x5b0d	Farmer Centipede
-0x5b2f	Stick Insect
-0x5b49	Shellwood Gnat
-0x5b67	Roachkeeper Chef Tiny
-0x5b93	Rosary Thief
-0x5bad	Mite Heavy
-0x5bc3	Slab Prisoner Leaper New
-0x5bf5	Slab Prisoner Fly New
-0x5c21	Slab Fly Mid
-0x5c3b	Slab Fly Small
-0x5c59	Slab Fly Large
-0x5c77	Citadel Bat
-0x5c8f	Peaks Drifter
-0x5cab	Weaver Servitor Large
-0x5cd7	Crystal Drifter
-0x5cf7	Bone Spitter
-0x5d11	Bone Goomba Bounce Fly
-0x5d3f	MossBone Crawler
-0x5d61	MossBone Fly
-0x5d7b	Bone Roller
-0x5d93	Crypt Worm
-0x5da9	Bone Worm
-0x5dbd	Giant Flea
-0x5dd3	Garmond_Zaza
-0x5ded	Understore Poker
-0x5e0f	Understore Thrower
-0x5e35	Understore Small
-0x5e57	Bone Goomba
-0x5e6f	Bone Flyer
-0x5e85	Bone Goomba Large
-0x5ea9	Bone Circler
-0x5ec3	Bone Crawler
-0x5edd	Pilgrim 01
-0x5ef3	Pilgrim Fly
-0x5f0b	Dock Worker
-0x5f23	Dock Flyer
-0x5f39	Bone Hopper
-0x5f51	Bone Hunter Buzzer
-0x5f77	Bone Hunter Tiny
-0x5f99	Bone Hunter Child
-0x5fbd	Fields Flock Flyers
-0x5fe5	Fields Goomba
-0x6001	Fields Flyer
-0x601b	Bone Hunter
-0x6033	Bone Circler Vicious
-0x605d	Tar Slug
-0x606f	Dock Bomber
-0x6087	Shield Dock Worker
-0x60ad	Spine Floater
-0x60c9	Pilgrim 03
-0x60df	Pilgrim 04
-0x60f5	Pilgrim 02
-0x610b	Pilgrim Moss Spitter
-0x6135	Aspid Collector
-0x6155	Bone Hunter Fly
-0x6175	Centipede Trap
-0x6193	Spike Lazy Flyer
-0x61b5	Surface Scuttler
-0x61d7	Crow
-0x61e1	Crowman
-0x61f1	Karmelita Mite
-0x620f	Crowman Dagger
-0x622d	Pilgrim StaffWielder
-0x6257	Farmer Catcher
-0x6275	Coral Judge
-0x628d	Blade Spider
-0x62a7	Pilgrim Hiker
-0x62c3	Gloom Void Tendrils
-0x62eb	Pilgrim 03 Understore
-0x6317	Pilgrim 05
-0x632d	Shakra
-0x633b	Understore Heavy
-0x635d	Pilgrim Staff Understore
-0x638f	Lifeblood Fly
-0x63ab	Coral Judge Child
-0x63cf	Song Reed
-0x63e3	Pilgrim 03 Song
-0x6403	Song Pilgrim 03
-0x6423	Pilgrim 01 Song
-0x6443	Pilgrim 04 Song
-0x6463	Pilgrim 02 Song
-0x6483	Song Pilgrim 01
-0x64a3	Song Handmaiden
-0x64c3	Pilgrim Stomper Song
-0x64ed	Song Reed Grand
-0x650d	Song Automaton Fly
-0x6533	Song Automaton 01
-0x6557	Song Automaton Goomba
-0x6583	Song Automaton Fly Spike
-0x65b5	Song Automaton 02
-0x65d9	Song Automaton Ball
-0x6601	Song Automaton Shield
-0x662d	Scrollkeeper
-0x6647	Lightbearer
-0x665f	Scholar
-0x666f	Understore Mite Giant
-0x669b	Song Scholar Acolyte
-0x66c5	Understore Automaton
-0x66ef	Understore Automaton EX
-0x671f	Song Threaded Husk
-0x6745	Song Creeper
-0x675f	Song Threaded Husk Spin
-0x678f	Song Pilgrim Maestro
-0x67b9	Song Administrator
-0x67df	Song Heavy Sentry
-0x6803	Gloom Beast
-0x681b	Gloomfly
-0x682d	Abyss Crawler
-0x6849	Abyss Crawler Large
-0x6871	Small Crab
-0x6887	Bone Worm BlueBlood
-0x68af	Shell Fossil Mimic
-0x68d5	Rhino
-0x68e1	Maggots
-0x68f1	Sand Centipede
-0x690f	Crystal Drifter Giant
-0x693b	Swamp Muckman
-0x6957	Swamp Ductsucker
-0x6979	Bone Hopper Giant
-0x699d	Grasshopper Child
-0x69c1	Grass Goomba
-0x69db	Lilypad Fly
-0x69f3	Grasshopper Slasher
-0x6a1b	Grasshopper Fly
-0x6a3b	Cloverstag
-0x6a51	Lilypad Trap
-0x6a6b	Hornet Dragonfly
-0x6a8d	Coral Bubble Brute
-0x6ab3	Coral Brawler
-0x6acf	Coral Hunter
-0x6ae9	Coral Goombas
-0x6b05	Coral Flyer Throw
-0x6b29	Coral Warrior
-0x6b45	Coral Flyer
-0x6b5d	Coral Swimmer Fat
-0x6b81	Coral Big Jellyfish
-0x6ba9	Coral Swimmer Small
-0x6bd1	Kai Spike Swimmer
-0x6bf5	Poke Swimmer
-0x6c0f	Tar Slug Huge
-0x6c2b	Dock Charger
-0x6c45	Swamp Muckman Tall
-0x6c6b	Arborium Keeper
-0x6c8b	Coral Goomba Large
-0x6cb1	Coral Conch Shooter Heavy
-0x6ce5	MossBone Crawler Fat
-0x6d0f	Swamp Mosquito Skinny
-0x6d3b	Citadel Bat Large
-0x6d5f	Mossbone Mother
-0x6d7f	Abyss Mass
-0x6d95	Blue Assistant
-0x6db3	Bone Beast
-0x6dc9	Dock Guard Thrower
-0x6def	Song Golem
-0x6e05	Bone Hunter Trapper
-0x6e2d	Bone Flyer Giant
-0x6e4f	Hunter Queen
-0x6e69	Crawfather
-0x6e7f	Cloverstag White
-0x6ea1	Clover Dancer
-0x6ebd	Spinner Boss
-0x6ed7	Splinter Queen
-0x6ef5	Garmond
-0x6f05	Coral Warrior Grey
-0x6f2b	Coral King
-0x6f41	Bone Worm BlueTurret
-0x6f6b	Coral Conch Driller Giant
-0x6f9f	Zap Core Enemy
-0x6fbd	Pinstress Boss
-0x6fdb	Slab Fly Broodmother
-0x7005	First Weaver
-0x701f	Vampire Gnat
-0x7039	Lost Lace
-0x704d	Silk Boss
-0x7061	Trobbio
-0x7071	Swamp Shaman
-0x708b	Roachkeeper Chef
-0x70ad	Clockwork Dancer
-0x70cf	Wisp Pyre Effigy
-0x70f1	Giant Centipede
-0x7111	Last Judge
-0x7127	Seth
-0x7131	Flower Queen
-0x714b	Conductor Boss
-0x7169	Lace
-0x7173	Phantom
-0x7183	Coral Spike Goomba
-0x71a9	Coral Conch Stabber
-0x71d1	Coral Conch Driller
-0x71f9	Song Pilgrim 02
-0x7219	White Palace Fly
-0x723b	Black Thread Core
-0x725f	Wisp
-0x7269	Farmer Wisp
-0x7281	Slab Fly Small Fresh
-0x72ab	Dragonfly Large
-0x72cb	Bone Hunter Chief
-0x72ef	Crowman Juror Tiny
-0x7315	Crowman Juror
-0x7331	Crowman Dagger Juror
-0x735b	Bone_East_24
-0x7375	ant_rosary_string_large
-0x73a5	Dust_04
-0x73b5	Song_Gate_small
-0x73d5	Dock_02
-0x73e5	One Way Wall
-0x73ff	Cog_04
-0x740d	cog_lever
-0x7421	Library_03
-0x7437	Coral Crust Wall Sphere
-0x7467	Coral_38
-0x7479	Shell Shard Fossil Tiny Front (1)
-0x74bd	Coral Judge (4)
-0x74dd	Sprintmaster Race
-0x7501	Soul Snare
-0x7517	Pinstress Battle
-0x7539	Flea Games
-0x754f	Steel Sentinel Pt2
-0x7575	Mosscreep Tool 1
-0x7597	Silk Spear
-0x75ad	Thread Sphere
-0x75c9	Parry
-0x75d5	Silk Bomb
-0x75e9	Silk Charge
-0x7601	Silk Boss Needle
-0x7623	Rosary Magnet
-0x763f	Bone Necklace
-0x765b	Compass
-0x766b	Straight Pin
-0x7685	Sting Shard
-0x769d	Lava Charm
-0x76b3	Bell Bind
-0x76c7	Weighted Anklet
-0x76e7	Flintstone
-0x76fd	Flea Brew
-0x7711	Tri Pin
-0x7721	Harpoon
-0x7731	Sprintmaster
-0x774b	Poison Pouch
-0x7765	Barbed Wire
-0x777d	Multibind
-0x7791	Tack
-0x779b	Lifeblood Syringe
-0x77bf	Thief Charm
-0x77d7	Screw Attack
-0x77f1	Curve Claws
-0x7809	Fractured Mask
-0x7827	Dazzle Bind
-0x783f	Cogwork Saw
-0x7857	Brolly Spike
-0x7871	Scuttlebrace
-0x788b	WebShot Architect
-0x78af	Quick Sling
-0x78c7	Wallcling
-0x78db	Spool Extender
-0x78f9	Cogwork Flier
-0x7915	Rosary Cannon
-0x7931	Revenge Crystal
-0x7951	Pimpilo
-0x7961	White Ring
-0x7977	Silk Snare
-0x798d	Dead Mans Purse
-0x79ad	Lightning Rod
-0x79c9	Maggot Charm
-0x79e3	Wisp Lantern
-0x79fd	Quickbind
-0x7a11	Thief Claw
-0x7a27	Zap Imbuement
-0x7a43	Conch Drill
-0x7a5b	Longneedle
-0x7a71	Shakra Ring
-0x7a89	Musician Charm
-0x7aa7	Reserve Bind
-0x7ac1	Magnetite Dice
-0x7adf	WebShot Forge
-0x7afb	Dazzle Bind Upgraded
-0x7b25	Flea Charm
-0x7b3b	Pinstress Tool
-0x7b59	WebShot Weaver
-0x7b77	Shell Satchel
-0x7b93	Curve Claws Upgraded
-0x7bbd	Mosscreep Tool 2
-0x7bdf	Slab_16
-0x7bef	Slab Lock (1)
-0x7c0b	Ward_07
-0x7c1b	Bellshrine_Coral
-0x7c3d	Song_20b
-0x7c4f	Shadow_Bilehaven_Room
-0x7c7b	Nectar Pickup
-0x7c97	Shellwood_02
-0x7cb1	Shellwood_20
-0x7ccb	Shellwood_10
-0x7ce5	Shellwood_26
-0x7cff	Shellwood_15
-0x7d19	Shellwood Twig Wall
-0x7d41	Crawl_03
-0x7d53	pustule_set_large_single_black_thread (1)
-0x7da7	pustule_set_large_single_black_thread
-0x7df3	Crawl_09
-0x7e05	Library_16
-0x7e1b	Song_11_top
-0x7e33	Arborium_10
-0x7e4b	Bone_East_18b
-0x7e67	Slab_07
-0x7e77	drop_planks_horizontal
-0x7ea5	Rock Roller_item_Rock Rollers
-0x7ee1	Bone_19
-0x7ef1	Belltown_basement_03
-0x7f1b	rosary_cache_bell_ground (1)
-0x7f55	rosary_cache_hang_bell
-0x7f83	Bone_10
-0x7f93	Bone_18
-0x7fa3	Library_08
-0x7fb9	Mosstown_02
-0x7fd1	Thick Silk Vines
-0x7ff3	rosary_string_medium
-0x801d	Moss Vine Cluster
-0x8041	Bellway_02
-0x8057	aspid_sealed_gate_stone
-0x8087	Greymoor_03
-0x809f	Bone_East_01
-0x80b9	Bone_East_04b
-0x80d5	Breakable Wall (1)
-0x80fb	Crawl_04
-0x810d	Collectable Item Pickup Instant
-0x814d	Shadow_09
-0x8161	Coral_35
-0x8173	Greymoor_15b
-0x818d	Remasker New Sharp Ultra
-0x81bf	Library_01
-0x81d5	Dust_01
-0x81e5	Dust_05
-0x81f5	Dust_06
-0x8205	Dock_15
-0x8215	Shadow_11
-0x8229	plank_wall_cluster_swamp
-0x825b	Shadow_10
-0x826f	Shadow_27
-0x8283	Sack Corpse Pickup
-0x82a9	Breakable Wall Ruin Lift
-0x82db	Song_11
-0x82eb	Song_15
-0x82fb	Remasker New Sharp
-0x8321	Hang_03
-0x8331	Breakable Window (1)
-0x835b	Ward_05
-0x836b	Shellwood Twig Wall (1)
-0x839b	Dust_10
-0x83ab	Slab_21
-0x83bb	Slab_03
-0x83cb	One Way Wall (1)
-0x83ed	Slab_18
-0x83fd	Slab_23
-0x840d	Peak_04d
-0x841f	junk_pile_break_peak
-0x8449	Bellway_Peak
-0x8463	charm_break_wall
-0x8485	Belltown_04
-0x849d	Bell Wall Tall (1)
-0x84c3	rosary_cache_bell_ground
-0x84f5	GG_Breakable_Junk_Pile_red
-0x852b	Weave_02
-0x853d	crest_shrine_break_tube
-0x856d	Weave_10
-0x857f	crest_shrine_break_tube (1)
-0x85b7	crest_shrine_break_tube (2)
-0x85ef	Peak_07
-0x85ff	Arborium_04
-0x8617	Arborium_06
-0x862f	Coral Crust Wall Tall
-0x865b	Arborium_01
-0x8673	Breakable Window Arborium
-0x86a7	Arborium_07
-0x86bf	Aqueduct_01
-0x86d7	Aqueduct_02
-0x86ef	Aqueduct_04
-0x8707	Breakable Wall bot mid
-0x8735	Shell Shard Fossil Coral Conch (1)
-0x877b	Aqueduct_03
-0x8793	Coral_24
-0x87a5	Coral Crust Wall Tall (2)
-0x87d9	Coral_26
-0x87eb	Stalactite Group Top
-0x8815	Pilgrim Chest
-0x8831	Dust_02
-0x8841	greymoor_lever_simple_EDITED
-0x887b	Bone_East_09b
-0x8897	ant_rosary_string (1)
-0x88c3	Clover_01
-0x88d7	Breakable Wall_Silhouette
-0x890b	Bone_East_10_Church
-0x8933	Song_Gate_small (1)
-0x895b	Under_01
-0x896d	Shadow_01
-0x8981	drop_planks
-0x8999	Under_27
-0x89ab	Fall_platform_barrel
-0x89d5	Tut_01b
-0x89e5	Shell Shard Fossil Mid (1)
-0x8a1b	Tut_02
-0x8a29	One Way VineWall
-0x8a4b	Greymoor_07
-0x8a63	greymoor_lever_simple
-0x8a8f	explode_wall
-0x8aa9	Greymoor_08
-0x8ac1	greystore_floor_shortcut (1)
-0x8afb	Bell Wall Tall (4)
-0x8b21	Bell Wall Tall (3)
-0x8b47	Bone_16
-0x8b57	pustule_set_small (1)
-0x8b83	Crawl_07
-0x8b95	Library_07
-0x8bab	GG_Breakable_Junk_Pile_gold (1)
-0x8beb	Breakable Wall (2)
-0x8c11	Breakable Wall Entrance Secret
-0x8c4f	Song_05
-0x8c5f	Greymoor_17
-0x8c77	Breakable Window
-0x8c99	Hang_06
-0x8ca9	Tube_Hub
-0x8cbb	cradle_pipe_trapdoor
-0x8ce5	Cog_Bench
-0x8cf9	cog_lever (1)
-0x8d15	Top Shortcut
-0x8d2f	attic_ladder
-0x8d49	Collapser Small
-0x8d69	plank_wall_cluster_metal (1)
-0x8da3	Hang_08
-0x8db3	Bone_East_08
-0x8dcd	Shadow_08
-0x8de1	Coral Crust Wall Tall (3)
-0x8e15	Arborium_08
-0x8e2d	Bellway_Aqueduct
-0x8e4f	Wisp_09
-0x8e5f	slide_gate_ring
-0x8e7f	Green Prince Stand
-0x8ea5	explode_wall (5)
-0x8ec7	explode_wall (4)
-0x8ee9	Shell Shard Fossil Dock (2)
-0x8f21	Dust_11
-0x8f31	One Way Wall (2)
-0x8f53	Witch_Cluster_Vine (1)
-0x8f81	Witch_Cluster_Vine
-0x8fa7	Greymoor_11
-0x8fbf	propeller (1)
-0x8fdb	Song_Enclave_Tube
-0x8fff	explode_wall (2)
-0x9021	Abyss_03
-0x9033	Shaman_Collapse_Wall
-0x905d	Ward_06
-0x906d	Bone_East_18
-0x9087	ant_rosary_string
-0x90ab	Shell Shard Fossil Mid Variant
-0x90e9	ant_shell_shard_string
-0x9117	Coral_44
-0x9129	Coral Crust Wall Mid
-0x9153	Coral Crust Wall Mid (1)
-0x9185	Bone_East_17
-0x919f	ant_lever_persistent
-0x91c9	Abandoned_town
-0x91e7	thread_memory
-0x9203	Bone_06
-0x9213	Greymoor_04
-0x922b	propeller (2)
-0x9247	Dock_16
-0x9257	Library_10
-0x926d	Bellway_Peak_02
-0x928d	rosary_cache_hang
-0x92b1	One Way Wall Crystal (2)
-0x92e3	Dock_02b
-0x92f5	Song Shard Barrel
-0x9319	BreakableWallSwampBenchShortcut
-0x9359	Shellwood_11
-0x9373	Shellwood Twig Wall start
-0x93a7	Shellwood Twig Wall top
-0x93d7	Shellwood Twig Wall (3)
-0x9407	Dust_Chef
-0x941b	Shadow_Weavehome
-0x943d	loom_room_jar2 (2)
-0x9463	Slab Lock
-0x9477	Hang_16
-0x9487	Song_01
-0x9497	Coral Crust Wall Mid (9)
-0x94c9	Bone_East_14
-0x94e3	explode_wall (1)
-0x9505	moss_berry_fruit
-0x9527	Cradle_02
-0x953b	Wisp_08
-0x954b	Wisp_02
-0x955b	Wisp_03
-0x956b	ant_lever_persistent (1)
-0x959d	Coral_27
-0x95af	Abyss_02b
-0x95c3	Under_14
-0x95d5	Ward_02b
-0x95e7	ward_junk_pile_break 1
-0x9615	Coral_35_top_break_base
-0x9645	destroyed
-0x9659	Song_10
-0x9669	Chain Platform Breaker
-0x9697	Song_04
-0x96a7	Bone_04
-0x96b7	Bone_East_05
-0x96d1	Song_03
-0x96e1	Song_20
-0x96f1	Arborium_02
-0x9709	Arborium_11
-0x9721	Breakable Wall Aqueduct Start
-0x975d	Peak_05e
-0x976f	Dock_02b_top
-0x9789	Slab_Cell_Quiet
-0x97a9	Slab_15
-0x97b9	Slab_14
-0x97c9	Slab_22
-0x97d9	Ward_02
-0x97e9	lock_machine
-0x9803	Slab_19b
-0x9815	Slab_05
-0x9825	slab_jail_lever (1)
-0x984d	Slab_vent_mask
-0x986b	Breakable Floor_basic Song_01
-0x98a7	Bone_East_12
-0x98c1	Dock_10
-0x98d1	dock_pressure_plate_lock
-0x9903	Bone_15
-0x9913	Library_13
-0x9929	Bone Lever
-0x993f	greymoor_drop_propeller
-0x996f	Hornet_pressure_plate
-0x999b	Song_07
-0x99ab	Remasker New Sharp (1)
-0x99d9	Cog_Dancers
-0x99f1	slide_gate_ring (3)
-0x9a19	Hang_07
-0x9a29	Hornet_pressure_plate_small_persistent
-0x9a77	Belltown_Shrine
-0x9a97	Cradle_03
-0x9aab	Library_11_shaft
-0x9acd	Dock_11
-0x9add	Wind Rock
-0x9af1	Greymoor_01
-0x9b09	Aspid_01
-0x9b1b	Collectable Item Pickup (2)
-0x9b53	Greymoor_06
-0x9b6b	belltown_lever_drop_plat
-0x9b9d	Coral_37
-0x9baf	Song_24
-0x9bbf	Library_06
-0x9bd5	rosary_bucket_library
-0x9c01	Collectable Item Pickup - Melody
-0x9c43	Dock_14
-0x9c53	Ward_04
-0x9c63	Tube_Hub_Destroyed
-0x9c89	Collectable Item Pickup Materium
-0x9ccb	Abyss_08
-0x9cdd	Bone_11
-0x9ced	Mosstown_01
-0x9d05	rosary_string_small (2)
-0x9d35	Bone_01b
-0x9d47	rosary_shrine_small
-0x9d6f	Ant_04
-0x9d7d	ant_shell_shard_string (1)
-0x9db3	Ant_Merchant
-0x9dcd	Greymoor_12
-0x9de5	grave_marker_break_grey (2)
-0x9e1d	Vine Platform
-0x9e39	Ant_02
-0x9e47	Remasker (1)
-0x9e61	Bone Carriage
-0x9e7d	Remasker New thumper
-0x9ea7	Bone Chest
-0x9ebd	Shell Shard Fossil Tiny Front (3)
-0x9f01	Bone_14
-0x9f11	Dock_01
-0x9f21	propeller (3)
-0x9f3d	propeller (4)
-0x9f59	propeller
-0x9f6d	Shield Dockworker (2)
-0x9f99	Bone_East_02b
-0x9fb5	Shell Shard Fossil Mid
-0x9fe3	Shell Shard Fossil Large Uni
-0xa01d	Shadow_05
-0xa031	Bone_East_LavaChallenge
-0xa061	Heart Piece (1)
-0xa081	Hornet_cage_rect_lift
-0xa0ad	Belltown
-0xa0bf	Greymoor_05
-0xa0d7	rosary_string_small_half (1)
-0xa111	Shellwood_01b
-0xa12d	grave_marker_break_grey
-0xa15d	Greymoor Stand Lever - Crane
-0xa197	Dust_02Gate
-0xa1af	Dust_03
-0xa1bf	ant_shell_shard_string (2)
-0xa1f5	Shell Shard Fossil Shellwood
-0xa22f	Shell Shard Fossil Shellwood (2)
-0xa271	Slab Lock L
-0xa289	Slab_04
-0xa299	slab_jail_lever
-0xa2b9	Slab Lock (4)
-0xa2d5	Greymoor_15b_bot_right
-0xa303	rosary_string_small_half (2)
-0xa33d	Bone_08
-0xa34d	lever
-0xa359	Library_13_stage
-0xa37b	Shell Shard 02 Persistent
-0xa3af	Library_12_3
-0xa3c9	Song Shard Barrel (1)
-0xa3f5	Under_17
-0xa407	Under_18
-0xa419	Shadow_25
-0xa42d	Library_11
-0xa443	Understore Big Plate Gate
-0xa477	Library_12b
-0xa48f	Shell Shard 03 Persistent
-0xa4c3	Coral_03
-0xa4d5	Slab_02
-0xa4e5	Hang_15
-0xa4f5	Shellgrave
-0xa50b	One Way Wall Crystal
-0xa535	Hang_06_bank
-0xa54f	Understore Lever
-0xa571	Shell Shard Fossil Tiny Egg (2)
-0xa5b1	Wisp_05
-0xa5c1	Song_01b
-0xa5d3	Coral Crust Wall Tall (4)
-0xa607	Bone_East_25
-0xa621	Coral_40
-0xa633	Understore Lever L Main
-0xa663	Abyss_13
-0xa675	Abyss_Collapse_Wall
-0xa69d	Abyss_11
-0xa6af	Abyss_Collapse_Wall_bot
-0xa6df	Abyss_04
-0xa6f1	Clover_16_left
-0xa70f	Peak_05
-0xa71f	DropBomb Rock (2)
-0xa743	Bone_East_03
-0xa75d	DockDashExplodeRock
-0xa785	Under_12
-0xa797	Under_11
-0xa7a9	Pipe_Cog_Lever
-0xa7c7	Bone_01c
-0xa7d9	Bone_09
-0xa7e9	Greymoor_15
-0xa801	Bone_East_17b
-0xa81d	Bone_East_16
-0xa837	ant_rosary_string (2)
-0xa863	Ant_04_left
-0xa87b	ant_rosary_string_medium (2)
-0xa8b5	Échec du téléchargement d'image: 
-0xa8f9	 - 
-0xa901	image
-0xa90d	Chargement
-0xa923	Chargement.
-0xa93b	Chargement..
-0xa955	Aucun chemin trouvé, arrêt de la navigation
-0xa9ad	Erreur lors du calcul du chemin: 
-0xa9f1	Pathfinding non initialisé! Ligne droite utilisée.
-0xaa57	Erreur pendant AnimateHidePath: 
-0xaa99	AnimateHidePath terminé - {0} points restants
-0xaaf5	Erreur pendant AnimateShowPath: 
-0xab37	Weaver Totem Bonetown_upper_room
-0xab79	Broken SilkShot
-0xab99	ProgressScanner: Location {0} (ID: {1}) - Visible: {2}, Completed: {3}, CurrentObjective: {4}
-0xac56	[EnumerateCollection] Collection est null
-0xacaa	scenes
-0xacb8	serializedList
-0xacd6	
+0x3141	local pos: 
+0x3159	 - loc pos: 
+0x3173	_progressChecksById[{0}] = pd => {1}; // {2} (dist: {3:F1})
+0x31eb	pd.
+0x31f3	pd.{0} == {1}
+0x320f	CheckBoolSceneData("
+0x3239	", "
+0x3243	")
+0x3249	CheckIntSceneData("{0}", "{1}", {2})
+0x3293	UNKNOWN
+0x32a3	LastSetFieldName
+0x32c5	version
+0x32d5	RevisionBreak
+0x32f1	date
+0x32fb	profileID
+0x330f	playTime
+0x3321	openingCreditsPlayed
+0x334b	permadeathMode
+0x3369	CollectedDockDemoKey
+0x3393	PreMemoryState
+0x33b1	HasStoredMemoryState
+0x33db	health
+0x33e9	healthBlue
+0x33ff	prevHealth
+0x3415	damagedBlue
+0x342d	damagedPurple
+0x3449	SeenBindPrompt
+0x3467	geo
+0x346f	silk
+0x3479	silkMax
+0x3489	silkRegenMax
+0x34a3	IsSilkSpoolBroken
+0x34c7	atBench
+0x34d7	respawnScene
+0x34f1	mapZone
+0x3501	extraRestZone
+0x351d	respawnMarkerName
+0x3541	respawnType
+0x3559	tempRespawnScene
+0x357b	tempRespawnMarker
+0x359f	tempRespawnType
+0x35bf	nonLethalRespawnScene
+0x35eb	nonLethalRespawnMarker
+0x3619	nonLethalRespawnType
+0x3643	hazardRespawnLocation
+0x366f	hazardRespawnFacing
+0x3697	HeroCorpseScene
+0x36b7	HeroDeathScenePos
+0x36db	HeroDeathSceneSize
+0x3701	HeroCorpseMarkerGuid
+0x372b	HeroCorpseType
+0x3749	HeroCorpseMoneyPool
+0x3771	InvNailHasNew
+0x378d	attunement
+0x37a3	attunementLevel
+0x37c3	QuillState
+0x37d9	currentInvPane
+0x37f7	showGeoUI
+0x380b	showHealthUI
+0x3825	promptFocus
+0x383d	seenFocusTabet
+0x385b	seenDreamNailPrompt
+0x3883	isFirstGame
+0x389b	enteredTutorialFirstTime
+0x38cd	isInvincible
+0x38e7	infiniteAirJump
+0x3907	currentArea
+0x391f	HasSeenMapUpdated
+0x3943	HasSeenMapMarkerUpdated
+0x3973	mapKeyPref
+0x3989	hasPinBench
+0x39a1	hasPinCocoon
+0x39bb	hasPinShop
+0x39d1	hasPinSpa
+0x39e5	hasPinStag
+0x39fb	hasPinTube
+0x3a11	hasPinFleaMarrowlands
+0x3a3d	hasPinFleaMidlands
+0x3a63	hasPinFleaBlastedlands
+0x3a91	hasPinFleaCitadel
+0x3ab5	hasPinFleaPeaklands
+0x3add	hasPinFleaMucklands
+0x3b05	placedMarkers
+0x3b21	environmentType
+0x3b41	previousDarkness
+0x3b63	HeardMelodyConductorNoQuest
+0x3b9b	ConductorWeaverDlgQueued
+0x3bcd	ConductorWeaverDlgHeard
+0x3bfd	muchTimePassed
+0x3c1b	FisherWalkerTimer
+0x3c3f	FisherWalkerDirection
+0x3c6b	FisherWalkerIdleTimeLeft
+0x3c9d	MazeEntranceScene
+0x3cc1	MazeEntranceDoor
+0x3ce3	MazeEntranceInitialScene
+0x3d15	MazeEntranceInitialDoor
+0x3d45	PreviousMazeTargetDoor
+0x3d73	PreviousMazeScene
+0x3d97	PreviousMazeDoor
+0x3db9	CorrectMazeDoorsEntered
+0x3de9	IncorrectMazeDoorsEntered
+0x3e1d	EnteredMazeRestScene
+0x3e47	WasInSceneRace
+0x3e65	SprintMasterCurrentRace
+0x3e95	SprintMasterExtraRaceAvailable
+0x3ed3	SprintMasterExtraRaceDlg
+0x3f05	SprintMasterExtraRaceWon
+0x3f37	act2Started
+0x3f4f	completionPercentage
+0x3f79	betaEnd
+0x3f89	newDatTraitorLord
+0x3fad	bossReturnEntryGate
+0x3fd5	bossStatueTargetLevel
+0x4001	currentBossStatueCompletionKey
+0x403f	currentBossSequence
+0x4067	bossRushMode
+0x4081	unlockedNewBossStatue
+0x40ad	hasGodfinder
+0x40c7	queuedGodfinderIcon
+0x40ef	InvPaneHasNew
+0x410b	ToolPaneHasNew
+0x4129	QuestPaneHasNew
+0x4149	JournalPaneHasNew
+0x416d	CurrentCrestID
+0x418b	PreviousCrestID
+0x41ab	IsCurrentCrestTemp
+0x41d1	SeenToolGetPrompt
+0x41f5	SeenToolWeaponGetPrompt
+0x4225	SeenToolEquipPrompt
+0x424d	SeenToolUsePrompt
+0x4271	TempGeoStore
+0x428b	TempShellShardStore
+0x42b3	ShellShards
+0x42cb	HasSeenGeo
+0x42e1	HasSeenGeoMid
+0x42fd	HasSeenGeoBig
+0x4319	HasSeenShellShards
+0x433f	seenJournalMsg
+0x435d	seenMateriumMsg
+0x437d	seenJournalQuestUpdateMsg
+0x43b1	dreamReturnScene
+0x43d3	mapUpdateQueued
+0x43f3	mapAllRooms
+0x440b	disableInventory
+0x442d	disablePause
+0x4447	|
+0x444b	itemData
+0x445d	Citadel Seeker
+0x447b	The Threadspun Town
+0x44a3	Grand Gate Bellshrines
+0x44d1	Citadel Investigate
+0x44f9	Citadel Ascent Melodies
+0x4529	Citadel Ascent
+0x4547	Citadel Ascent Silk Defeat
+0x457d	Silk Defeat Snare
+0x45a1	Black Thread Pt0
+0x45c3	Black Thread Pt1 Shamans
+0x45f5	Bellbeast Rescue
+0x4617	Black Thread Pt2 Abyss
+0x4645	Black Thread Pt3 Escape
+0x4675	Black Thread Pt4 Return
+0x46a5	Black Thread Pt5 Heart
+0x46d3	Black Thread Pt6 Flower
+0x4703	Save the Fleas
+0x4721	Mossberry Collection 1
+0x474f	Building Materials
+0x4775	Pilgrim Rags
+0x478f	Brolly Get
+0x47a5	Journal
+0x47b5	Shell Flowers
+0x47d1	Shiny Bell Goomba
+0x47f5	Save Courier Short
+0x481b	Crow Feathers
+0x4837	A Pinsmiths Tools
+0x485b	Building Materials (Bridge)
+0x4893	Rock Rollers
+0x48ad	Skull King
+0x48c3	Belltown House Start
+0x48ed	Roach Killing
+0x4909	Extractor Blue
+0x4927	Songclave Donation 1
+0x4951	Fine Pins
+0x4965	Save City Merchant
+0x498b	Wood Witch Curse
+0x49ad	Belltown House Mid
+0x49d3	Save Courier Tall
+0x49f7	Beastfly Hunt
+0x4a13	Doctor Curse Cure
+0x4a37	Building Materials (Statue)
+0x4a6f	Huntress Quest
+0x4a8d	Great Gourmand
+0x4aab	Save Sherma
+0x4ac3	Song Pilgrim Cloaks
+0x4aeb	Mr Mushroom
+0x4b03	Courier Delivery Mask Maker
+0x4b3b	Sprintmaster Pre
+0x4b5d	Courier Delivery Dustpens Slave
+0x4b9d	Shakra Final Quest
+0x4bc3	Songclave Donation 2
+0x4bed	Soul Snare Pre
+0x4c0b	Save City Merchant Bridge
+0x4c3f	Song Knight
+0x4c57	Broodmother Hunt
+0x4c79	Extractor Blue Worms
+0x4ca3	Tormented Trobbio
+0x4cc7	Pinstress Battle Pre
+0x4cf1	Flea Games Pre
+0x4d0f	Garmond Black Threaded
+0x4d3d	Ant Trapper
+0x4d55	Destroy Thread Cores
+0x4d7f	Steel Sentinel
+0x4d9d	Bonetown Quest Board
+0x4dc7	Belltown Quest Board
+0x4df1	Enclave Quest Board
+0x4e19	New quest available: 
+0x4e45	Rosary
+0x4e53	Geo Rock 3
+0x4e69	Geo Rock 1 (1)
+0x4e87	Geo Rock 1
+0x4e9d	Geo Rock 2
+0x4eb3	Geo Rock 2 (1)
+0x4ed1	Geo Rock Deepnest
+0x4ef5	Geo Rock Deepnest (1)
+0x4f21	_
+0x4f25	Dock_06_Church
+0x4f43	Song_lever_side
+0x4f63	Ant_20
+0x4f71	Collectable Item Pickup
+0x4fa1	Greymoor_16
+0x4fb9	Halfway_01
+0x4fcf	Secret Mask New
+0x4fef	Bellway_04
+0x5005	plank_wall_cluster
+0x502b	Shellwood_01
+0x5045	Shell Shard Fossil Shellwood (1)
+0x5087	Bellway_City
+0x50a1	Coral_02
+0x50b3	Collectable Item Pickup (1)
+0x50eb	Abyss_05
+0x50fd	Shell Shard Fossil Tiny Egg (1)
+0x513d	Weave_03
+0x514f	Boss Scene
+0x5165	Mosstown_03
+0x517d	Shell Shard Fossil Tiny Bumpy
+0x51b9	Shadow_02
+0x51cd	Library_09
+0x51e3	Shadow_20
+0x51f7	Dock_13
+0x5207	Arborium_05
+0x521f	Coral_23
+0x5231	Bone Record Greymoor_flooded_corridor
+0x527d	Bone Record Bone_East_14
+0x52af	Under_16
+0x52c1	Psalm Cylinder Grindle
+0x52ef	Psalm Cylinder Librarian
+0x5321	Psalm Cylinder Library Roof
+0x5359	Library_12
+0x536f	breakable blocker struts
+0x53a1	Bonetown
+0x53b3	Hang_09
+0x53c3	Song Shard Under Chest
+0x53f1	Moss Vine Cluster (2)
+0x541d	Song_17
+0x542d	Chest
+0x5439	Under_05
+0x544b	Under_23
+0x545d	Bone_01
+0x546d	Shell Shard Fossil Tiny Egg
+0x54a5	Shellwood_25
+0x54bf	Shellwood Twig Wall (2)
+0x54ef	Tut_01
+0x54fd	cog_05_shortcut
+0x551d	Aqueduct_08
+0x5535	Remasker New
+0x554f	Aqueduct_05
+0x5567	Shell Shard Fossil Dustpen Tall
+0x55a7	Weave_08
+0x55b9	Shellwood_13
+0x55d3	Bell Wall Tall
+0x55f1	Dock_08
+0x5601	Heart Piece
+0x5619	Bone_East_20
+0x5633	Crawl_02
+0x5645	Shellwood_14
+0x565f	Weave_05b
+0x5673	Coral_19b
+0x5687	Library_05
+0x569d	library_glass_heart_piece
+0x56d1	Shadow_13
+0x56e5	Slab_17
+0x56f5	Peak_04c
+0x5707	Wisp_07
+0x5717	Peak_06
+0x5727	Cog_10
+0x5735	cog_junk_pile_break
+0x575d	Bone_East_14b
+0x5779	Bone_East_13
+0x5793	Silk Spool
+0x57a9	Bone_11b
+0x57bb	Weave_11
+0x57cd	Greymoor_02
+0x57e5	Peak_01
+0x57f5	Song_19_entrance
+0x5817	Cog_07
+0x5825	Library_11b
+0x583d	Dock_03c
+0x584f	Hang_03_top
+0x5867	Under_10
+0x5879	Arborium_09
+0x5891	Ward_01
+0x58a1	Bone_East_11
+0x58bb	Bone East 11 Cross Over Group
+0x58f7	Bonegrave
+0x590b	rosary_string_small
+0x5933	Coral_41
+0x5945	Shell Shard Fossil Coral Conch
+0x5983	Coral_Tower_01
+0x59a1	Tension Tone Single
+0x59c9	Slab_12
+0x59d9	Shell Shard Fossil Tiny Front
+0x5a15	Bone_07
+0x5a25	tool_metal_deposit
+0x5a4b	Dock_03
+0x5a5b	City Shard Chest
+0x5a7d	Coral_32
+0x5a8f	Under_19b
+0x5aa3	Coral_35b
+0x5ab7	Coral Crust Wall Tall (1)
+0x5aeb	Coral_36
+0x5afd	Shell Shard Collectable Item Pickup Instant
+0x5b55	Moss Vine Cluster (1)
+0x5b81	Under_03b
+0x5b95	Pilgrim 03 Understore (1)
+0x5bc9	Under_03
+0x5bdb	Breakable Wall
+0x5bf9	Under_08
+0x5c0b	Under_07
+0x5c1d	rosary_string_small_half
+0x5c4f	Ant_21
+0x5c5d	ant_item_string
+0x5c7d	Warrior
+0x5c8d	Reaper
+0x5c9b	Wanderer
+0x5cad	Toolmaster
+0x5cc3	Witch
+0x5ccf	Spell
+0x5cdb	Hunter_v2
+0x5cef	Hunter_v3
+0x5d03	Battle Scene
+0x5d1d	Room_Forge
+0x5d33	Cog_08_Destroyed
+0x5d55	Song_25
+0x5d65	Ant_05b
+0x5d75	Room_CrowCourt
+0x5d93	Under_07c
+0x5da7	Bot Blocker
+0x5dbf	Song Shard Under Chest (1)
+0x5df5	Library_04
+0x5e0b	Library_14
+0x5e21	Silk Grub Large Cocoon
+0x5e4f	Hang_10
+0x5e5f	Cog_05
+0x5e6d	Song_09
+0x5e7d	Song_09b
+0x5e8f	Song_lever_side (1)
+0x5eb7	Bone_East_07
+0x5ed1	explode_wall (3)
+0x5ef3	Bone Hunter Throw
+0x5f17	Pilgrim Bell Thrower
+0x5f41	Roof Crab
+0x5f55	Farmer Scissors
+0x5f75	Pond Skater
+0x5f8d	Shellwood Wasp
+0x5fab	Pilgrim Fisher
+0x5fc9	Flower Drifter
+0x5fe7	Stick Insect Charger
+0x6011	Bloom Shooter
+0x602d	Bloom Puncher
+0x6049	Stick Insect Flyer
+0x606f	Bell Goomba
+0x6087	Bell Fly
+0x6099	Weaver Servitor
+0x60b9	Bone Thumper
+0x60d3	Blade Spider Hang
+0x60f7	Rock Roller
+0x610f	Roachfeeder Short
+0x6133	Dustroach
+0x6147	Rosary Pilgrim
+0x6165	Pilgrim Bellthrower Fly
+0x6195	Coral Conch Shooter
+0x61bd	Roachfeeder Tall
+0x61df	Wraith
+0x61ed	Roachkeeper
+0x6205	Swamp Mosquito
+0x6223	Bloat Roach
+0x623b	Swamp Drifter
+0x6257	Swamp Barnacle
+0x6275	Dustroach Pollywog
+0x629b	Swamp Goomba
+0x62b5	Mitefly
+0x62c5	Gnat Giant
+0x62db	Farmer Centipede
+0x62fd	Stick Insect
+0x6317	Shellwood Gnat
+0x6335	Roachkeeper Chef Tiny
+0x6361	Rosary Thief
+0x637b	Mite Heavy
+0x6391	Slab Prisoner Leaper New
+0x63c3	Slab Prisoner Fly New
+0x63ef	Slab Fly Mid
+0x6409	Slab Fly Small
+0x6427	Slab Fly Large
+0x6445	Citadel Bat
+0x645d	Peaks Drifter
+0x6479	Weaver Servitor Large
+0x64a5	Crystal Drifter
+0x64c5	Bone Spitter
+0x64df	Bone Goomba Bounce Fly
+0x650d	MossBone Crawler
+0x652f	MossBone Fly
+0x6549	Bone Roller
+0x6561	Crypt Worm
+0x6577	Bone Worm
+0x658b	Giant Flea
+0x65a1	Garmond_Zaza
+0x65bb	Understore Poker
+0x65dd	Understore Thrower
+0x6603	Understore Small
+0x6625	Bone Goomba
+0x663d	Bone Flyer
+0x6653	Bone Goomba Large
+0x6677	Bone Circler
+0x6691	Bone Crawler
+0x66ab	Pilgrim 01
+0x66c1	Pilgrim Fly
+0x66d9	Dock Worker
+0x66f1	Dock Flyer
+0x6707	Bone Hopper
+0x671f	Bone Hunter Buzzer
+0x6745	Bone Hunter Tiny
+0x6767	Bone Hunter Child
+0x678b	Fields Flock Flyers
+0x67b3	Fields Goomba
+0x67cf	Fields Flyer
+0x67e9	Bone Hunter
+0x6801	Bone Circler Vicious
+0x682b	Tar Slug
+0x683d	Dock Bomber
+0x6855	Shield Dock Worker
+0x687b	Spine Floater
+0x6897	Pilgrim 03
+0x68ad	Pilgrim 04
+0x68c3	Pilgrim 02
+0x68d9	Pilgrim Moss Spitter
+0x6903	Aspid Collector
+0x6923	Bone Hunter Fly
+0x6943	Centipede Trap
+0x6961	Spike Lazy Flyer
+0x6983	Surface Scuttler
+0x69a5	Crow
+0x69af	Crowman
+0x69bf	Karmelita Mite
+0x69dd	Crowman Dagger
+0x69fb	Pilgrim StaffWielder
+0x6a25	Farmer Catcher
+0x6a43	Coral Judge
+0x6a5b	Blade Spider
+0x6a75	Pilgrim Hiker
+0x6a91	Gloom Void Tendrils
+0x6ab9	Pilgrim 03 Understore
+0x6ae5	Pilgrim 05
+0x6afb	Shakra
+0x6b09	Understore Heavy
+0x6b2b	Pilgrim Staff Understore
+0x6b5d	Lifeblood Fly
+0x6b79	Coral Judge Child
+0x6b9d	Song Reed
+0x6bb1	Pilgrim 03 Song
+0x6bd1	Song Pilgrim 03
+0x6bf1	Pilgrim 01 Song
+0x6c11	Pilgrim 04 Song
+0x6c31	Pilgrim 02 Song
+0x6c51	Song Pilgrim 01
+0x6c71	Song Handmaiden
+0x6c91	Pilgrim Stomper Song
+0x6cbb	Song Reed Grand
+0x6cdb	Song Automaton Fly
+0x6d01	Song Automaton 01
+0x6d25	Song Automaton Goomba
+0x6d51	Song Automaton Fly Spike
+0x6d83	Song Automaton 02
+0x6da7	Song Automaton Ball
+0x6dcf	Song Automaton Shield
+0x6dfb	Scrollkeeper
+0x6e15	Lightbearer
+0x6e2d	Scholar
+0x6e3d	Understore Mite Giant
+0x6e69	Song Scholar Acolyte
+0x6e93	Understore Automaton
+0x6ebd	Understore Automaton EX
+0x6eed	Song Threaded Husk
+0x6f13	Song Creeper
+0x6f2d	Song Threaded Husk Spin
+0x6f5d	Song Pilgrim Maestro
+0x6f87	Song Administrator
+0x6fad	Song Heavy Sentry
+0x6fd1	Gloom Beast
+0x6fe9	Gloomfly
+0x6ffb	Abyss Crawler
+0x7017	Abyss Crawler Large
+0x703f	Small Crab
+0x7055	Bone Worm BlueBlood
+0x707d	Shell Fossil Mimic
+0x70a3	Rhino
+0x70af	Maggots
+0x70bf	Sand Centipede
+0x70dd	Crystal Drifter Giant
+0x7109	Swamp Muckman
+0x7125	Swamp Ductsucker
+0x7147	Bone Hopper Giant
+0x716b	Grasshopper Child
+0x718f	Grass Goomba
+0x71a9	Lilypad Fly
+0x71c1	Grasshopper Slasher
+0x71e9	Grasshopper Fly
+0x7209	Cloverstag
+0x721f	Lilypad Trap
+0x7239	Hornet Dragonfly
+0x725b	Coral Bubble Brute
+0x7281	Coral Brawler
+0x729d	Coral Hunter
+0x72b7	Coral Goombas
+0x72d3	Coral Flyer Throw
+0x72f7	Coral Warrior
+0x7313	Coral Flyer
+0x732b	Coral Swimmer Fat
+0x734f	Coral Big Jellyfish
+0x7377	Coral Swimmer Small
+0x739f	Kai Spike Swimmer
+0x73c3	Poke Swimmer
+0x73dd	Tar Slug Huge
+0x73f9	Dock Charger
+0x7413	Swamp Muckman Tall
+0x7439	Arborium Keeper
+0x7459	Coral Goomba Large
+0x747f	Coral Conch Shooter Heavy
+0x74b3	MossBone Crawler Fat
+0x74dd	Swamp Mosquito Skinny
+0x7509	Citadel Bat Large
+0x752d	Mossbone Mother
+0x754d	Abyss Mass
+0x7563	Blue Assistant
+0x7581	Bone Beast
+0x7597	Dock Guard Thrower
+0x75bd	Song Golem
+0x75d3	Bone Hunter Trapper
+0x75fb	Bone Flyer Giant
+0x761d	Hunter Queen
+0x7637	Crawfather
+0x764d	Cloverstag White
+0x766f	Clover Dancer
+0x768b	Spinner Boss
+0x76a5	Splinter Queen
+0x76c3	Garmond
+0x76d3	Coral Warrior Grey
+0x76f9	Coral King
+0x770f	Bone Worm BlueTurret
+0x7739	Coral Conch Driller Giant
+0x776d	Zap Core Enemy
+0x778b	Pinstress Boss
+0x77a9	Slab Fly Broodmother
+0x77d3	First Weaver
+0x77ed	Vampire Gnat
+0x7807	Lost Lace
+0x781b	Silk Boss
+0x782f	Trobbio
+0x783f	Swamp Shaman
+0x7859	Roachkeeper Chef
+0x787b	Clockwork Dancer
+0x789d	Wisp Pyre Effigy
+0x78bf	Giant Centipede
+0x78df	Last Judge
+0x78f5	Seth
+0x78ff	Flower Queen
+0x7919	Conductor Boss
+0x7937	Lace
+0x7941	Phantom
+0x7951	Coral Spike Goomba
+0x7977	Coral Conch Stabber
+0x799f	Coral Conch Driller
+0x79c7	Song Pilgrim 02
+0x79e7	White Palace Fly
+0x7a09	Black Thread Core
+0x7a2d	Wisp
+0x7a37	Farmer Wisp
+0x7a4f	Slab Fly Small Fresh
+0x7a79	Dragonfly Large
+0x7a99	Bone Hunter Chief
+0x7abd	Crowman Juror Tiny
+0x7ae3	Crowman Juror
+0x7aff	Crowman Dagger Juror
+0x7b29	Bone_East_24
+0x7b43	ant_rosary_string_large
+0x7b73	Dust_04
+0x7b83	Song_Gate_small
+0x7ba3	Dock_02
+0x7bb3	One Way Wall
+0x7bcd	Cog_04
+0x7bdb	cog_lever
+0x7bef	Library_03
+0x7c05	Coral Crust Wall Sphere
+0x7c35	Coral_38
+0x7c47	Shell Shard Fossil Tiny Front (1)
+0x7c8b	Coral Judge (4)
+0x7cab	Sprintmaster Race
+0x7ccf	Soul Snare
+0x7ce5	Pinstress Battle
+0x7d07	Flea Games
+0x7d1d	Steel Sentinel Pt2
+0x7d43	Mosscreep Tool 1
+0x7d65	Silk Spear
+0x7d7b	Thread Sphere
+0x7d97	Parry
+0x7da3	Silk Bomb
+0x7db7	Silk Charge
+0x7dcf	Silk Boss Needle
+0x7df1	Rosary Magnet
+0x7e0d	Bone Necklace
+0x7e29	Compass
+0x7e39	Straight Pin
+0x7e53	Sting Shard
+0x7e6b	Lava Charm
+0x7e81	Bell Bind
+0x7e95	Weighted Anklet
+0x7eb5	Flintstone
+0x7ecb	Flea Brew
+0x7edf	Tri Pin
+0x7eef	Harpoon
+0x7eff	Sprintmaster
+0x7f19	Poison Pouch
+0x7f33	Barbed Wire
+0x7f4b	Multibind
+0x7f5f	Tack
+0x7f69	Lifeblood Syringe
+0x7f8d	Thief Charm
+0x7fa5	Screw Attack
+0x7fbf	Curve Claws
+0x7fd7	Fractured Mask
+0x7ff5	Dazzle Bind
+0x800d	Cogwork Saw
+0x8025	Brolly Spike
+0x803f	Scuttlebrace
+0x8059	WebShot Architect
+0x807d	Quick Sling
+0x8095	Wallcling
+0x80a9	Spool Extender
+0x80c7	Cogwork Flier
+0x80e3	Rosary Cannon
+0x80ff	Revenge Crystal
+0x811f	Pimpilo
+0x812f	White Ring
+0x8145	Silk Snare
+0x815b	Dead Mans Purse
+0x817b	Lightning Rod
+0x8197	Maggot Charm
+0x81b1	Wisp Lantern
+0x81cb	Quickbind
+0x81df	Thief Claw
+0x81f5	Zap Imbuement
+0x8211	Conch Drill
+0x8229	Longneedle
+0x823f	Shakra Ring
+0x8257	Musician Charm
+0x8275	Reserve Bind
+0x828f	Magnetite Dice
+0x82ad	WebShot Forge
+0x82c9	Dazzle Bind Upgraded
+0x82f3	Flea Charm
+0x8309	Pinstress Tool
+0x8327	WebShot Weaver
+0x8345	Shell Satchel
+0x8361	Curve Claws Upgraded
+0x838b	Mosscreep Tool 2
+0x83ad	Slab_16
+0x83bd	Slab Lock (1)
+0x83d9	Ward_07
+0x83e9	Bellshrine_Coral
+0x840b	Song_20b
+0x841d	Shadow_Bilehaven_Room
+0x8449	Nectar Pickup
+0x8465	Shellwood_02
+0x847f	Shellwood_20
+0x8499	Shellwood_10
+0x84b3	Shellwood_26
+0x84cd	Shellwood_15
+0x84e7	Shellwood Twig Wall
+0x850f	Crawl_03
+0x8521	pustule_set_large_single_black_thread (1)
+0x8575	pustule_set_large_single_black_thread
+0x85c1	Crawl_09
+0x85d3	Library_16
+0x85e9	Song_11_top
+0x8601	Arborium_10
+0x8619	Bone_East_18b
+0x8635	Slab_07
+0x8645	drop_planks_horizontal
+0x8673	Rock Roller_item_Rock Rollers
+0x86af	Bone_19
+0x86bf	Belltown_basement_03
+0x86e9	rosary_cache_bell_ground (1)
+0x8723	rosary_cache_hang_bell
+0x8751	Bone_10
+0x8761	Bone_18
+0x8771	Library_08
+0x8787	Mosstown_02
+0x879f	Thick Silk Vines
+0x87c1	rosary_string_medium
+0x87eb	Moss Vine Cluster
+0x880f	Bellway_02
+0x8825	aspid_sealed_gate_stone
+0x8855	Greymoor_03
+0x886d	Bone_East_01
+0x8887	Bone_East_04b
+0x88a3	Breakable Wall (1)
+0x88c9	Crawl_04
+0x88db	Collectable Item Pickup Instant
+0x891b	Shadow_09
+0x892f	Coral_35
+0x8941	Greymoor_15b
+0x895b	Remasker New Sharp Ultra
+0x898d	Library_01
+0x89a3	Dust_01
+0x89b3	Dust_05
+0x89c3	Dust_06
+0x89d3	Dock_15
+0x89e3	Shadow_11
+0x89f7	plank_wall_cluster_swamp
+0x8a29	Shadow_10
+0x8a3d	Shadow_27
+0x8a51	Sack Corpse Pickup
+0x8a77	Breakable Wall Ruin Lift
+0x8aa9	Song_11
+0x8ab9	Song_15
+0x8ac9	Remasker New Sharp
+0x8aef	Hang_03
+0x8aff	Breakable Window (1)
+0x8b29	Ward_05
+0x8b39	Shellwood Twig Wall (1)
+0x8b69	Dust_10
+0x8b79	Slab_21
+0x8b89	Slab_03
+0x8b99	One Way Wall (1)
+0x8bbb	Slab_18
+0x8bcb	Slab_23
+0x8bdb	Peak_04d
+0x8bed	junk_pile_break_peak
+0x8c17	Bellway_Peak
+0x8c31	charm_break_wall
+0x8c53	Belltown_04
+0x8c6b	Bell Wall Tall (1)
+0x8c91	rosary_cache_bell_ground
+0x8cc3	GG_Breakable_Junk_Pile_red
+0x8cf9	Weave_02
+0x8d0b	crest_shrine_break_tube
+0x8d3b	Weave_10
+0x8d4d	crest_shrine_break_tube (1)
+0x8d85	crest_shrine_break_tube (2)
+0x8dbd	Peak_07
+0x8dcd	Arborium_04
+0x8de5	Arborium_06
+0x8dfd	Coral Crust Wall Tall
+0x8e29	Arborium_01
+0x8e41	Breakable Window Arborium
+0x8e75	Arborium_07
+0x8e8d	Aqueduct_01
+0x8ea5	Aqueduct_02
+0x8ebd	Aqueduct_04
+0x8ed5	Breakable Wall bot mid
+0x8f03	Shell Shard Fossil Coral Conch (1)
+0x8f49	Aqueduct_03
+0x8f61	Coral_24
+0x8f73	Coral Crust Wall Tall (2)
+0x8fa7	Coral_26
+0x8fb9	Stalactite Group Top
+0x8fe3	Pilgrim Chest
+0x8fff	Dust_02
+0x900f	greymoor_lever_simple_EDITED
+0x9049	Bone_East_09b
+0x9065	ant_rosary_string (1)
+0x9091	Clover_01
+0x90a5	Breakable Wall_Silhouette
+0x90d9	Bone_East_10_Church
+0x9101	Song_Gate_small (1)
+0x9129	Under_01
+0x913b	Shadow_01
+0x914f	drop_planks
+0x9167	Under_27
+0x9179	Fall_platform_barrel
+0x91a3	Tut_01b
+0x91b3	Shell Shard Fossil Mid (1)
+0x91e9	Tut_02
+0x91f7	One Way VineWall
+0x9219	Greymoor_07
+0x9231	greymoor_lever_simple
+0x925d	explode_wall
+0x9277	Greymoor_08
+0x928f	greystore_floor_shortcut (1)
+0x92c9	Bell Wall Tall (4)
+0x92ef	Bell Wall Tall (3)
+0x9315	Bone_16
+0x9325	pustule_set_small (1)
+0x9351	Crawl_07
+0x9363	Library_07
+0x9379	GG_Breakable_Junk_Pile_gold (1)
+0x93b9	Breakable Wall (2)
+0x93df	Breakable Wall Entrance Secret
+0x941d	Song_05
+0x942d	Greymoor_17
+0x9445	Breakable Window
+0x9467	Hang_06
+0x9477	Tube_Hub
+0x9489	cradle_pipe_trapdoor
+0x94b3	Cog_Bench
+0x94c7	cog_lever (1)
+0x94e3	Top Shortcut
+0x94fd	attic_ladder
+0x9517	Collapser Small
+0x9537	plank_wall_cluster_metal (1)
+0x9571	Hang_08
+0x9581	Bone_East_08
+0x959b	Shadow_08
+0x95af	Coral Crust Wall Tall (3)
+0x95e3	Arborium_08
+0x95fb	Bellway_Aqueduct
+0x961d	Wisp_09
+0x962d	slide_gate_ring
+0x964d	Green Prince Stand
+0x9673	explode_wall (5)
+0x9695	explode_wall (4)
+0x96b7	Shell Shard Fossil Dock (2)
+0x96ef	Dust_11
+0x96ff	One Way Wall (2)
+0x9721	Witch_Cluster_Vine (1)
+0x974f	Witch_Cluster_Vine
+0x9775	Greymoor_11
+0x978d	propeller (1)
+0x97a9	Song_Enclave_Tube
+0x97cd	explode_wall (2)
+0x97ef	Abyss_03
+0x9801	Shaman_Collapse_Wall
+0x982b	Ward_06
+0x983b	Bone_East_18
+0x9855	ant_rosary_string
+0x9879	Shell Shard Fossil Mid Variant
+0x98b7	ant_shell_shard_string
+0x98e5	Coral_44
+0x98f7	Coral Crust Wall Mid
+0x9921	Coral Crust Wall Mid (1)
+0x9953	Bone_East_17
+0x996d	ant_lever_persistent
+0x9997	Abandoned_town
+0x99b5	thread_memory
+0x99d1	Bone_06
+0x99e1	Greymoor_04
+0x99f9	propeller (2)
+0x9a15	Dock_16
+0x9a25	Library_10
+0x9a3b	Bellway_Peak_02
+0x9a5b	rosary_cache_hang
+0x9a7f	One Way Wall Crystal (2)
+0x9ab1	Dock_02b
+0x9ac3	Song Shard Barrel
+0x9ae7	BreakableWallSwampBenchShortcut
+0x9b27	Shellwood_11
+0x9b41	Shellwood Twig Wall start
+0x9b75	Shellwood Twig Wall top
+0x9ba5	Shellwood Twig Wall (3)
+0x9bd5	Dust_Chef
+0x9be9	Shadow_Weavehome
+0x9c0b	loom_room_jar2 (2)
+0x9c31	Slab Lock
+0x9c45	Hang_16
+0x9c55	Song_01
+0x9c65	Coral Crust Wall Mid (9)
+0x9c97	Bone_East_14
+0x9cb1	explode_wall (1)
+0x9cd3	moss_berry_fruit
+0x9cf5	Cradle_02
+0x9d09	Wisp_08
+0x9d19	Wisp_02
+0x9d29	Wisp_03
+0x9d39	ant_lever_persistent (1)
+0x9d6b	Coral_27
+0x9d7d	Abyss_02b
+0x9d91	Under_14
+0x9da3	Ward_02b
+0x9db5	ward_junk_pile_break 1
+0x9de3	Coral_35_top_break_base
+0x9e13	destroyed
+0x9e27	Song_10
+0x9e37	Chain Platform Breaker
+0x9e65	Song_04
+0x9e75	Bone_04
+0x9e85	Bone_East_05
+0x9e9f	Song_03
+0x9eaf	Song_20
+0x9ebf	Arborium_02
+0x9ed7	Arborium_11
+0x9eef	Breakable Wall Aqueduct Start
+0x9f2b	Peak_05e
+0x9f3d	Dock_02b_top
+0x9f57	Slab_Cell_Quiet
+0x9f77	Slab_15
+0x9f87	Slab_14
+0x9f97	Slab_22
+0x9fa7	Ward_02
+0x9fb7	lock_machine
+0x9fd1	Slab_19b
+0x9fe3	Slab_05
+0x9ff3	slab_jail_lever (1)
+0xa01b	Slab_vent_mask
+0xa039	Breakable Floor_basic Song_01
+0xa075	Bone_East_12
+0xa08f	Dock_10
+0xa09f	dock_pressure_plate_lock
+0xa0d1	Bone_15
+0xa0e1	Library_13
+0xa0f7	Bone Lever
+0xa10d	greymoor_drop_propeller
+0xa13d	Hornet_pressure_plate
+0xa169	Song_07
+0xa179	Remasker New Sharp (1)
+0xa1a7	Cog_Dancers
+0xa1bf	slide_gate_ring (3)
+0xa1e7	Hang_07
+0xa1f7	Hornet_pressure_plate_small_persistent
+0xa245	Belltown_Shrine
+0xa265	Cradle_03
+0xa279	Library_11_shaft
+0xa29b	Dock_11
+0xa2ab	Wind Rock
+0xa2bf	Greymoor_01
+0xa2d7	Aspid_01
+0xa2e9	Collectable Item Pickup (2)
+0xa321	Greymoor_06
+0xa339	belltown_lever_drop_plat
+0xa36b	Coral_37
+0xa37d	Song_24
+0xa38d	Library_06
+0xa3a3	rosary_bucket_library
+0xa3cf	Collectable Item Pickup - Melody
+0xa411	Dock_14
+0xa421	Ward_04
+0xa431	Tube_Hub_Destroyed
+0xa457	Collectable Item Pickup Materium
+0xa499	Abyss_08
+0xa4ab	Bone_11
+0xa4bb	Mosstown_01
+0xa4d3	rosary_string_small (2)
+0xa503	Bone_01b
+0xa515	rosary_shrine_small
+0xa53d	Ant_04
+0xa54b	ant_shell_shard_string (1)
+0xa581	Ant_Merchant
+0xa59b	Greymoor_12
+0xa5b3	grave_marker_break_grey (2)
+0xa5eb	Vine Platform
+0xa607	Ant_02
+0xa615	Remasker (1)
+0xa62f	Bone Carriage
+0xa64b	Remasker New thumper
+0xa675	Bone Chest
+0xa68b	Shell Shard Fossil Tiny Front (3)
+0xa6cf	Bone_14
+0xa6df	Dock_01
+0xa6ef	propeller (3)
+0xa70b	propeller (4)
+0xa727	propeller
+0xa73b	Shield Dockworker (2)
+0xa767	Bone_East_02b
+0xa783	Shell Shard Fossil Mid
+0xa7b1	Shell Shard Fossil Large Uni
+0xa7eb	Shadow_05
+0xa7ff	Bone_East_LavaChallenge
+0xa82f	Heart Piece (1)
+0xa84f	Hornet_cage_rect_lift
+0xa87b	Belltown
+0xa88d	Greymoor_05
+0xa8a5	rosary_string_small_half (1)
+0xa8df	Shellwood_01b
+0xa8fb	grave_marker_break_grey
+0xa92b	Greymoor Stand Lever - Crane
+0xa965	Dust_02Gate
+0xa97d	Dust_03
+0xa98d	ant_shell_shard_string (2)
+0xa9c3	Shell Shard Fossil Shellwood
+0xa9fd	Shell Shard Fossil Shellwood (2)
+0xaa3f	Slab Lock L
+0xaa57	Slab_04
+0xaa67	slab_jail_lever
+0xaa87	Slab Lock (4)
+0xaaa3	Greymoor_15b_bot_right
+0xaad1	rosary_string_small_half (2)
+0xab0b	Bone_08
+0xab1b	lever
+0xab27	Library_13_stage
+0xab49	Shell Shard 02 Persistent
+0xab7d	Library_12_3
+0xab97	Song Shard Barrel (1)
+0xabc3	Under_17
+0xabd5	Under_18
+0xabe7	Shadow_25
+0xabfb	Library_11
+0xac11	Understore Big Plate Gate
+0xac45	Library_12b
+0xac5d	Shell Shard 03 Persistent
+0xac91	Coral_03
+0xaca3	Slab_02
+0xacb3	Hang_15
+0xacc3	Shellgrave
+0xacd9	One Way Wall Crystal
+0xad03	Hang_06_bank
+0xad1d	Understore Lever
+0xad3f	Shell Shard Fossil Tiny Egg (2)
+0xad7f	Wisp_05
+0xad8f	Song_01b
+0xada1	Coral Crust Wall Tall (4)
+0xadd5	Bone_East_25
+0xadef	Coral_40
+0xae01	Understore Lever L Main
+0xae31	Abyss_13
+0xae43	Abyss_Collapse_Wall
+0xae6b	Abyss_11
+0xae7d	Abyss_Collapse_Wall_bot
+0xaead	Abyss_04
+0xaebf	Clover_16_left
+0xaedd	Peak_05
+0xaeed	DropBomb Rock (2)
+0xaf11	Bone_East_03
+0xaf2b	DockDashExplodeRock
+0xaf53	Under_12
+0xaf65	Under_11
+0xaf77	Pipe_Cog_Lever
+0xaf95	Bone_01c
+0xafa7	Bone_09
+0xafb7	Greymoor_15
+0xafcf	Bone_East_17b
+0xafeb	Bone_East_16
+0xb005	ant_rosary_string (2)
+0xb031	Ant_04_left
+0xb049	ant_rosary_string_medium (2)
+0xb083	World trail: current scene has no invertible map mapping; trail disabled here.
+0xb122	World trail: route changed, particles cleared (misalign {0:F1}).
+0xb1a5	World trail: no sprites near the route.
+0xb1f5	World trail: nearby sprites: 
+0xb231	 [
+0xb237	 d=
+0xb23f	F1
+0xb245	  
+0xb24b	World trail env | layers: 
+0xb281	World trail env | sorting layers: 
+0xb2c7	(v
+0xb2cd	) 
+0xb2d3	none
+0xb2dd	World trail env | hero sprite: layer={0} order={1}
+0xb343	World trail env | smoke renderer: layer={0} order={1}
+0xb3af	WorldTrailWisps
+0xb3cf	Sprites/Default
+0xb3ef	[WorldTrail] Could not create the wisp emitter: 
+0xb451	Actors
+0xb45f	[WorldTrail] Map/world round-trip error is {0:F2} world units (calibration drift).
+0xb506	Échec du téléchargement d'image: 
+0xb54a	 - 
+0xb552	image
+0xb55e	Chargement
+0xb574	Chargement.
+0xb58c	Chargement..
+0xb5a6	TrajanPro-Bold
+0xb5c4	Trajan
+0xb5d2	main_menu_cursor_small0006
+0xb608	Path calculation failed or was superseded; keeping the current route.
+0xb695	Erreur lors du calcul du chemin: 
+0xb6d9	Pathfinding non initialisé!
+0xb711	Erreur pendant AnimateHidePath: 
+0xb753	AnimateHidePath terminé - {0} points restants
+0xb7af	Erreur pendant AnimateShowPath: 
+0xb7f1	Weaver Totem Bonetown_upper_room
+0xb833	Broken SilkShot
+0xb853	ProgressScanner: Location {0} (ID: {1}) - Visible: {2}, Completed: {3}, CurrentObjective: {4}
+0xb910	ProgressScanner scan error: {0}
+0xb950	[EnumerateCollection] Collection est null
+0xb9a4	scenes
+0xb9b2	serializedList
