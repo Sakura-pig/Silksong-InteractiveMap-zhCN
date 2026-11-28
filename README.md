@@ -47,7 +47,7 @@ Silksong-InteractiveMap-zhCN/
 
 ## 📥 下载 Release
 
-最新版本请从 [Releases](https://github.com/pigzzwpig/Silksong-InteractiveMap-zhCN/releases) 下载（v1.0.0）：
+最新版本请从 [Releases](https://github.com/Sakura-pig/Silksong-InteractiveMap-zhCN/releases) 下载（**v1.0.1**）：
 
 | 附件 | 说明 |
 |---|---|
@@ -122,6 +122,17 @@ Silksong-InteractiveMap-zhCN/
 - 文件大小与结构保持不变（16,693,248 字节），仅替换文本资源。
 
 翻译流程：核心术语表人工校对 + 1392 条描述由并行翻译引擎依据术语表/短语表产出，逐条校验（无遗漏、URL 原样保留）。
+
+---
+
+## 📝 版本历史
+
+| 版本 | 日期 | 说明 |
+|---|---|---|
+| **v1.0.1** | 2026-11-28 | 修复翻译数据 bug：恢复 4 处分类模板/信息丢失的超链接；术语表 17 处旧译同步为修车组标准；描述对照文件 107 条同步为最终译文；重新构建两个 DLL |
+| v1.0.0 | 2026-09-02 | 首发：修车组标准版 + 基础版汉化，含翻译对照全量包 |
+
+> 上游 mod 最新为 **1.1.9**（2026-10-15），本汉化基于 **1.1.6**。1.1.7/1.1.9 的更新跟进中（详见 Releases 与后续版本）。
 
 ---
 
