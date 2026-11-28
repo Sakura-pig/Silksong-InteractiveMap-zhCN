@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.pyc
+game_loc/
+mod_extract/
+test_*
