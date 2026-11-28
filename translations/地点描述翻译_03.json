@@ -1,352 +1,352 @@
 {
-  "translations": [
-    {
-      "en": "Adds [Void Tendrils](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479744) to the Hunter's Journal.\n\n_A rune-scroll depicting void given form._",
-      "zh": "将[虚空触须](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479744)收录进猎人笔记。\n\n_一幅描绘虚空化形的符文卷轴。_"
-    },
-    {
-      "en": "After activating the [Automaton](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616), you'll find it fighting an enemy here.\n\nOne of two fights you need to witness before [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) will become available.",
-      "zh": "激活[自动机](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616)后，你会发现它正在此处与一名敌人交战。\n\n这是[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)开放前需要目睹的两场战斗之一。"
-    },
-    {
-      "en": "After activating the [Automaton](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616), you'll find it fighting enemies here.\n\nOne of two fights you need to witness before [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) will become available.",
-      "zh": "激活[自动机](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616)后，你会发现它正在此处与一群敌人交战。\n\n这是[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)开放前需要目睹的两场战斗之一。"
-    },
-    {
-      "en": "After activating the nearby [Bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276), bounce off the bells on top of it and use the [Drifter's Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971) to float over to the right. When you get close, use [Swift Step](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915) to close the gap.",
-      "zh": "激活附近的[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276)后，踩踏其顶部的钟铃弹跳，借助[漂流者斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971)飘向右方。靠近后用[疾步](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915)拉近距离。"
-    },
-    {
-      "en": "After breaking through a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479698), climb to the top and make your way left. The flea is at the end of the corridor.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
-      "zh": "打破[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479698)后，攀至顶部并向左前进。跳蚤就在走廊尽头。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
-    },
-    {
-      "en": "After defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), wall jump up the area to the left off the boss arena to hit a lever and unlock the trapdoor above it.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
-      "zh": "击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后，从 Boss 竞技场左侧的墙壁向上蹬跳，击打拉杆以打开上方的活板门。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
-    },
-    {
-      "en": "After defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), whack a lever to ring a bell and reveal the bench.",
-      "zh": "击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后，击打拉杆敲响钟铃，长椅便会显现。"
-    },
-    {
-      "en": "After exiting the short underground tunnel outside the [Ventrica Station - Choral Chambers](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478424), they'll turn up to help you fight some enemies.",
-      "zh": "走出[通风站 - 唱诗厅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478424)外那条短促的地下隧道后，它们会出现，协助你与敌人战斗。"
-    },
-    {
-      "en": "After hitting the [Box](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480000) once, you can find it here.\n\nHit [this second Box](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480002) to get high enough to hit it from below, moving it up toward a [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478675).",
-      "zh": "击打一次[箱子](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480000)后，就能在这里找到它。\n\n击打[第二个箱子](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480002)以获得足够高度，从下方击打它，将其向上推向[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478675)。"
-    },
-    {
-      "en": "After spotting Moorwing or after fighting but not defeating it, they can be enlisted to help with the fight.",
-      "zh": "发现沼翼，或与它交战但未能将其击败后，可以招募它们协助战斗。"
-    },
-    {
-      "en": "After the fight, you can find him [here.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)\n\n**Rewards:**\n- None",
-      "zh": "战斗结束后，可以[在这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)找到他。\n\n**奖励：**\n- 无"
-    },
-    {
-      "en": "All the way to the right after falling into the water beneath the [TRAPPED Bench - Bilewater](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478407)",
-      "zh": "落入[被困长椅 - 胆汁水域](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478407)下方的水中后，一路向右。"
-    },
-    {
-      "en": "Appear here in Act 3.",
-      "zh": "在第三幕时出现在此处。"
-    },
-    {
-      "en": "Appear here in [Act 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)",
-      "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)时出现在此处。"
-    },
-    {
-      "en": "Appear here some time after unlocking the [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) wish.",
-      "zh": "解锁[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)心愿后的一段时间，它们会出现在此处。"
-    },
-    {
-      "en": "Appear here to help you fight the enemies.",
-      "zh": "它们会出现在此处，协助你与敌人战斗。"
-    },
-    {
-      "en": "Appears after defeating the [Broodmother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255) and returning to the boss arena",
-      "zh": "击败[育母](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255)并返回 Boss 竞技场后出现"
-    },
-    {
-      "en": "Appears after defeating the [Cogwork Dancers](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606).\n\n**Note:** Can also be found here in [ACT 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)",
-      "zh": "击败[齿轮舞者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606)后出现。\n\n**备注：**在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中也可在此找到。"
-    },
-    {
-      "en": "Appears after defeating the [Palestag](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408).\n\n_Two children born entwined, apart,_\n\n_Two children marked to rule,_\n\n_They danced, they sang, proved blades beyond,_\n\n_But none forgot their birth,_\n\n_For lovers born on beat exact shall be forever cursed._",
-      "zh": "击败[苍白鹿](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408)后出现。\n\n_两个生而相缠的孩子，各自分离，_\n\n_两个生来注定为王的孩子，_\n\n_她们起舞，她们歌唱，剑锋无人能及，_\n\n_却无人忘记自己的出身，_\n\n_生于同一节拍的爱人，将永世背负诅咒。_"
-    },
-    {
-      "en": "Appears after encountering the beast and resting at a bench. Disappears after collecting the [Silkspear](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477871).",
-      "zh": "遭遇那只野兽并在长椅上休息后出现。收集到[丝枪](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477871)后消失。"
-    },
-    {
-      "en": "Appears after hitting a lever and ringing a bell.\n\n_Tip: You can leave and re-enter the room to skip the bell animation._",
-      "zh": "击打拉杆并敲响钟铃后出现。\n\n_提示：可以离开并重新进入房间，跳过钟铃动画。_"
-    },
-    {
-      "en": "Appears after hitting a nearby [Lever](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479824).\n\nDefeat 20 to complete the hunter's notes.",
-      "zh": "击打附近的[拉杆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479824)后出现。\n\n击败 20 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Appears after ringing a bell.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
-      "zh": "敲响钟铃后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
-    },
-    {
-      "en": "Appears after whacking a lever that rings a bell.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
-      "zh": "击打拉杆敲响钟铃后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
-    },
-    {
-      "en": "Appears after you ring a bell inside the building.",
-      "zh": "在建筑内敲响钟铃后出现。"
-    },
-    {
-      "en": "Appears during the [Arena Battle](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480408).\n\nDefeat 3 to complete the hunter's notes.",
-      "zh": "在[竞技场战斗](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480408)中出现。\n\n击败 3 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Appears here after beginning the [Balm for The Wounded](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933) Wish.",
-      "zh": "开启[伤者之慰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933)心愿后出现在此处。"
-    },
-    {
-      "en": "Appears here after defeating [Skarrsinger Karmelita](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479198) and completing [The Hidden Hunter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446).",
-      "zh": "击败[斯卡歌者·卡梅利塔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479198)并完成[隐藏的猎人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446)后出现在此处。"
-    },
-    {
-      "en": "Appears here after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), and disappears after starting Act 3.\n\nStrike the target 15 times and get [Tool Pouch Upgrade](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478252), and 25 times for [Heavy Rosary Necklace](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479326).",
-      "zh": "击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后出现在此处，进入第三幕后消失。\n\n击打标靶 15 次可获得[工具袋升级](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478252)，击打 25 次可获得[沉重的念珠项链](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479326)。"
-    },
-    {
-      "en": "Appears here during the [My Missing Brother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) Wish.",
-      "zh": "在[我失踪的兄弟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798)心愿期间出现在此处。"
-    },
-    {
-      "en": "Appears here during the [Savage Beastfly](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799) Wish\n\nDrops the [Horn Fragment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480175) upon death.",
-      "zh": "在[凶暴野兽蝇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799)心愿期间出现在此处\n\n死亡时掉落[角之碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480175)。"
-    },
-    {
-      "en": "Appears here for a brief chat, in which Hornet delivers an incredibly hard line.",
-      "zh": "出现在此处与她简短交谈，期间大黄蜂会撂下一句极其狠辣的话。"
-    },
-    {
-      "en": "Appears here for a rematch in [ACT 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)\n\n**Reward:**\n- None",
-      "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中出现在此处，与之再战一场。\n\n**奖励：**\n- 无"
-    },
-    {
-      "en": "Appears here if you abandon the enemy ambush instead of beating it with her.\n\n**Store:**\n- [Mosslands Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479514) - 40 Rosaries\n- [The Marrow Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479515)  - 50 Rosaries\n- [Deep Docks Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479516) - 50 Rosaries\n- [Far Fields Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479517) - 50 Rosaries\n- [Hunter's March Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479518) - 70 Rosaries\n- [Quill](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477852) - 50 Rosary\n- [Compass](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477851) - 70 Rosaries\n- Bench Pins - 60 Rosaries\n- Bellway Pins - 60 Rosaries\n- Vendor Pins - 80 Rosaries\n- Shell Marker - 40 Rosaries\n- Ring Marker - 40 Rosaries\n- Hunt Marker - 60 Rosaries",
-      "zh": "如果你放弃这场伏击战，而不是与她并肩将其击败，她会出现在此处。\n\n**商店：**\n- [苔原地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479514) - 40 念珠\n- [髓窟地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479515)  - 50 念珠\n- [深坞地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479516) - 50 念珠\n- [远野地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479517) - 50 念珠\n- [猎人行军地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479518) - 70 念珠\n- [羽毛笔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477852) - 50 念珠\n- [指南针](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477851) - 70 念珠\n- 长椅别针 - 60 念珠\n- 钟路别针 - 60 念珠\n- 商贩别针 - 80 念珠\n- 壳片标记 - 40 念珠\n- 圆环标记 - 40 念珠\n- 狩猎标记 - 60 念珠"
-    },
-    {
-      "en": "Appears here if you enter the citadel for the first time via the Underworks (by passing through Sinner's Road and the Exhaust Organ.)",
-      "zh": "如果你经由下层工坊（穿过罪者之路与排气风琴）首次进入城堡，她会出现在此处。"
-    },
-    {
-      "en": "Appears here in [Act 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)\n\nDefeat 6 to complete the hunter's notes.",
-      "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中出现在此处。\n\n击败 6 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Appears here some time after Shakra leaves. Does not respawn.\n\nDefeat 2 to complete the [hunter's notes.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478300)",
-      "zh": "沙克拉离开后的一段时间，它会出现在此处。不会重生。\n\n击败 2 只即可补全[猎人笔记](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478300)。"
-    },
-    {
-      "en": "Appears here some time after [Sister Splinter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478137) is defeated.",
-      "zh": "击败[碎刺姐妹](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478137)后的一段时间，它会出现在此处。"
-    },
-    {
-      "en": "Appears here some time after completing [The Wandering Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634) Wish. Sells her usual stock.",
-      "zh": "完成[流浪商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634)心愿后的一段时间，她会出现在此处，出售她平日里的货物。"
-    },
-    {
-      "en": "Appears here some time after defeating the Arena Battle.",
-      "zh": "赢得竞技场战斗后的一段时间，它会出现在此处。"
-    },
-    {
-      "en": "Appears here some time after defeating the [Great Conchflies](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478506).",
-      "zh": "击败[大海螺蝇群](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478506)后的一段时间，它会出现在此处。"
-    },
-    {
-      "en": "Appears here some time after defeating the [Voltvyrm](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479223).",
-      "zh": "击败[伏特蠕龙](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479223)后的一段时间，它会出现在此处。"
-    },
-    {
-      "en": "Appears here some time after ringing the bell.\n\nReturns after completing the [Balm for The Wounded](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933) Wish.",
-      "zh": "敲响钟铃后的一段时间，它会出现在此处。\n\n完成[伤者之慰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933)心愿后，它会再次出现。"
-    },
-    {
-      "en": "Appears here some time after the Craggler has been killed.\n\nDefeat 3 to complete the hunter's notes.",
-      "zh": "克雷格勒被杀后的一段时间，它们会出现在此处。\n\n击败 3 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Appears if the [Broodfeast](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865) Wish is not completed by Act 3. \n\nSpeaking to him begins Runtfeast, an effectively identical Wish that tasks you with gathering the same items (and gives the same reward.)",
-      "zh": "如果到第三幕仍未完成[育母盛宴](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865)心愿，他会出现在此处。\n\n与他交谈即可开启小不点盛宴——一个实际上完全相同的心愿，要求你收集同样的物品（并给予同样的奖励）。"
-    },
-    {
-      "en": "Appears in the final wave of an [arena battle.\n](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480209)\n\n_Tip: The [Wreath of Purity](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479133) negates Maggots. To reach it, start [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479125)._",
-      "zh": "出现在一场[竞技场战斗。\n](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480209)的最后一波中。\n\n_提示：[纯净花环](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479133)可让蛆群无效。要拿到它，从[这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479125)出发。_"
-    },
-    {
-      "en": "Appears on the board after beginning Act 2\n\n**Donate**\n\n440 Shell Shards\n\n**Reward:**\n- [Hornet Statuette](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479144)",
-      "zh": "进入第二幕后，它会出现在告示板上\n\n**捐献**\n\n440 壳片\n\n**奖励：**\n- [大黄蜂小雕像](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479144)"
-    },
-    {
-      "en": "Appears on the board after getting [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)\n\n**Grand Hunt**\n\n[Skull Tyrant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)\n\n**Reward:**\n- Heavy Rosary Necklace",
-      "zh": "获得[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)后，它会出现在告示板上\n\n**大型狩猎**\n\n[颅骨暴君](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)\n\n**奖励：**\n- 沉重的念珠项链"
-    },
-    {
-      "en": "Appears on the board as soon as you reach Greymoor for the first time.\n\n**Donate:** 300 Shell Shards\n\n**Reward:**\n- A bridge is built over the hole to the west. Don't hit it, or it will break.",
-      "zh": "首次抵达灰沼后，它会立刻出现在告示板上。\n\n**捐献：**300 壳片\n\n**奖励：**\n- 西侧洞口上方会架起一座桥。不要去击打它，否则桥会断裂。"
-    },
-    {
-      "en": "Appears on the board as soon as you reach Greymoor for the first time.\n\n**Hunt**\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478247)\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478249)\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478250)\n\n**Reward:**\n- [Memory Locket](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478222)",
-      "zh": "首次抵达灰沼后，它会立刻出现在告示板上。\n\n**狩猎**\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478247)\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478249)\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478250)\n\n**奖励：**\n- [记忆挂坠](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478222)"
-    },
-    {
-      "en": "Appears on the notice board after completing [Building Up Songclave](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478631) and [Fine Pins](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478633).\n\n**Hunt**\n\n**Reward:**\n- Heavy Rosary Necklace",
-      "zh": "完成[重建颂歌堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478631)和[精致别针](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478633)后，它会出现在告示板上。\n\n**狩猎**\n\n**奖励：**\n- 沉重的念珠项链"
-    },
-    {
-      "en": "Appears on the notice board after completing [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) and beginning Act 2.\n\n**Wayfarer**\n\n[Courier Pill](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478806)",
-      "zh": "完成[我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207)并进入第二幕后，它会出现在告示板上。\n\n**旅者**\n\n[信使·皮尔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478806)"
-    },
-    {
-      "en": "Appears on the notice board after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138) and giving [Relic Seeker Scrounge](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478209) any relic.\n\n**Donation**\n- 250 Rosaries\n\n**Reward:**\n- [Bellhart's Glory](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797) Wish will appear some time later",
-      "zh": "击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)，并将任意遗物交给[遗物追寻者·斯克朗奇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478209)后，它会出现在告示板上。\n\n**捐献**\n- 250 念珠\n\n**奖励：**\n- 一段时间后会出现[钟心之荣光](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797)心愿"
-    },
-    {
-      "en": "Appears on the notice board after obtaining the [Faydown Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103) and completing [The Wandering Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634) / [Strengthening Songclave](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479239) Wishes.\n\n**Wayfarer**\n\nSearch for Jubilana - again. She can be found [here.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479247)\n\n**Reward:**\n- New items in [Jubilana's](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) store",
-      "zh": "获得[菲绒斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)，并完成[流浪商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634)／[强化颂歌堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479239)心愿后，它会出现在告示板上。\n\n**旅者**\n\n再次寻找朱比拉娜。她就在[这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479247)。\n\n**奖励：**\n- [朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)的商店里会出现新货物"
-    },
-    {
-      "en": "Appears on the notice board in [ACT 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260) after finding every Lost Flea\n\n**Wayfarer**\n\n**Reward:**\n- [Pale Oil](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479582)",
-      "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中找到每一只迷路的跳蚤后，它会出现在告示板上\n\n**旅者**\n\n**奖励：**\n- [苍白油脂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479582)"
-    },
-    {
-      "en": "Appears on the notice board some time after completing [Restoration of Bellhart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)\n\n**Donate**\n\n400 Rosaries\n\n**Reward:**\n- [Bellhome Key](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171)",
-      "zh": "完成[钟心的修复](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)后的一段时间，它会出现在告示板上\n\n**捐献**\n\n400 念珠\n\n**奖励：**\n- [钟之家钥匙](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171)"
-    },
-    {
-      "en": "Appears some time after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138).",
-      "zh": "击败[寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后的一段时间出现。"
-    },
-    {
-      "en": "Appears some time after defeating the [Skull Tyrant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136).",
-      "zh": "击败[颅骨暴君](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)后的一段时间出现。"
-    },
-    {
-      "en": "Appears some time after ringing the bell.",
-      "zh": "敲响钟铃后的一段时间出现。"
-    },
-    {
-      "en": "Appears sometime after leaving Bone Bottom, outside of Pilgrim's Rest (or inside, if the door is broken).\n\n_Note: May only move here in Act 2 if you spoke to him enough in [Bone Bottom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477835)._",
-      "zh": "离开骨底后的一段时间出现，位于朝圣者之憩外（若门已破损，则在内部）。\n\n_备注：只有在[骨底](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477835)与他交谈足够多次，他才可能在第二幕时搬到这里。_"
-    },
-    {
-      "en": "Appears when the [Plasmium Cocoon](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479277) is ruptured.\n\nDefeat 8 to complete the hunter's notes.",
-      "zh": "当[浆质茧](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479277)被破开时出现。\n\n击败 8 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Appears when you call out to the bellhome with a 'worthy specimen' after [Rite of Rebirth](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792) Wish\n\n\n[Infestation Operation](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814) Wish",
-      "zh": "在[重生仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792)心愿之后，手持“合格样本”向钟之家呼喊时出现\n\n\n[除虫行动](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814)心愿"
-    },
-    {
-      "en": "Appears when you defeat the two [Muckroach](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478264) nearby.",
-      "zh": "击败附近的两只[泥蟑](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478264)后出现。"
-    },
-    {
-      "en": "Appears when you destroy the web covering a bell inside the building, then hit a lever.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
-      "zh": "破坏建筑内覆盖钟铃的蛛网，再击打拉杆后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
-    },
-    {
-      "en": "Appears when you hit the strange glass case in the upper part of the room.\n\nSpeak to him twice to begin the [Great Taste of Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889) Wish",
-      "zh": "击打房间上方的奇怪玻璃箱后出现。\n\n与他交谈两次，即可开启[法洛姆美味](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889)心愿"
-    },
-    {
-      "en": "Appears when you take the [Choral Commandment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478914).\n\nDefeat 8 to complete the hunter's notes.",
-      "zh": "取得[唱诗戒令](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478914)后出现。\n\n击败 8 只即可补全猎人笔记。"
-    },
-    {
-      "en": "Approach from the eastern side to open a one-way door out of the tunnels.",
-      "zh": "从东侧靠近，即可打开一道通往隧道外的单向门。"
-    },
-    {
-      "en": "Approach from the west to temporarily open a room where the [Spool Fragment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478618) is hidden.",
-      "zh": "从西侧靠近，可暂时打开一间藏有[线轴碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478618)的房间。"
-    },
-    {
-      "en": "At the 'end' of the corridor. Opens a trapdoor to the tunnels below.",
-      "zh": "位于走廊的“尽头”。可打开通往下方隧道的活板门。"
-    },
-    {
-      "en": "At the bottom of a long vertical corridor.",
-      "zh": "位于一条长垂直走廊的底部。"
-    },
-    {
-      "en": "At the bottom of a path patrolled by a [Winged Furm](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478195). Attack from the western side.",
-      "zh": "位于一条由[有翼弗姆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478195)巡逻的小路底部。从西侧发起攻击。"
-    },
-    {
-      "en": "At the bottom of a pit filled with Pollenica (and a few Phacia) enemies",
-      "zh": "位于满是波莱尼卡（还有少量法西亚）敌人的坑底"
-    },
-    {
-      "en": "At the bottom of a pit patrolled by two Winged Furm, near some spikes. Attack from the western side.",
-      "zh": "位于有两只有翼弗姆巡逻的坑底，靠近尖刺。从西侧发起攻击。"
-    },
-    {
-      "en": "At the bottom of a spiky pit, guarded by two Snitchflies.",
-      "zh": "位于布满尖刺的坑底，由两只告密蝇把守。"
-    },
-    {
-      "en": "At the bottom of a tunnel behind another [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479399).",
-      "zh": "位于另一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479399)后的隧道底部。"
-    },
-    {
-      "en": "At the bottom of some steps. Watch out for falling rocks as you approach.",
-      "zh": "位于一段阶梯的底部。靠近时当心坠落的岩石。"
-    },
-    {
-      "en": "At the bottom of the Halfway Home's basement. Purchase access to it from [Creige](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478040) for 480 Rosaries after beginning the [Great Taste of Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889) Wish.",
-      "zh": "位于中途之家地下室的底部。开启[法洛姆美味](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889)心愿后，可向[克雷格](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478040)支付 480 念珠购买进入的权限。"
-    },
-    {
-      "en": "At the bottom of the pit beneath the [Locked Trapdoor - Surgeon](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478913).\n\n**Reward:**\n- [Silk Heart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479082)",
-      "zh": "位于[上锁的活板门 - 外科医生](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478913)下方的坑底。\n\n**奖励：**\n- [丝心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479082)"
-    },
-    {
-      "en": "At the bottom of the pit. Can be opened by pressing the button on the eastern side.",
-      "zh": "位于坑底。按下东侧的按钮即可打开。"
-    },
-    {
-      "en": "At the edge of a room entered from above.",
-      "zh": "位于一间从上方进入的房间边缘。"
-    },
-    {
-      "en": "At the edge of a side-room. Guarded by an Underworker and Underloft.",
-      "zh": "位于一间侧室的边缘。由一只下层工人与一只下层阁虫把守。"
-    },
-    {
-      "en": "At the edge of a spike pit at the end of a tunnel.",
-      "zh": "位于隧道尽头尖刺坑的边缘。"
-    },
-    {
-      "en": "At the edge of a spike pit.",
-      "zh": "位于尖刺坑的边缘。"
-    },
-    {
-      "en": "At the edge of a spike pit. Attack from the east.",
-      "zh": "位于尖刺坑的边缘。从东侧发起攻击。"
-    },
-    {
-      "en": "At the edge of a spike pit. Attack from the west.",
-      "zh": "位于尖刺坑的边缘。从西侧发起攻击。"
-    },
-    {
-      "en": "At the edge of the pit leading toward the Bilewater area. Hug the left wall (watch out for a falling rock), jump up, and continue left.",
-      "zh": "位于通往胆汁水域区域的大坑边缘。贴着左侧墙壁（当心坠落的岩石）向上跳跃，然后继续向左。"
-    },
-    {
-      "en": "At the edge of the room where you turn the lights on.",
-      "zh": "位于你打开灯光的房间边缘。"
-    }
-  ]
+ "translations": [
+  {
+   "en": "Adds [Void Tendrils](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479744) to the Hunter's Journal.\n\n_A rune-scroll depicting void given form._",
+   "zh": "将[虚空触须](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479744)收录进猎人笔记。\n\n_一幅描绘虚空化形的符文卷轴。_"
+  },
+  {
+   "en": "After activating the [Automaton](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616), you'll find it fighting an enemy here.\n\nOne of two fights you need to witness before [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) will become available.",
+   "zh": "激活[自动机](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616)后，你会发现它正在此处与一名敌人交战。\n\n这是[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)开放前需要目睹的两场战斗之一。"
+  },
+  {
+   "en": "After activating the [Automaton](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616), you'll find it fighting enemies here.\n\nOne of two fights you need to witness before [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) will become available.",
+   "zh": "激活[自动机](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478616)后，你会发现它正在此处与一群敌人交战。\n\n这是[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)开放前需要目睹的两场战斗之一。"
+  },
+  {
+   "en": "After activating the nearby [Bench](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276), bounce off the bells on top of it and use the [Drifter's Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971) to float over to the right. When you get close, use [Swift Step](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915) to close the gap.",
+   "zh": "激活附近的[长椅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478276)后，踩踏其顶部的钟铃弹跳，借助[漂流者斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477971)飘向右方。靠近后用[疾步](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477915)拉近距离。"
+  },
+  {
+   "en": "After breaking through a [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479698), climb to the top and make your way left. The flea is at the end of the corridor.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+   "zh": "打破[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479698)后，攀至顶部并向左前进。跳蚤就在走廊尽头。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+  },
+  {
+   "en": "After defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), wall jump up the area to the left off the boss arena to hit a lever and unlock the trapdoor above it.\n\n**Required:** [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)",
+   "zh": "击败[黑寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后，从 Boss 竞技场左侧的墙壁向上蹬跳，击打拉杆以打开上方的活板门。\n\n**需求：**[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)"
+  },
+  {
+   "en": "After defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), whack a lever to ring a bell and reveal the bench.",
+   "zh": "击败[黑寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后，击打拉杆敲响钟铃，长椅便会显现。"
+  },
+  {
+   "en": "After exiting the short underground tunnel outside the [Ventrica Station - Choral Chambers](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478424), they'll turn up to help you fight some enemies.",
+   "zh": "走出[通风站 - 唱诗厅](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478424)外那条短促的地下隧道后，它们会出现，协助你与敌人战斗。"
+  },
+  {
+   "en": "After hitting the [Box](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480000) once, you can find it here.\n\nHit [this second Box](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480002) to get high enough to hit it from below, moving it up toward a [Passage](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478675).",
+   "zh": "击打一次[箱子](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480000)后，就能在这里找到它。\n\n击打[第二个箱子](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480002)以获得足够高度，从下方击打它，将其向上推向[通道](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478675)。"
+  },
+  {
+   "en": "After spotting Moorwing or after fighting but not defeating it, they can be enlisted to help with the fight.",
+   "zh": "发现沼翼，或与它交战但未能将其击败后，可以招募它们协助战斗。"
+  },
+  {
+   "en": "After the fight, you can find him [here.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)\n\n**Rewards:**\n- None",
+   "zh": "战斗结束后，可以[在这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479407)找到他。\n\n**奖励：**\n- 无"
+  },
+  {
+   "en": "All the way to the right after falling into the water beneath the [TRAPPED Bench - Bilewater](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478407)",
+   "zh": "落入[被困长椅 - 胆汁水域](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478407)下方的水中后，一路向右。"
+  },
+  {
+   "en": "Appear here in Act 3.",
+   "zh": "在第三幕时出现在此处。"
+  },
+  {
+   "en": "Appear here in [Act 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)",
+   "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)时出现在此处。"
+  },
+  {
+   "en": "Appear here some time after unlocking the [Final Audience](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245) wish.",
+   "zh": "解锁[最后觐见](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479245)心愿后的一段时间，它们会出现在此处。"
+  },
+  {
+   "en": "Appear here to help you fight the enemies.",
+   "zh": "它们会出现在此处，协助你与敌人战斗。"
+  },
+  {
+   "en": "Appears after defeating the [Broodmother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255) and returning to the boss arena",
+   "zh": "击败[育母](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479255)并返回 Boss 竞技场后出现"
+  },
+  {
+   "en": "Appears after defeating the [Cogwork Dancers](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606).\n\n**Note:** Can also be found here in [ACT 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)",
+   "zh": "击败[齿轮舞者](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478606)后出现。\n\n**备注：**在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中也可在此找到。"
+  },
+  {
+   "en": "Appears after defeating the [Palestag](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408).\n\n_Two children born entwined, apart,_\n\n_Two children marked to rule,_\n\n_They danced, they sang, proved blades beyond,_\n\n_But none forgot their birth,_\n\n_For lovers born on beat exact shall be forever cursed._",
+   "zh": "击败[苍白鹿](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479408)后出现。\n\n_两个生而相缠的孩子，各自分离，_\n\n_两个生来注定为王的孩子，_\n\n_她们起舞，她们歌唱，剑锋无人能及，_\n\n_却无人忘记自己的出身，_\n\n_生于同一节拍的爱人，将永世背负诅咒。_"
+  },
+  {
+   "en": "Appears after encountering the beast and resting at a bench. Disappears after collecting the [Silkspear](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477871).",
+   "zh": "遭遇那只野兽并在长椅上休息后出现。收集到[丝枪](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477871)后消失。"
+  },
+  {
+   "en": "Appears after hitting a lever and ringing a bell.\n\n_Tip: You can leave and re-enter the room to skip the bell animation._",
+   "zh": "击打拉杆并敲响钟铃后出现。\n\n_提示：可以离开并重新进入房间，跳过钟铃动画。_"
+  },
+  {
+   "en": "Appears after hitting a nearby [Lever](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479824).\n\nDefeat 20 to complete the hunter's notes.",
+   "zh": "击打附近的[拉杆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479824)后出现。\n\n击败 20 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Appears after ringing a bell.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
+   "zh": "敲响钟铃后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
+  },
+  {
+   "en": "Appears after whacking a lever that rings a bell.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
+   "zh": "击打拉杆敲响钟铃后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
+  },
+  {
+   "en": "Appears after you ring a bell inside the building.",
+   "zh": "在建筑内敲响钟铃后出现。"
+  },
+  {
+   "en": "Appears during the [Arena Battle](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480408).\n\nDefeat 3 to complete the hunter's notes.",
+   "zh": "在[竞技场战斗](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480408)中出现。\n\n击败 3 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Appears here after beginning the [Balm for The Wounded](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933) Wish.",
+   "zh": "开启[伤者之慰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933)心愿后出现在此处。"
+  },
+  {
+   "en": "Appears here after defeating [Skarrsinger Karmelita](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479198) and completing [The Hidden Hunter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446).",
+   "zh": "击败[斯卡尔歌者·卡梅利塔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479198)并完成[隐藏的猎人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479446)后出现在此处。"
+  },
+  {
+   "en": "Appears here after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138), and disappears after starting Act 3.\n\nStrike the target 15 times and get [Tool Pouch Upgrade](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478252), and 25 times for [Heavy Rosary Necklace](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479326).",
+   "zh": "击败[黑寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后出现在此处，进入第三幕后消失。\n\n击打标靶 15 次可获得[工具袋升级](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478252)，击打 25 次可获得[沉重的念珠项链](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479326)。"
+  },
+  {
+   "en": "Appears here during the [My Missing Brother](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798) Wish.",
+   "zh": "在[我失踪的兄弟](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478798)心愿期间出现在此处。"
+  },
+  {
+   "en": "Appears here during the [Savage Beastfly](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799) Wish\n\nDrops the [Horn Fragment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480175) upon death.",
+   "zh": "在[凶暴野兽蝇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478799)心愿期间出现在此处\n\n死亡时掉落[角之碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480175)。"
+  },
+  {
+   "en": "Appears here for a brief chat, in which Hornet delivers an incredibly hard line.",
+   "zh": "出现在此处与她简短交谈，期间大黄蜂会撂下一句极其狠辣的话。"
+  },
+  {
+   "en": "Appears here for a rematch in [ACT 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)\n\n**Reward:**\n- None",
+   "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中出现在此处，与之再战一场。\n\n**奖励：**\n- 无"
+  },
+  {
+   "en": "Appears here if you abandon the enemy ambush instead of beating it with her.\n\n**Store:**\n- [Mosslands Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479514) - 40 Rosaries\n- [The Marrow Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479515)  - 50 Rosaries\n- [Deep Docks Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479516) - 50 Rosaries\n- [Far Fields Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479517) - 50 Rosaries\n- [Hunter's March Map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479518) - 70 Rosaries\n- [Quill](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477852) - 50 Rosary\n- [Compass](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477851) - 70 Rosaries\n- Bench Pins - 60 Rosaries\n- Bellway Pins - 60 Rosaries\n- Vendor Pins - 80 Rosaries\n- Shell Marker - 40 Rosaries\n- Ring Marker - 40 Rosaries\n- Hunt Marker - 60 Rosaries",
+   "zh": "如果你放弃这场伏击战，而不是与她并肩将其击败，她会出现在此处。\n\n**商店：**\n- [苔原地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479514) - 40 念珠\n- [髓窟地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479515)  - 50 念珠\n- [深坞地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479516) - 50 念珠\n- [远野地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479517) - 50 念珠\n- [猎人行军地图](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479518) - 70 念珠\n- [羽毛笔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477852) - 50 念珠\n- [指南针](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477851) - 70 念珠\n- 长椅别针 - 60 念珠\n- 钟路别针 - 60 念珠\n- 商贩别针 - 80 念珠\n- 壳片标记 - 40 念珠\n- 圆环标记 - 40 念珠\n- 狩猎标记 - 60 念珠"
+  },
+  {
+   "en": "Appears here if you enter the citadel for the first time via the Underworks (by passing through Sinner's Road and the Exhaust Organ.)",
+   "zh": "如果你经由下层工坊（穿过罪者之路与排气风琴）首次进入城堡，她会出现在此处。"
+  },
+  {
+   "en": "Appears here in [Act 3.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)\n\nDefeat 6 to complete the hunter's notes.",
+   "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中出现在此处。\n\n击败 6 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Appears here some time after Shakra leaves. Does not respawn.\n\nDefeat 2 to complete the [hunter's notes.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478300)",
+   "zh": "沙克拉离开后的一段时间，它会出现在此处。不会重生。\n\n击败 2 只即可补全[猎人笔记](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478300)。"
+  },
+  {
+   "en": "Appears here some time after [Sister Splinter](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478137) is defeated.",
+   "zh": "击败[碎刺姐妹](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478137)后的一段时间，它会出现在此处。"
+  },
+  {
+   "en": "Appears here some time after completing [The Wandering Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634) Wish. Sells her usual stock.",
+   "zh": "完成[流浪商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634)心愿后的一段时间，她会出现在此处，出售她平日里的货物。"
+  },
+  {
+   "en": "Appears here some time after defeating the Arena Battle.",
+   "zh": "赢得竞技场战斗后的一段时间，它会出现在此处。"
+  },
+  {
+   "en": "Appears here some time after defeating the [Great Conchflies](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478506).",
+   "zh": "击败[大海螺蝇群](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478506)后的一段时间，它会出现在此处。"
+  },
+  {
+   "en": "Appears here some time after defeating the [Voltvyrm](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479223).",
+   "zh": "击败[伏特蠕龙](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479223)后的一段时间，它会出现在此处。"
+  },
+  {
+   "en": "Appears here some time after ringing the bell.\n\nReturns after completing the [Balm for The Wounded](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933) Wish.",
+   "zh": "敲响钟铃后的一段时间，它会出现在此处。\n\n完成[伤者之慰](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478933)心愿后，它会再次出现。"
+  },
+  {
+   "en": "Appears here some time after the Craggler has been killed.\n\nDefeat 3 to complete the hunter's notes.",
+   "zh": "克雷格勒被杀后的一段时间，它们会出现在此处。\n\n击败 3 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Appears if the [Broodfeast](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865) Wish is not completed by Act 3. \n\nSpeaking to him begins Runtfeast, an effectively identical Wish that tasks you with gathering the same items (and gives the same reward.)",
+   "zh": "如果到第三幕仍未完成[育母盛宴](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478865)心愿，他会出现在此处。\n\n与他交谈即可开启小不点盛宴——一个实际上完全相同的心愿，要求你收集同样的物品（并给予同样的奖励）。"
+  },
+  {
+   "en": "Appears in the final wave of an [arena battle.\n](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480209)\n\n_Tip: The [Wreath of Purity](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479133) negates Maggots. To reach it, start [here](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479125)._",
+   "zh": "出现在一场[竞技场战斗。\n](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=480209)的最后一波中。\n\n_提示：[纯净花环](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479133)可让蛆群无效。要拿到它，从[这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479125)出发。_"
+  },
+  {
+   "en": "Appears on the board after beginning Act 2\n\n**Donate**\n\n440 Shell Shards\n\n**Reward:**\n- [Hornet Statuette](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479144)",
+   "zh": "进入第二幕后，它会出现在告示板上\n\n**捐献**\n\n440 壳片\n\n**奖励：**\n- [大黄蜂小雕像](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479144)"
+  },
+  {
+   "en": "Appears on the board after getting [Cling Grip](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)\n\n**Grand Hunt**\n\n[Skull Tyrant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)\n\n**Reward:**\n- Heavy Rosary Necklace",
+   "zh": "获得[攀附握柄](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478189)后，它会出现在告示板上\n\n**大型狩猎**\n\n[颅骨暴君](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)\n\n**奖励：**\n- 沉重的念珠项链"
+  },
+  {
+   "en": "Appears on the board as soon as you reach Greymoor for the first time.\n\n**Donate:** 300 Shell Shards\n\n**Reward:**\n- A bridge is built over the hole to the west. Don't hit it, or it will break.",
+   "zh": "首次抵达灰沼后，它会立刻出现在告示板上。\n\n**捐献：**300 壳片\n\n**奖励：**\n- 西侧洞口上方会架起一座桥。不要去击打它，否则桥会断裂。"
+  },
+  {
+   "en": "Appears on the board as soon as you reach Greymoor for the first time.\n\n**Hunt**\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478247)\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478249)\n- [Flintgem](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478250)\n\n**Reward:**\n- [Memory Locket](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478222)",
+   "zh": "首次抵达灰沼后，它会立刻出现在告示板上。\n\n**狩猎**\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478247)\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478249)\n- [燧石宝石](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478250)\n\n**奖励：**\n- [记忆挂坠](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478222)"
+  },
+  {
+   "en": "Appears on the notice board after completing [Building Up Songclave](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478631) and [Fine Pins](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478633).\n\n**Hunt**\n\n**Reward:**\n- Heavy Rosary Necklace",
+   "zh": "完成[重建颂歌堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478631)和[精致别针](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478633)后，它会出现在告示板上。\n\n**狩猎**\n\n**奖励：**\n- 沉重的念珠项链"
+  },
+  {
+   "en": "Appears on the notice board after completing [My Missing Courier](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207) and beginning Act 2.\n\n**Wayfarer**\n\n[Courier Pill](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478806)",
+   "zh": "完成[我失踪的信使](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478207)并进入第二幕后，它会出现在告示板上。\n\n**旅者**\n\n[信使·皮尔](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478806)"
+  },
+  {
+   "en": "Appears on the notice board after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138) and giving [Relic Seeker Scrounge](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478209) any relic.\n\n**Donation**\n- 250 Rosaries\n\n**Reward:**\n- [Bellhart's Glory](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797) Wish will appear some time later",
+   "zh": "击败[黑寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)，并将任意遗物交给[遗物追寻者·斯克朗奇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478209)后，它会出现在告示板上。\n\n**捐献**\n- 250 念珠\n\n**奖励：**\n- 一段时间后会出现[钟心之荣光](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478797)心愿"
+  },
+  {
+   "en": "Appears on the notice board after obtaining the [Faydown Cloak](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103) and completing [The Wandering Merchant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634) / [Strengthening Songclave](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479239) Wishes.\n\n**Wayfarer**\n\nSearch for Jubilana - again. She can be found [here.](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479247)\n\n**Reward:**\n- New items in [Jubilana's](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877) store",
+   "zh": "获得[菲绒斗篷](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479103)，并完成[流浪商人](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478634)／[强化颂歌堂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479239)心愿后，它会出现在告示板上。\n\n**旅者**\n\n再次寻找朱比拉娜。她就在[这里](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479247)。\n\n**奖励：**\n- [朱比拉娜](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478877)的商店里会出现新货物"
+  },
+  {
+   "en": "Appears on the notice board in [ACT 3](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260) after finding every Lost Flea\n\n**Wayfarer**\n\n**Reward:**\n- [Pale Oil](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479582)",
+   "zh": "在[第三幕](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479260)中找到每一只迷路的跳蚤后，它会出现在告示板上\n\n**旅者**\n\n**奖励：**\n- [苍白油脂](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479582)"
+  },
+  {
+   "en": "Appears on the notice board some time after completing [Restoration of Bellhart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)\n\n**Donate**\n\n400 Rosaries\n\n**Reward:**\n- [Bellhome Key](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171)",
+   "zh": "完成[钟心的修复](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478291)后的一段时间，它会出现在告示板上\n\n**捐献**\n\n400 念珠\n\n**奖励：**\n- [钟居钥匙](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479171)"
+  },
+  {
+   "en": "Appears some time after defeating [Widow](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138).",
+   "zh": "击败[黑寡妇](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478138)后的一段时间出现。"
+  },
+  {
+   "en": "Appears some time after defeating the [Skull Tyrant](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136).",
+   "zh": "击败[颅骨暴君](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478136)后的一段时间出现。"
+  },
+  {
+   "en": "Appears some time after ringing the bell.",
+   "zh": "敲响钟铃后的一段时间出现。"
+  },
+  {
+   "en": "Appears sometime after leaving Bone Bottom, outside of Pilgrim's Rest (or inside, if the door is broken).\n\n_Note: May only move here in Act 2 if you spoke to him enough in [Bone Bottom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477835)._",
+   "zh": "离开骨底后的一段时间出现，位于朝圣者之憩外（若门已破损，则在内部）。\n\n_备注：只有在[骨底](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=477835)与他交谈足够多次，他才可能在第二幕时搬到这里。_"
+  },
+  {
+   "en": "Appears when the [Plasmium Cocoon](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479277) is ruptured.\n\nDefeat 8 to complete the hunter's notes.",
+   "zh": "当[浆质茧](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479277)被破开时出现。\n\n击败 8 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Appears when you call out to the bellhome with a 'worthy specimen' after [Rite of Rebirth](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792) Wish\n\n\n[Infestation Operation](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814) Wish",
+   "zh": "在[重生仪式](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478792)心愿之后，手持“合格样本”向钟居呼喊时出现\n\n\n[除虫行动](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478814)心愿"
+  },
+  {
+   "en": "Appears when you defeat the two [Muckroach](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478264) nearby.",
+   "zh": "击败附近的两只[泥蟑](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478264)后出现。"
+  },
+  {
+   "en": "Appears when you destroy the web covering a bell inside the building, then hit a lever.\n\n_Tip: Leave and re-enter the room to skip the bell animation._",
+   "zh": "破坏建筑内覆盖钟铃的蛛网，再击打拉杆后出现。\n\n_提示：离开并重新进入房间，可跳过钟铃动画。_"
+  },
+  {
+   "en": "Appears when you hit the strange glass case in the upper part of the room.\n\nSpeak to him twice to begin the [Great Taste of Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889) Wish",
+   "zh": "击打房间上方的奇怪玻璃箱后出现。\n\n与他交谈两次，即可开启[法洛姆美味](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889)心愿"
+  },
+  {
+   "en": "Appears when you take the [Choral Commandment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478914).\n\nDefeat 8 to complete the hunter's notes.",
+   "zh": "取得[唱诗戒令](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478914)后出现。\n\n击败 8 只即可补全猎人笔记。"
+  },
+  {
+   "en": "Approach from the eastern side to open a one-way door out of the tunnels.",
+   "zh": "从东侧靠近，即可打开一道通往隧道外的单向门。"
+  },
+  {
+   "en": "Approach from the west to temporarily open a room where the [Spool Fragment](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478618) is hidden.",
+   "zh": "从西侧靠近，可暂时打开一间藏有[线轴碎片](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478618)的房间。"
+  },
+  {
+   "en": "At the 'end' of the corridor. Opens a trapdoor to the tunnels below.",
+   "zh": "位于走廊的“尽头”。可打开通往下方隧道的活板门。"
+  },
+  {
+   "en": "At the bottom of a long vertical corridor.",
+   "zh": "位于一条长垂直走廊的底部。"
+  },
+  {
+   "en": "At the bottom of a path patrolled by a [Winged Furm](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478195). Attack from the western side.",
+   "zh": "位于一条由[有翼弗姆](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478195)巡逻的小路底部。从西侧发起攻击。"
+  },
+  {
+   "en": "At the bottom of a pit filled with Pollenica (and a few Phacia) enemies",
+   "zh": "位于满是波莱尼卡（还有少量法西亚）敌人的坑底"
+  },
+  {
+   "en": "At the bottom of a pit patrolled by two Winged Furm, near some spikes. Attack from the western side.",
+   "zh": "位于有两只有翼弗姆巡逻的坑底，靠近尖刺。从西侧发起攻击。"
+  },
+  {
+   "en": "At the bottom of a spiky pit, guarded by two Snitchflies.",
+   "zh": "位于布满尖刺的坑底，由两只告密蝇把守。"
+  },
+  {
+   "en": "At the bottom of a tunnel behind another [Breakable Wall](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479399).",
+   "zh": "位于另一面[可破坏墙壁](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479399)后的隧道底部。"
+  },
+  {
+   "en": "At the bottom of some steps. Watch out for falling rocks as you approach.",
+   "zh": "位于一段阶梯的底部。靠近时当心坠落的岩石。"
+  },
+  {
+   "en": "At the bottom of the Halfway Home's basement. Purchase access to it from [Creige](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478040) for 480 Rosaries after beginning the [Great Taste of Pharloom](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889) Wish.",
+   "zh": "位于中途之家地下室的底部。开启[法洛姆美味](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478889)心愿后，可向[克雷格](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478040)支付 480 念珠购买进入的权限。"
+  },
+  {
+   "en": "At the bottom of the pit beneath the [Locked Trapdoor - Surgeon](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478913).\n\n**Reward:**\n- [Silk Heart](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479082)",
+   "zh": "位于[上锁的活板门 - 外科医生](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478913)下方的坑底。\n\n**奖励：**\n- [丝心](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479082)"
+  },
+  {
+   "en": "At the bottom of the pit. Can be opened by pressing the button on the eastern side.",
+   "zh": "位于坑底。按下东侧的按钮即可打开。"
+  },
+  {
+   "en": "At the edge of a room entered from above.",
+   "zh": "位于一间从上方进入的房间边缘。"
+  },
+  {
+   "en": "At the edge of a side-room. Guarded by an Underworker and Underloft.",
+   "zh": "位于一间侧室的边缘。由一只下层工人与一只下层阁虫把守。"
+  },
+  {
+   "en": "At the edge of a spike pit at the end of a tunnel.",
+   "zh": "位于隧道尽头尖刺坑的边缘。"
+  },
+  {
+   "en": "At the edge of a spike pit.",
+   "zh": "位于尖刺坑的边缘。"
+  },
+  {
+   "en": "At the edge of a spike pit. Attack from the east.",
+   "zh": "位于尖刺坑的边缘。从东侧发起攻击。"
+  },
+  {
+   "en": "At the edge of a spike pit. Attack from the west.",
+   "zh": "位于尖刺坑的边缘。从西侧发起攻击。"
+  },
+  {
+   "en": "At the edge of the pit leading toward the Bilewater area. Hug the left wall (watch out for a falling rock), jump up, and continue left.",
+   "zh": "位于通往胆汁水域区域的大坑边缘。贴着左侧墙壁（当心坠落的岩石）向上跳跃，然后继续向左。"
+  },
+  {
+   "en": "At the edge of the room where you turn the lights on.",
+   "zh": "位于你打开灯光的房间边缘。"
+  }
+ ]
 }
