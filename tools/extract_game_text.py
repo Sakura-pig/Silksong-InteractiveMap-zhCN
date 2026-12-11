@@ -172,7 +172,7 @@ def main():
     for k in zzone:
         if k in zones:
             add(zzone[k], zones[k])
-    for base in ['Tools', 'Quests', 'UI', 'Inspect', 'Shop', 'Fast Travel']:
+    for base in ['Tools', 'Achievements', 'Quests', 'UI', 'Inspect', 'Shop', 'Fast Travel']:
         e = parse_xml(en.get('EN_' + base, b''))
         z = parse_xml(zh.get('ZH_' + base, b''))
         for k in e:
