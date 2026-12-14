@@ -1,4 +1,4 @@
-# SilkSongMapInteractive.dll (1.1.9) - 内嵌代码字符串（#US 堆，英文/法文原文，含 UI 文本与内部键）
+# SilkSongMapInteractive.dll (1.1.10) - 内嵌代码字符串（#US 堆）
 # 行格式: 0x<偏移>	<字符串>
 
 0x1	MapBackground
