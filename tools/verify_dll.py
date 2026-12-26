@@ -87,7 +87,7 @@ def main():
         if t == 0x09: return tidx(2) + TypeDefOrRef
         if t == 0x0A: return MemberRefParent + ss() + bs()
         if t == 0x0B: return 2 + coded(2, [4, 8, 0x17]) + bs()
-        if t == 0x0C: return coded(5, [6, 4, 1, 1, 1, 2, 6, 8, 0x17, 0x1A, 0x1B, 0x20, 0x23, 0x26, 0x27, 0x28]) * 2 + bs()
+        if t == 0x0C: return coded(5, [6, 4, 1, 1, 1, 2, 6, 8, 0x17, 0x1A, 0x1B, 0x20, 0x23, 0x26, 0x27, 0x28]) + coded(3, [6, 0x0A]) + bs()
         if t == 0x0E: return 2 + coded(2, [2, 6, 0x20, 0x23]) + bs()
         if t == 0x0F: return 2 + 4 + tidx(2)
         if t == 0x11: return bs()
